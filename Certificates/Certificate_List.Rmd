@@ -1,0 +1,16 @@
+## Certifications & Specializations
+
+Completed coursework across data engineering, statistical modeling, machine learning, and generative AI via Coursera:
+
+| Credential | Issuing Organization | Completed |
+| :--- | :--- | :--- |
+| **IBM Data Engineering Professional Certificate** | IBM | November 2026 |
+| **Microsoft Generative AI Engineering Professional Certificate** | Microsoft | November 2026 |
+| **Generative AI for Data Engineers Specialization** | IBM | October 2026 |
+| **Data Engineering Foundations Specialization** | IBM | November 2023 (revised November 2026) |
+| **IBM Introduction to Machine Learning Specialization** | IBM | May 2024 (revised November 2026) |
+| **Statistics with Python Specialization** | University of Michigan | June 2023 (revised November 2026) |
+| **Data Analysis with R Specialization** | Duke University | April 2023 |
+| **Data Science Specialization** | Johns Hopkins University | August 2020 (revised November 2026)|
+| **IBM Introduction to Machine Learning Specialization** | IBM | April 2019 (revised November 2026)  |
+| **IBM Data Analytics with Excel and R Professional Certificate** | IBM | March 2019 (revised November 2026)  |
