@@ -7,7 +7,7 @@ Completed coursework across data engineering, statistical modeling, machine lear
 | **[IBM Data Engineering Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/B5PV7O00L2RM)** | IBM | November 2026 |
 | **[Microsoft Generative AI Engineering Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/ECFR4B2ONMIM)** | Microsoft | November 2026 |
 | **[Generative AI for Data Engineers Specialization](https://www.coursera.org/account/accomplishments/specialization/1NNXP3F6TBUZ)** | IBM | October 2026 |
-| **Data Engineering Foundations Specialization** | IBM | November 2023 (revised November 2026) |
+| **[Data Engineering Foundations Specialization](https://www.coursera.org/account/accomplishments/specialization/II3NBJHLWYAB)** | IBM | November 2023 (revised November 2026) |
 | **[IBM Introduction to Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/Y9JI93JQT77Z)** | IBM | May 2024 (revised November 2026) |
 | **[Statistics with Python Specialization](https://www.coursera.org/account/accomplishments/specialization/L5O2VEHZ92WH)** | University of Michigan | June 2023 (revised November 2026) |
 | **[Data Analysis with R Specialization](https://www.coursera.org/account/accomplishments/specialization/NSVL38EUAPPW)** | Duke University | April 2023 |
