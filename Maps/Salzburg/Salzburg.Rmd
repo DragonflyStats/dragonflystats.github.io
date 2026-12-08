@@ -12,7 +12,7 @@ myDF <- read.csv("https://raw.githubusercontent.com/London-Explorer/Datasets/mai
 m <- myDF %>% leaflet() %>%
   addTiles() %>%  # Add default OpenStreetMap map tiles
   setView(lng = -0.1102952, lat = 51.5134326, zoom = 14) %>%
-  addMarkers(lng= myDF$Longtitude, lat= myDF$Latitude,popup=myDF$Name)
+  addMarkers(lng= myDF$Longitude, lat= myDF$Latitude,popup=myDF$Name)
 m
 ```
 

@@ -1,4 +1,4 @@
-## Certifications & Specializations
+<h3> Certifications & Specializations </h3>
 
 Completed coursework across data engineering, statistical modeling, machine learning, and generative AI via Coursera:
 

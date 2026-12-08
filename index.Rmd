@@ -19,11 +19,22 @@ knitr::opts_chunk$set(echo = TRUE)
 
 
 
+### Certifications
+
+```{r child = "Certificates/Certificate_List.Rmd"}
+```
+
 
 ### Cynthia Longfield
 
+
 ```{r child = "Cynthia_Longfield.Rmd"}
 ```
+
+
+
+
+
 
 ----------------------------------------------------------------------------------------------------
 
@@ -145,13 +156,20 @@ library(leaflet)
 library(leaflet.extras)
 library(tidyverse)
 
-myDF <- read.csv("https://raw.githubusercontent.com/London-Explorer/Datasets/main/London_Version_1.csv")
+myDF <- read_csv("https://raw.githubusercontent.com/London-Explorer/Datasets/main/London_Version_1.csv", show_col_types = FALSE) %>%
+  drop_na(Longitude, Latitude)
 
-
-m <- myDF %>% leaflet() %>%
-  addTiles() %>%  # Add default OpenStreetMap map tiles
+m <- myDF %>%
+  leaflet() %>%
+  addTiles() %>%
   setView(lng = -0.1102952, lat = 51.5134326, zoom = 14) %>%
-  addMarkers(lng= myDF$Longtitude, lat= myDF$Latitude,popup=myDF$Name)
+  addMarkers(
+    lng = ~Longitude,
+    lat = ~Latitude,
+    popup = ~Name
+    # clusterOptions = markerClusterOptions() # Uncomment if markers overlap
+  )
+
 m
 ```
 
@@ -216,7 +234,7 @@ icons_Black <- awesomeIcons(
 m <-  leaflet(myDF) %>%
   addTiles() %>%  # Add default OpenStreetMap map tiles
   setView(lng = -0.1102952, lat = 51.5134326, zoom = 14) %>%
-  addAwesomeMarkers(lng= myDF$Longtitude, lat= myDF$Latitude,icon=icons_Green,popup=myDF$Name)
+  addAwesomeMarkers(lng= myDF$Longitude, lat= myDF$Latitude,icon=icons_Green,popup=myDF$Name)
 
 
 m
