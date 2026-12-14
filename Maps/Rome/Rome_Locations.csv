@@ -5,7 +5,7 @@ Location,Category,Description,X,Y
 "Piazza della Bocca della Verità","Film","Square outside Santa Maria in Cosmedin famous for the improvised hand-biting scene with Audrey Hepburn and Gregory Peck in Roman Holiday (1953).",12.48139,41.88872
 "Via Margutta","Film & Art","Artists' lane near Piazza del Popolo where Gregory Peck's character lived at No. 51 in Roman Holiday and where Federico Fellini resided.",12.47917,41.90889
 "Caffè Rosati","Film & Literary","1922 Art Nouveau café on Piazza del Popolo frequented by Pier Paolo Pasolini, Alberto Moravia, Elsa Morante, and Italo Calvino.",12.47608,41.91020
-"Antico Caffè Greco","Literary","Rome's oldest café (founded 1760) at Via dei Condotti 86, patronized by Keats, Shelley, Byron, Gogol, Stendhal, and Hans Christian Andersen.",12.48162,41.90563
+"Antico Caffè Greco","Literary","Rome's oldest café (founded 1760) at Via dei Condotti 86, patronized by Keats, Shelley, Byron, Gogol, Stendhal, Alberto Moravia, and Hans Christian Andersen.",12.48162,41.90563
 "Keats-Shelley Memorial House","Literary","Museum at Piazza di Spagna 26 beside the Spanish Steps where Romantic poet John Keats lived and died in 1821.",12.48261,41.90576
 "Cimitero Acattolico (Protestant Cemetery)","Literary","Historic Testaccio burial ground containing the graves of John Keats, Percy Bysshe Shelley, and Antonio Gramsci.",12.47990,41.87640
 "Casa di Goethe","Literary","First-floor museum at Via del Corso 18 where Johann Wolfgang von Goethe lived from 1786 to 1788 while writing Italian Journey.",12.47703,41.90898
@@ -20,3 +20,82 @@ Location,Category,Description,X,Y
 "Via Giovanni Sgambati (Villa Giorgina)","Literary","Pinciano street near Villa Borghese where Alberto Moravia was born in 1907 and spent his childhood.",12.49550,41.91820
 "Caffè Canova","Film & Literary","Historic café at Piazza del Popolo 16–17 where Alberto Moravia, Pier Paolo Pasolini, and Elsa Morante gathered daily.",12.47655,41.91005
 "Cimitero Comunale Monumentale Campo Verano","Literary","Monumental cemetery in San Lorenzo containing the grave of Alberto Moravia.",12.52805,41.90129
+"Centro Sperimentale di Cinematografia","Film","Italy's national film school and archive (founded 1935) across from Cinecittà at Via Tuscolana 1524.",12.57389,41.85111
+"Palazzo della Civiltà Italiana (EUR)","Film","1938–1943 rationalist landmark featured in Federico Fellini's Boccaccio '70 (1962), Rossellini's Rome Open City, and Titus (1999).",12.46528,41.83667
+"Via Margutta 110 (Casa di Federico Fellini)","Film","Residence where Federico Fellini and Giulietta Masina lived from 1956 to 1968, marked by a commemorative plaque.",12.47835,41.90965
+"Piazza del Popolo","Film","Neoclassical square redesigned in 1811–1822; appears in Federico Fellini's La Dolce Vita (1960) and Roma (1972).",12.47639,41.91083
+"Stazione di Roma Termini","Film","Rome's 1950 modernist rail terminus featured in Fellini's Lo sceicco bianco, Le notti di Cabiria, Roma, and Ginger e Fred (1986).",12.50194,41.90111
+"Ponte Sant'Angelo","Film","Tiber crossing featured in Federico Fellini's Lo sceicco bianco (1952) and the nocturnal motorcycle ride in Roma (1972).",12.46639,41.90194
+"Piazza di Spagna (Spanish Steps)","Film","18th-century staircase featured in Roman Holiday (1953), Fellini's Roma (1972), and The Talented Mr. Ripley (1999).",12.48278,41.90583
+"Osteria da Checco er Carrettiere","Film & Pop Culture","1935 Trastevere trattoria frequented during the Hollywood on the Tiber era by Fellini, Mastroianni, Anna Magnani, and Orson Welles.",12.46885,41.89195
+"Piper Club","Pop Culture","1965 nightclub at Via Tagliamento 9 that launched Patty Pravo and hosted Pink Floyd, Jimi Hendrix, and The Who.",12.49915,41.91895
+"Teatro dell'Opera di Roma (Teatro Costanzi)","Music & Theatre","1880 opera house at Piazza Beniamino Gigli 7 where Puccini's Tosca (1900) and Mascagni's Cavalleria rusticana (1890) premiered.",12.49556,41.90056
+"Cinema Nuovo Sacher","Film","Trastevere arthouse cinema at Largo Ascianghi 1 owned and programmed by director Nanni Moretti since 1991.",12.46945,41.88555
+"Cinema Quattro Fontane","Film","Historic cinema at Via delle Quattro Fontane 23 and classic Rome premiere house.",12.49080,41.90180
+"Cinema Farnese","Film","1930s independent cinema at Campo de' Fiori 56 central to Rome's repertory and festival culture.",12.47205,41.89525
+"Casa del Cinema","Film","Cultural cinema center inside Villa Borghese (Largo Marcello Mastroianni 1) housed in the historic Casina delle Rose.",12.48940,41.91180
+"Bar San Calisto","Film & Pop Culture","1960s Trastevere bar at Piazza di San Calisto 3 frequented by Pier Paolo Pasolini and featured in The Talented Mr. Ripley (1999).",12.46972,41.88895
+"Piazza Santa Maria in Trastevere","Film","Historic Trastevere square featured in Fellini's Roma (1972), Nanni Moretti's Caro Diario (1993), and Woody Allen's To Rome with Love.",12.46972,41.88944
+"Viale di Trastevere","Film","Major Trastevere thoroughfare featured in Vittorio De Sica's Bicycle Thieves (1948) and Nanni Moretti's Vespa sequence in Caro Diario.",12.47055,41.88500
+"Porta Portese","Film & Pop Culture","Sunday flea market at Via Portuense celebrated in Vittorio De Sica's Bicycle Thieves (1948) and Claudio Baglioni's 1972 song.",12.47389,41.88333
+"Ponte Sisto","Film","Pedestrian Tiber bridge linking Trastevere and Regola, featured in Fellini's Roma (1972) and Spectre (2015).",12.47083,41.89222
+"Palazzo Farnese","Music & Film","Renaissance palace at Piazza Farnese 67 housing the French Embassy; setting of Act II of Puccini's Tosca.",12.47083,41.89472
+"Basilica di Sant'Andrea della Valle","Music & Theatre","Baroque church on Corso Vittorio Emanuele II where Act I of Puccini's opera Tosca is set.",12.47444,41.89639
+"Castel Sant'Angelo","Music & Film","Papal fortress on Lungotevere Castello where Act III of Puccini's Tosca ends and where the climax of Angels & Demons occurs.",12.46639,41.90306
+"Piazza Venezia","Film & Historic","Central hub dominated by the Vittoriano monument (1911) and Palazzo Venezia, featured in Roman Holiday (1953) and Fellini's Roma.",12.48250,41.89583
+"Via dei Fori Imperiali","Film","1932 avenue between Piazza Venezia and the Colosseum featured in the Vespa chase in Roman Holiday (1953) and Caro Diario (1993).",12.48750,41.89278
+"Palazzo Barberini","Film","17th-century palace at Via delle Quattro Fontane 13 serving as Princess Ann's diplomatic residence in Roman Holiday (1953).",12.49028,41.90333
+"Galleria Colonna (Galleria Alberto Sordi)","Film","1922 Art Nouveau shopping arcade on Via del Corso featured in Roman Holiday (1953) and Fellini's La Dolce Vita.",12.48083,41.90111
+"Fontana delle Tartarughe","Film & Literary","Piazza Mattei fountain in the Jewish Ghetto featured in The Talented Mr. Ripley (1999) and Patricia Highsmith's novel.",12.47750,41.89389
+"Caffè Sant'Eustachio","Pop Culture","1938 coffee roastery at Piazza di Sant'Eustachio 82 famous for its secret-recipe crema and literary/political regulars.",12.47545,41.89845
+"Antico Caffè della Pace","Film & Literary","Historic 1891 café near Piazza Navona (Via della Pace 3) featured in Woody Allen's To Rome with Love (2012) and Eat Pray Love.",12.47180,41.89985
+"Babington's Tea Rooms","Literary","1893 Victorian tearoom at Piazza di Spagna 23 founded for English travelers and writers visiting the Spanish Steps.",12.48240,41.90595
+"Libreria Spazio Sette","Literary","Historic bookshop inside the 17th-century Palazzo Cavallerini Lazzaroni at Via dei Barbieri 7.",12.47595,41.89550
+"Casa Museo Mario Praz","Literary","Apartment museum at Via Zanardelli 1 housing the Empire-style collection of literary critic Mario Praz (The Romantic Agony).",12.47250,41.90139
+"Casa Museo Luigi Pirandello","Literary","Apartment at Via Antonio Bosio 13B where Nobel laureate playwright Luigi Pirandello lived from 1933 until his death in 1936.",12.51333,41.91639
+"Piazza Bologna","Film & Pop Culture","1930s residential square featured in Nanni Moretti's Ecce Bombo (1978) and Caro Diario (1993).",12.52056,41.91333
+"Garbatella (Piazza Benedetto Brin)","Film & Pop Culture","1920s garden-suburb district featured in Nanni Moretti's Caro Diario (1993), Rossellini's Europa '51, and Ettore Scola's C'eravamo tanto amati.",12.48667,41.86306
+"Parco degli Acquedotti","Film","Parkland in Appio Claudio where Anita Ekberg's arrival and the opening helicopter flight in Fellini's La Dolce Vita (1960) were filmed.",12.55944,41.84694
+"Via Appia Antica (Cecilia Metella)","Film","Historic stretch of the Appian Way featured in Fellini's La Dolce Vita, Pasolini's Mamma Roma, and Rossellini's Paisà.",12.52111,41.85222
+"Parco Archeologico di Centocelle / Via del Mandrione","Film & Literary","Eastern Rome railway arch neighborhood documented in Pier Paolo Pasolini's Ragazzi di vita and Fellini's Le notti di Cabiria.",12.53611,41.87806
+"Pigneto (Via Fanfulla da Lodi)","Film & Literary","Working-class neighborhood where Roberto Rossellini filmed Rome, Open City (1945) and Pasolini filmed Accattone (1961).",12.52889,41.88917
+"Necci dal 1924","Film & Literary","1924 Pigneto café and bar at Via Fanfulla da Lodi 68 used as a production base by Pier Paolo Pasolini during Accattone (1961).",12.52895,41.88925
+"Piazza Vittorio Emanuele II","Film & Literary","19th-century Umbertine arcaded square in Esquilino featured in Bicycle Thieves (1948) and Carlo Emilio Gadda's That Awful Mess on Via Merulana.",12.50472,41.89472
+"Via Merulana 219","Literary","Esquilino apartment building that serves as the central murder scene in Carlo Emilio Gadda's 1957 modernist novel Quer pasticciaccio brutto de via Merulana.",12.50250,41.89083
+"Palazzo Brancaccio","Film","Late-19th-century palace at Viale del Monte Oppio 7 featured in Roman Holiday (1953) and Fellini's Roma (1972).",12.49861,41.89472
+"Basilica di Santa Maria Maggiore","Film","Papal basilica on Piazza di Santa Maria Maggiore featured in Fellini's Le notti di Cabiria (1957) and Roma (1972).",12.49833,41.89750
+"Stazione Roma Ostiense","Film","1940 rationalist station at Piazzale dei Partigiani featured in Rossellini's Rome, Open City (1945) and Ferzan Özpetek's Le fate ignoranti.",12.48139,41.87278
+"Gasometro (Ostiense)","Film & Pop Culture","1937 iron gas holder on Via del Commercio, an industrial icon in Ferzan Özpetek's Le fate ignoranti and Bernardo Bertolucci's La Luna.",12.47639,41.87111
+"Monte Testaccio","Film & Pop Culture","Artificial hill in Testaccio lined with historic wine cellars and trattorias featured in Dino Risi's Il sorpasso and Ettore Scola films.",12.47556,41.87583
+"Ex Mattatoio (Testaccio)","Pop Culture","1888–1891 former slaughterhouse at Piazza Orazio Giustiniani 4, now a major contemporary arts and music venue.",12.47278,41.87556
+"Ponte Milvio","Film & Pop Culture","Historic northern Tiber bridge immortalized as a 2000s pop-culture padlock ritual site via Federico Moccia's novel Ho voglia di te.",12.46694,41.93556
+"Auditorium Parco della Musica","Music & Theatre","Renzo Piano's 2002 concert complex at Viale Pietro de Coubertin 30, home to the Accademia Nazionale di Santa Cecilia and Rome Film Fest.",12.47500,41.92917
+"Stadio Olimpico","Pop Culture","1953 stadium in the Foro Italico complex that hosted the 1960 Summer Olympics, 1990 FIFA World Cup final, and major stadium concerts.",12.45472,41.93417
+"Palazzo dello Sport (PalaEUR)","Music & Pop Culture","Pier Luigi Nervi's 1960 modernist arena at Piazzale dello Sport 1, venue for The Beatles' 1965 Rome concerts and 1960 Olympic basketball.",12.46750,41.82556
+"Teatro Sistina","Music & Theatre","1949 theater at Via Sistina 129 central to post-war Italian musical comedy (Garinei & Giovannini), Totò, and Alberto Sordi.",12.48667,41.90417
+"Teatro Argentina","Music & Theatre","1732 theatre at Largo di Torre Argentina 52 where Gioachino Rossini premiered The Barber of Seville in 1816.",12.47639,41.89556
+"Teatro Eliseo","Music & Theatre","1900 theatre at Via Nazionale 183 where Luchino Visconti, Anna Magnani, and Eduardo De Filippo staged landmark 20th-century productions.",12.48833,41.89861
+"Salone Margherita","Music & Cabaret","1898 Belle Époque café-chantant and variety theater at Via dei Due Macelli 75, home of the Bagaglino political cabaret.",12.48361,41.90361
+"Teatro Ambra Jovinelli","Music & Theatre","1906 Art Nouveau variety theater in Esquilino (Via Guglielmo Pepe 43) where Totò, Ettore Petrolini, and Anna Magnani performed.",12.50528,41.89778
+"Teatro Brancaccio","Music & Theatre","1916 theater at Via Merulana 244 famous for variety revues, Totò, Anna Magnani, and 20th-century concerts including Jimi Hendrix (1968).",12.50083,41.89361
+"Alexanderplatz Jazz Club","Music & Pop Culture","Founded in 1983 at Via Ostia 9 in Prati; Rome's oldest jazz club, having hosted Chet Baker, Wynton Marsalis, and Lee Konitz.",12.45417,41.90944
+"Gregory's Jazz Club","Music & Pop Culture","Intimate jazz club at Via Gregoriana 54A near the Spanish Steps anchoring Rome's modern live jazz scene.",12.48472,41.90528
+"Big Mama (Trastevere)","Music & Pop Culture","Historic 1984 blues and rock club at Vicolo di San Francesco a Ripa 18 that anchored Rome's live music scene for decades.",12.47278,41.88611
+"Hotel Hassler Roma","Film & Pop Culture","1893 luxury hotel atop the Spanish Steps (Piazza Trinità dei Monti 6), a longtime favorite of Audrey Hepburn, Federico Fellini, and visiting stars.",12.48333,41.90611
+"Hotel Excelsior (The Westin Excelsior)","Film & Pop Culture","1906 Beaux-Arts hotel at Via Vittorio Veneto 125 that housed the Hollywood on the Tiber cast and crew of Ben-Hur and La Dolce Vita.",12.48917,41.90667
+"Harry's Bar Roma","Film & Pop Culture","1960s Via Veneto cocktail bar at Via Vittorio Veneto 150 frequented by Federico Fellini, Frank Sinatra, and Anita Ekberg.",12.48861,41.90833
+"Café de Paris (Via Veneto)","Film & Pop Culture","1956 Via Veneto café at Via Vittorio Veneto 90 immortalized in Fellini's La Dolce Vita (1960).",12.48944,41.90583
+"Doney (Via Veneto)","Film & Pop Culture","Historic 19th-century café at Via Vittorio Veneto 145 where writers, journalists, and paparazzi gathered during the Dolce Vita years.",12.48889,41.90778
+"Giolitti","Pop Culture","1900 gelateria at Via degli Uffici del Vicario 40 frequented by Gregory Peck and Audrey Hepburn during Roman Holiday and Pope John Paul II.",12.47750,41.90056
+"Bar Tre Scalini","Film & Pop Culture","Historic café at Piazza Navona 28 famous for its 1946 tartufo gelato and appearances in Italian cinema.",12.47306,41.89806
+"Piazza di Pietra","Film","Square framed by the Hadrianeum colonnade featured in Fellini's Roma (1972) and The Talented Mr. Ripley (1999).",12.47917,41.90000
+"Piazza Mattei","Film","Intimate Jewish Ghetto square featured in The Talented Mr. Ripley (1999) and Mario Monicelli's films.",12.47750,41.89389
+"Portico d'Ottavia","Film & Historic","Historic Jewish Ghetto gateway featured in Vittorio De Sica's The Garden of the Finzi-Continis and Ettore Scola's Concorrenza sleale.",12.47833,41.89250
+"Isola Tiberina","Film & Pop Culture","Tiber island home to the annual Isola del Cinema summer film festival and featured in Rossellini's Paisà.",12.47778,41.89083
+"Gianicolo (Terrazza del Gianicolo)","Film & Pop Culture","19th-century Garibaldi memorial terrace overlooking Rome, featured in Paolo Sorrentino's The Great Beauty (La Grande Bellezza, 2013).",12.46139,41.89139
+"Fontana dell'Acqua Paola (Il Fontanone)","Film","Monumental Janiculum fountain featured in the opening choral scene of Paolo Sorrentino's The Great Beauty (2013) and Three Coins in the Fountain.",12.46444,41.88889
+"Villa Medici (Accademia di Francia)","Film & Art","Seat of the French Academy in Rome since 1803 (Viale della Trinità dei Monti 1), featured in Fellini's Roma and Sorrentino's The Great Beauty.",12.48250,41.90833
+"Terrazza del Pincio","Film","1816 Valadier-designed viewpoint above Piazza del Popolo featured in Fellini's La Dolce Vita, Roman Holiday, and Bicycle Thieves.",12.47889,41.91111
+"Villa Borghese (Laghetto / Esculapio)","Film","19th-century landscaped gardens featured in Vittorio De Sica's Bicycle Thieves (1948) and Fellini's Le notti di Cabiria.",12.48389,41.91361
+"Palazzo Barberini Cinema / Via delle Quattro Fontane","Film","Intersection of four 16th-century fountains referenced in Fellini's Roma and featured in The Talented Mr. Ripley.",12.49056,41.90222
+"EUR Laghetto (Passeggiata del Giappone)","Film & Pop Culture","1950s modernist lake and cherry-blossom promenade in EUR featured in Michelangelo Antonioni's L'Eclisse (1962).",12.46861,41.82861
