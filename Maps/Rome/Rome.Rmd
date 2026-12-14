@@ -1,0 +1,155 @@
+---
+title: "Rome: Cinema, Literature & Cultural Landmarks"
+output: html_document
+---
+
+```{r rome_setup, include=FALSE}
+library(leaflet)
+library(leaflet.extras)
+library(tidyverse)
+```
+
+### Rome 
+
+<h3> Rome City Centre </h3>
+
+This interactive map charts 100 post-1750 cultural landmarks across Rome, focusing on cinema, literature, music, and popular culture while intentionally leaving classical antiquity aside. Rather than treating the city solely as an open-air museum of ruins, it traces Rome’s modern creative pulse—from the Romantic poets gathered around Piazza di Spagna and Antico Caffè Greco to the postwar streets of Alberto Moravia, Pier Paolo Pasolini, and Elsa Morante.
+
+Cinema anchors the geography, linking Cinecittà Studios and the Centro Sperimentale di Cinematografia with iconic shooting locations from Federico Fellini’s La Dolce Vita and Roma, Roberto Rossellini’s neorealist landmarks, and Nanni Moretti’s neighborhood haunts. Color-coded markers group sites by theme, spanning opera houses, jazz clubs, literary house museums, and Dolce Vita cafés, offering a layered, walkable portrait of Rome’s artistic life over the past two and a half centuries.
+
+
+
+```{r include= FALSE, echo=FALSE, warning=FALSE, message=FALSE}
+myDF <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Rome/Rome_Locations.csv")
+
+# Map each Category to a valid awesomeIcons markerColor
+myDF <- myDF %>%
+  mutate(
+    marker_color = case_when(
+      # Core Film & Cinema
+      Category == "Film" ~ "red",
+      Category == "Film & Pop Culture" ~ "lightred",
+      Category == "Film & Literary" ~ "orange",
+      Category == "Film & Art" ~ "beige",
+      Category == "Film & Historic" ~ "darkred",
+      
+      # Core Literary
+      Category == "Literary" ~ "green",
+      Category == "Historic & Literary" ~ "darkgreen",
+      Category == "Literary & Theatre" ~ "lightgreen",
+      
+      # Core Music, Theatre & Cabaret
+      Category == "Music & Theatre" ~ "purple",
+      Category == "Music & Cabaret" ~ "darkpurple",
+      Category == "Music & Film" ~ "pink",
+      Category == "Music & Pop Culture" ~ "cadetblue",
+      
+      # Pop Culture
+      Category == "Pop Culture" ~ "blue",
+      
+      # Fallback
+      TRUE ~ "gray"
+    )
+  )
+```
+
+```{r echo=FALSE}
+icons <- awesomeIcons(
+  icon = "bookmark",
+  iconColor = "white",
+  library = "fa",
+  markerColor = myDF$marker_color
+)
+
+m <- myDF %>%
+  leaflet(width = "100%", height = "650px") %>%
+  addTiles() %>%
+  setView(lng = 12.4820, lat = 41.8980, zoom = 13) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = icons,
+    popup = ~paste0("<b>", Location, "</b><br><i>", Category, "</i><br>", Description)
+  )
+
+m
+```
+
+### Roman Holiday (1953) — Filming Locations
+
+This project maps twenty filming locations across Rome featured in William Wyler’s 1953 classic Roman Holiday, tracing the full arc of Princess Ann’s unscripted day in the city. Built with R and the leaflet package, the interactive map pairs geographic coordinates with custom color-coded markers and Font Awesome icons to distinguish story beats—from the diplomatic halls of Palazzo Barberini and Joe Bradley’s Via Margutta apartment to the Vespa route around the Colosseum, the Mouth of Truth, and the riverside escape beneath Castel Sant’Angelo. Clicking any marker reveals scene notes and historical context, turning Rome’s streets into a navigable film itinerary.
+
+<style type="text/css">
+.main-container {
+  max-width: 95% !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+</style>
+
+```{r roman_holiday_setup, include=FALSE}
+library(leaflet)
+library(leaflet.extras)
+library(tidyverse)
+```
+
+
+
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+# Replace with your local file path or GitHub raw CSV URL
+roman_holiday_df <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Rome/Roman_Holiday.csv")
+
+# Map narrative categories to supported awesomeIcons colors and Font Awesome icons
+roman_holiday_df <- roman_holiday_df %>%
+  mutate(
+    marker_color = case_when(
+      Category == "Opening Credits" ~ "lightgray",
+      Category == "Embassy & Interiors" ~ "darkpurple",
+      Category == "Meet-Cute & Night Scenes" ~ "darkblue",
+      Category == "Joe's Apartment" ~ "cadetblue",
+      Category == "Morning Stroll" ~ "lightgreen",
+      Category == "Vespa Tour" ~ "orange",
+      Category == "Parade & Vespa Tour" ~ "beige",
+      Category == "Café & Paparazzi" ~ "green",
+      Category == "Iconic Scenes" ~ "red",
+      Category == "Evening Dance & Escape" ~ "purple",
+      Category == "Finale" ~ "darkred",
+      Category == "Studio Production" ~ "gray",
+      TRUE ~ "blue"
+    ),
+    icon_name = case_when(
+      Category %in% c("Vespa Tour", "Parade & Vespa Tour") ~ "motorcycle",
+      Category == "Café & Paparazzi" ~ "camera",
+      Category == "Embassy & Interiors" ~ "university",
+      Category == "Joe's Apartment" ~ "home",
+      Category == "Evening Dance & Escape" ~ "music",
+      Category == "Studio Production" ~ "film",
+      Category == "Iconic Scenes" ~ "star",
+      TRUE ~ "map-marker"
+    )
+  )
+
+icons <- awesomeIcons(
+  icon = roman_holiday_df$icon_name,
+  iconColor = "white",
+  library = "fa",
+  markerColor = roman_holiday_df$marker_color
+)
+
+m <- roman_holiday_df %>%
+  leaflet(width = "100%", height = "650px") %>%
+  addTiles() %>%
+  setView(lng = 12.4820, lat = 41.8985, zoom = 14) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = icons,
+    popup = ~paste0(
+      "<b>", Location, "</b><br>",
+      "<i>", Category, "</i><br>",
+      Description
+    )
+  )
+
+m
+```
