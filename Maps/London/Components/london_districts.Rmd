@@ -4,7 +4,7 @@ library(dplyr)
 library(leaflet)
 
 London_Data_DF <- read_csv(
-  "[https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/London/london_leaflet_master_locations.csv](https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/London/london_leaflet_master_locations.csv)",
+  "https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/London/london_leaflet_master_locations.csv",
   show_col_types = FALSE
 )
 
@@ -48,6 +48,19 @@ m_soho <- leaflet(soho_df) %>%
     icon = soho_icons,
     label = ~Location,
     popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  ) %>%
+  addLegend(
+    position = "bottomright",
+    colors = c("#f69730", "#d252b9", "#38aadd", "#d63e2a", "#436978"),
+    labels = c(
+      "Historically Significant Pubs",
+      "Music & Cabaret",
+      "Literary & Intellectual Soho",
+      "Theatre & Cinema",
+      "Historic Landmarks & Architecture"
+    ),
+    title = "Soho Categories",
+    opacity = 0.9
   )
 
 m_soho

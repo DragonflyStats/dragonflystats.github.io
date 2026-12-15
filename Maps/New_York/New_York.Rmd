@@ -1,19 +1,13 @@
 
 ### New York
 
-```{r echo=FALSE}
-library(leaflet)
-library(leaflet.extras)
-library(tidyverse)
-
-myDF <- read.csv("https://raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
-
+```{r echo=FALSE, include=FALSE}
 
 
 library(leaflet)
 library(leaflet.extras)
 library(tidyverse)
-myDF <- read.csv("https://raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
+myDF <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/New_York/New_York_Locations.csv")
 m <- myDF %>% leaflet() %>%
   addTiles() %>%  # Add default OpenStreetMap map tiles
   setView(lng = -73.99, lat = 40.7506832232061 , zoom = 12) %>%
@@ -74,7 +68,7 @@ icons_Black <- awesomeIcons(
   markerColor = "gray"
 )
 
-myDF <- read.csv("https://raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
+#myDF <- read.csv("https://raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
 m <- myDF %>% leaflet() %>%
   addTiles() %>%  # Add default OpenStreetMap map tiles
   setView(lng = -73.99, lat = 40.7506832232061 , zoom = 14) %>%
@@ -92,7 +86,7 @@ m
 
 ```{r echo=FALSE}
 
-myDF <- read.csv("https://raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
+# myDF <- read.csv("https://raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
 m <- myDF %>% leaflet() %>%
   addTiles() %>%  # Add default OpenStreetMap map tiles
   setView(lng = -73.92541052547556, lat = 40.76195824916284 , zoom = 14) %>%
