@@ -436,6 +436,16 @@ Column {.tabset}
 ```
 
 
+Paris {data-navmenu="Maps"}
+===========================================
+
+Column {.tabset}
+--------------------
+
+```{r child="maps/Paris/Paris.Rmd"}
+```
+
+
 Salzburg {data-navmenu="Maps"}
 ===========================================
 

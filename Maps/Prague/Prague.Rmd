@@ -1,165 +1,125 @@
-
-
-### All Prague
-
-```{r echo=FALSE}
+```{r prague_setup, include=FALSE}
 library(leaflet)
 library(leaflet.extras)
 library(tidyverse)
 
-myDF <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Prague/Prague_Locations.csv")
+myDF <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Prague/Prague_Locations.csv") %>%
+  mutate(
+    Category = trimws(Category),
+    marker_color = case_when(
+      # Prague Fringe
+      Category == "Prague Fringe" ~ "red",
 
+      # Film
+      Category %in% c("Film", "Film & Landmark", "Film & Museum") ~ "lightred",
 
-m <- myDF %>% leaflet() %>%
-  addTiles() %>%  # Add default OpenStreetMap map tiles
-  setView(lng = 14.404229821523053, lat = 50.088204365441726, zoom = 14) %>%
-  addMarkers(lng= myDF$Longtitude, lat= myDF$Latitude,popup=myDF$Location)
-m
+      # Literary
+      Category %in% c("Literary", "Literary & Art", "Literary & Cabaret", "Literary & Landmark", "Literary & Theatre") ~ "green",
+
+      # Music, Theatre & Cabaret
+      Category %in% c("Music & Cabaret", "Music & Theatre", "Music & Museum", "Music & Film", "Music & Landmark") ~ "purple",
+
+      # Food & Drink
+      Category == "Bar" ~ "orange",
+      Category == "Cafe" ~ "beige",
+
+      # Landmarks, Museums, Accommodation & Transit
+      Category %in% c("Landmark", "Museum") ~ "cadetblue",
+      Category == "Hotel or Hostel" ~ "blue",
+      Category == "Shops & Public Transport" ~ "gray",
+
+      TRUE ~ "darkblue"
+    ),
+    icon_name = case_when(
+      Category == "Prague Fringe" ~ "ticket",
+      Category %in% c("Film", "Film & Landmark", "Film & Museum") ~ "film",
+      Category %in% c("Literary", "Literary & Art", "Literary & Cabaret", "Literary & Landmark", "Literary & Theatre") ~ "book",
+      Category %in% c("Music & Cabaret", "Music & Theatre", "Music & Museum", "Music & Film", "Music & Landmark") ~ "music",
+      Category == "Bar" ~ "beer",
+      Category == "Cafe" ~ "coffee",
+      Category %in% c("Landmark", "Museum") ~ "university",
+      Category == "Hotel or Hostel" ~ "bed",
+      Category == "Shops & Public Transport" ~ "train",
+      TRUE ~ "map-marker"
+    )
+  )
+
+make_prague_icons <- function(df) {
+  awesomeIcons(
+    icon = df$icon_name,
+    iconColor = "white",
+    library = "fa",
+    markerColor = df$marker_color
+  )
+}
 ```
 
+### All Prague
 
-
-### Prague City Centre 
-
-```{r echo=FALSE}
-
-icons_Green <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "green"
-)
-
-
-icons_Red <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "lightred"
-)
-
-icons_Yellow <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "orange"
-)
-
-
-icons_Blue <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "lightblue"
-)
-
-
-
-icons_Purple <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "darkpurple"
-)
-
-icons_Black <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "gray"
-)
-
-myDF <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Prague/Prague_Locations.csv")
-
-
-m <- myDF %>% leaflet() %>%
-  addTiles() %>%  # Add default OpenStreetMap map tiles
-  setView(lng = 14.408229821523053, lat = 50.0877397, zoom = 15) %>%
-  addMarkers(lng= myDF$Longtitude, lat= myDF$Latitude,popup=myDF$Location)
-
-m
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+myDF %>%
+  leaflet(width = "100%") %>%
+  addTiles() %>%
+  setView(lng = 14.4210, lat = 50.0855, zoom = 13) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = make_prague_icons(myDF),
+    popup = ~paste0("<b>", Location, "</b><br><i>", Category, "</i><br>", Description)
+  )
 ```
 
+### Prague City Centre
 
-
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+myDF %>%
+  leaflet(width = "100%") %>%
+  addTiles() %>%
+  setView(lng = 14.4150, lat = 50.0865, zoom = 14) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = make_prague_icons(myDF),
+    popup = ~paste0("<b>", Location, "</b><br><i>", Category, "</i><br>", Description)
+  )
+```
 
 ### Prague 7
 
-<h4>Prague 7</h4>
+<h4>Prague 7 (Holešovice & Letná)</h4>
 
-```{r echo=FALSE}
-library(leaflet)
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+prague7_df <- myDF %>%
+  filter(Y >= 50.0940, X >= 14.4150, X <= 14.4550)
 
-m <- leaflet() %>%
-  addTiles() %>%  # Add default OpenStreetMap map tiles
-  setView(lng = 14.451190190093318, lat = 50.081034832488875, zoom = 16) %>%
-  addMarkers(lng=-0.132908, lat=51.5165172, popup="Bradley's Spanish Bar") %>%
-  addMarkers(lng=-0.1319526, lat=51.5124381, popup="The French House")
-
-m  # Print the map
-
+prague7_df %>%
+  leaflet(width = "100%") %>%
+  addTiles() %>%
+  setView(lng = 14.4350, lat = 50.1015, zoom = 14) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = make_prague_icons(prague7_df),
+    popup = ~paste0("<b>", Location, "</b><br><i>", Category, "</i><br>", Description)
+  )
 ```
-
-
-
 
 ### Prague Fringe Festival Venues
 
 <h4>Prague Fringe Festival Venues</h4>
 
-```{r echo=FALSE}
-library(leaflet)
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+fringe_df <- myDF %>%
+  filter(Category == "Prague Fringe")
 
-m <- leaflet() %>%
-  addTiles() %>%  # Add default OpenStreetMap map tiles
-  setView(lng = 14.404465855904965, lat = 50.088280086105584, zoom = 16) %>%
-  addMarkers(lng=14.1102952, lat=51.5134326, popup="Oliver Goldsmith's Grave") %>%
-  addMarkers(lng=14.1074333, lat=51.5140786, popup="Beseda")
-
-m  # Print the map
-
+fringe_df %>%
+  leaflet(width = "100%") %>%
+  addTiles() %>%
+  setView(lng = 14.4055, lat = 50.0875, zoom = 15) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = make_prague_icons(fringe_df),
+    popup = ~paste0("<b>", Location, "</b><br><i>", Category, "</i><br>", Description)
+  )
 ```
-
-
-Using the {leaflet} R package {data-navmenu="Talks and Workshops"}
-======================================
-
-Column {.tabset}
-------------------
-
-### Colour Test 1
-
-```{r}
-# first 20 quakes
-df.20 <- quakes[1:20,]
-
-getColor <- function(quakes) {
-  sapply(quakes$mag, function(mag) {
-  if(mag <= 4) {
-    "green"
-  } else if(mag <= 5) {
-    "orange"
-  } else {
-    "red"
-  } })
-}
-
-getColor(df.20)
-```
-
-### Colour Test 2
-
-```{r}
-icons <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = getColor(df.20)
-)
-
-leaflet(df.20) %>% addTiles() %>%
-  addAwesomeMarkers(~long, ~lat, icon=icons, label=~as.character(mag))
-
-
-```
-

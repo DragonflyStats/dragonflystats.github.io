@@ -1,23 +1,152 @@
-Location,Latitude,Longtitude,Type
-žižkov TV Tower,50.0811321,14.4481607,Landmark
-Obecní Dům,50.08747976549274, 14.428112644330833,Landmark
-The Alchemist Bar,50.0846219,14.4204355,Bar
-Cafe Pod Lipami,50.100356327212026,14.421253096863305,Cafe
-ART CAFÉ 14 - GALERIE BOŘKA ŠÍPKA - ART RESIDENCE PRAGUE,50.0874535,14.3971042,Cafe
-Malostranská beseda,50.088367871525286,14.40477763919127,Prague Fringe
-Divadlo Inspirace,50.08849395717344,14.401991596862558,Prague Fringe
-A Studio Rubín,50.08749100675154,14.402854981519969,Prague Fringe
-Charles Bridge Comedy Club,50.087386122988626,14.406527839191208,Prague Fringe
-On The Roc's,50.0876729,14.4006244,Prague Fringe
-Mlýnská kavárna,50.082700908529524, 14.40691175595891,Bar
-Museum of Alchemists and Magicians of Old Prague,50.08808598547904,14.398822882770277,Prague Fringe
-Míšeňská Cafe,50.08767305531143,14.408011571053533,Prague Fringe
-ROESEL Beer & Food,50.087482320884035, 14.405743654417458,Prague Fringe
-Mucha Museum,50.08427978168806,14.427509552684096,Museum
-Vyšehrad Cemetery,50.0647238,14.415525,Landmark
-Cafe Slavia,50.081515186554185, 14.413655127242382,Landmark
-Tesco (Smichov),50.0721476,14.4011525,Shops & Public Transport
-Florenc Bus Terminal,50.089300784104,14.440323787819848,Shops & Public Transport 
-Vila Lanna,50.1024568,14.4046821,Hotel or Hostel
-Clown & Bard Hostel,50.08264613353047,14.44668719686217,Hotel or Hostel
-Duende,50.08422562852985, 14.414175653507753,Bar
+Location,Category,Description,X,Y
+"Žižkov TV Tower","Landmark","216-meter modernist television tower built 1985–1992 in Žižkov featuring David Černý's giant crawling baby sculptures.",14.4481607,50.0811321
+"Obecní dům (Municipal House)","Landmark","1912 Art Nouveau civic building on Náměstí Republiky housing Smetana Hall and interiors decorated by Alfons Mucha.",14.4281126,50.0874798
+"The Alchemist Bar","Bar","Theatrical cocktail bar at Provaznická 1 in Staré Město inspired by Rudolfine alchemy.",14.4204355,50.0846219
+"Cafe Pod Lipami","Cafe","Neighborhood café at Čechova 1 in Bubeneč near Stromovka park.",14.4212531,50.1003563
+"ART CAFÉ 14 - Galerie Bořka Šípka","Cafe","Art café and glass-design gallery in Malá Strana showcasing works by Czech architect and designer Bořek Šípek.",14.3971042,50.0874535
+"Malostranská beseda","Prague Fringe","Historic Malá Strana town hall and multi-stage cultural venue on Malostranské náměstí hosting Prague Fringe performances.",14.4047776,50.0883679
+"Divadlo Inspirace","Prague Fringe","Intimate studio theatre inside the Liechtenstein Palace (HAMU) on Malostranské náměstí used as a Prague Fringe venue.",14.4019916,50.0884940
+"A Studio Rubín","Prague Fringe","Underground studio theatre on Malostranské náměstí central to Prague's independent theatre and Prague Fringe.",14.4028550,50.0874910
+"Charles Bridge Comedy Club","Prague Fringe","Comedy cellar at Mostecká 48 near Charles Bridge hosting stand-up and Prague Fringe shows.",14.4065278,50.0873861
+"On The Roc's","Prague Fringe","Malá Strana venue near Malostranské náměstí featured on the Prague Fringe circuit.",14.4006244,50.0876729
+"Mlýnská kavárna","Bar","Bohemian riverside café and bar on Kampa Island beside the Čertovka millstream.",14.4069118,50.0827009
+"Museum of Alchemists and Magicians of Old Prague","Prague Fringe","Jánský vršek museum and courtyard stage in Malá Strana hosting Prague Fringe performances.",14.3988229,50.0880860
+"Míšeňská Cafe","Prague Fringe","Cozy café-venue on Míšeňská street in Malá Strana just off Charles Bridge used during Prague Fringe.",14.4080116,50.0876731
+"ROESEL Beer & Food","Prague Fringe","Craft beer pub and bistro at Mostecká 20 in Malá Strana serving as a Prague Fringe hub and venue.",14.4057437,50.0874823
+"Mucha Museum","Museum","Museum at Panská 7 in Nové Město dedicated to Art Nouveau painter and poster artist Alfons Mucha.",14.4275096,50.0842798
+"Vyšehrad Cemetery (Slavín)","Landmark","National burial ground at Vyšehrad containing the graves of Antonín Dvořák, Bedřich Smetana, Karel Čapek, and Alfons Mucha.",14.4155250,50.0647238
+"Café Slavia","Landmark","1884 riverfront grand café on Národní třída opposite the National Theatre, historically frequented by poets, dissidents, and Václav Havel.",14.4136551,50.0815152
+"Tesco (Smíchov)","Shops & Public Transport","Major shopping center and supermarket at Nový Smíchov beside Anděl metro and tram interchange.",14.4011525,50.0721476
+"Florenc Bus Terminal","Shops & Public Transport","Prague's main international and intercity coach station on Křižíkova in Karlín.",14.4403238,50.0893008
+"Vila Lanna","Hotel or Hostel","1872 Neo-Renaissance villa and academic guesthouse at V Sadech 1 in Bubeneč.",14.4046821,50.1024568
+"Clown & Bard Hostel","Hotel or Hostel","Long-running backpacker hostel and basement bar at Bořivojova 102 in Žižkov.",14.4466872,50.0826461
+"Duende","Bar","Art-filled bohemian bar at Karoliny Světlé 30 in Staré Město.",14.4141757,50.0842256
+"Divadlo Kampa","Prague Fringe","Independent theatre on Nosticova in Malá Strana hosting experimental drama and Prague Fringe productions.",14.4063500,50.0848500
+"Divadlo Na Prádle","Prague Fringe","Theatre and gallery complex at Besední 3 in Malá Strana serving as a longtime Prague Fringe venue.",14.4055500,50.0836500
+"Kavárna 3+1","Prague Fringe","Intimate café and Fringe performance space at Plaská 10 in Malá Strana.",14.4044500,50.0826500
+"Velvety Club","Prague Fringe","Cellar performance space in Malá Strana featured in Prague Fringe programming.",14.4058500,50.0872500
+"Divadlo v Celetné","Prague Fringe","Historic Old Town theatre at Celetná 17 hosting Czech drama and festival productions.",14.4245500,50.0872500
+"Divadlo Archa","Prague Fringe","Avant-garde contemporary theatre and music venue at Na Poříčí 26.",14.4329500,50.0898500
+"NoD (Experimental Space)","Prague Fringe","Experimental theatre, gallery, and café above Roxy at Dlouhá 33.",14.4252500,50.0906500
+"Alfred ve dvoře","Prague Fringe","Independent physical and experimental theatre tucked in a courtyard at Františka Křížka 36 in Holešovice.",14.4316500,50.1011500
+"La Fabrika","Prague Fringe","Converted factory complex at Komunardů 30 in Holešovice hosting nouveau cirque, theatre, and concerts.",14.4488500,50.1041500
+"Jatka78","Prague Fringe","Contemporary circus and physical theatre venue in Hall 7 & 8 of the Holešovice Market.",14.4455500,50.0994500
+"Švandovo divadlo","Prague Fringe","Historic 1881 theatre at Štefánikova 57 in Smíchov.",14.4041500,50.0772500
+"Divadlo Na zábradlí (Theatre on the Balustrade)","Literary & Theatre","Avant-garde Old Town theatre at Anenské náměstí 5 where Václav Havel began his dramatic career.",14.4143500,50.0858500
+"Národní divadlo (National Theatre)","Music & Theatre","1881 Neo-Renaissance flagship theatre of Czech opera, ballet, and drama on Národní třída.",14.4136100,50.0811100
+"Stavovské divadlo (Estates Theatre)","Music & Film","1783 Neoclassical theatre on Ovocný trh where Mozart conducted the premiere of Don Giovanni (1787) and Miloš Forman filmed Amadeus.",14.4233300,50.0858300
+"Státní opera (State Opera)","Music & Theatre","1888 Neo-Renaissance opera house at Wilsonova 4 beside the National Museum.",14.4327800,50.0802800
+"Rudolfinum (Dvořák Hall)","Music & Theatre","1885 Neo-Renaissance concert hall on Náměstí Jana Palacha, home of the Czech Philharmonic Orchestra.",14.4152800,50.0897200
+"Divadlo Hybernia","Music & Theatre","Empire-style theatre on Náměstí Republiky staging musicals and concerts.",14.4288900,50.0872200
+"Hudební divadlo Karlín","Music & Theatre","1881 Baroque-revival musical theatre at Křižíkova 10 in Karlín.",14.4394400,50.0908300
+"Divadlo Semafor","Music & Cabaret","Legendary 1959 small-form theatre and cabaret founded by Jiří Suchý and Jiří Šlitr, now in Dejvice.",14.3991700,50.1005600
+"Divadlo Járy Cimrmana (Žižkovské divadlo)","Music & Cabaret","Home stage of the beloved satirical Jára Cimrman Theatre at Štítného 5 in Žižkov.",14.4472200,50.0855600
+"Reduta Jazz Club","Music & Cabaret","Historic 1958 jazz club at Národní 20 where US President Bill Clinton famously played saxophone in 1994.",14.4191700,50.0822200
+"Agharta Jazz Centrum","Music & Cabaret","Intimate 14th-century vaulted jazz cellar at Železná 16 near Old Town Square.",14.4216700,50.0863900
+"Jazz Dock","Music & Cabaret","Modern glass-walled jazz and blues club floating on the Vltava at Janáčkovo nábřeží 2.",14.4083300,50.0766700
+"Ungelt Jazz & Blues Club","Music & Cabaret","Brick-vaulted cellar jazz club at Týn 2 behind the Church of Our Lady before Týn.",14.4236100,50.0877800
+"U Malého Glena","Music & Cabaret","Cozy pub and basement jazz/blues club at Karmelitská 23 in Malá Strana.",14.4038900,50.0869400
+"Lucerna Music Bar","Music & Cabaret","Subterranean concert hall in the Lucerna Palace at Vodičkova 36 hosting international bands and 80s/90s club nights.",14.4252800,50.0813900
+"Palác Akropolis","Music & Cabaret","Alternative music venue, theatre, and café at Kubelíkova 27 in Žižkov.",14.4488900,50.0822200
+"Roxy Prague","Music & Cabaret","1992 electronic music club and concert hall in a former 1920s cinema at Dlouhá 33.",14.4252800,50.0905600
+"Cross Club","Music & Cabaret","Steampunk-inspired underground electronic music club and cultural center at Plynární 23 in Holešovice.",14.4427800,50.1077800
+"MeetFactory","Music & Art","International contemporary art and live music center founded by David Černý in a former Smíchov railway building.",14.4083300,50.0533300
+"Forum Karlín","Music & Cabaret","Modern concert hall and live music arena at Pernerova 51 in Karlín.",14.4494400,50.0913900
+"O2 Arena Prague","Music & Cabaret","Large multi-purpose arena at Českomoravská 17 in Libeň hosting major stadium tours.",14.4936100,50.1047200
+"Franz Kafka Museum","Literary","Museum at Cihelná 2b on the Malá Strana riverbank exploring Kafka's life and Prague's literary influence.",14.4102800,50.0880600
+"Franz Kafka Birthplace (U Radnice 5)","Literary","Birthplace of Franz Kafka beside St. Nicholas Church on Náměstí Franze Kafky.",14.4194400,50.0877800
+"Dům U Minuty (House at the Minute)","Literary","Renaissance sgraffito house on Old Town Square where Franz Kafka lived as a child (1889–1896).",14.4202800,50.0869400
+"Golden Lane No. 22 (Zlatá ulička)","Literary","Tiny blue cottage inside Prague Castle where Franz Kafka wrote stories in 1916–1917.",14.4041700,50.0919400
+"Kafka's Grave (New Jewish Cemetery)","Literary","Resting place of Franz Kafka and his parents at Izraelská 1 in Žižkov.",14.4744400,50.0805600
+"David Černý's Rotating Head of Franz Kafka","Literary & Art","11-meter kinetic mirrored sculpture at Charvátova outside Quadrio shopping center.",14.4208300,50.0816700
+"Jaroslav Hašek Monument (Žižkov)","Literary","Equestrian statue of Good Soldier Švejk author Jaroslav Hašek on Prokopovo náměstí.",14.4511100,50.0858300
+"U Kalicha (At the Chalice)","Literary","Historic pub at Na Bojišti 12 immortalized as the favorite tavern of Jaroslav Hašek's Good Soldier Švejk.",14.4272200,50.0738900
+"Karel Čapek Memorial (Strž / Vinohrady Villa)","Literary","Twin villa at Bratří Čapků 28 in Vinohrady where Karel and Josef Čapek lived and hosted the Friday Men.",14.4566700,50.0752800
+"U Zlatého tygra (At the Golden Tiger)","Literary","Traditional Pilsner beer hall at Husova 17 where writer Bohumil Hrabal held court and Václav Havel brought Bill Clinton.",14.4180600,50.0852800
+"Bohumil Hrabal Wall (Libeň)","Literary","Colorful mural tribute on Na Hrázi in Libeň marking the site of Bohumil Hrabal's former home.",14.4741700,50.1041700
+"Café Arco","Literary","Early-20th-century literary café at Hybernská 16 frequented by Franz Kafka, Max Brod, Egon Erwin Kisch, and Franz Werfel.",14.4322200,50.0866700
+"Café Louvre","Literary","1902 grand café at Národní 22 historically frequented by Franz Kafka, Albert Einstein, and Karel Čapek.",14.4188900,50.0819400
+"Kavárna Obecní dům","Literary","Opulent Art Nouveau café inside Municipal House frequented by early-20th-century Czech writers.",14.4280600,50.0875000
+"Café Savoy","Cafe","1893 Neo-Renaissance grand café at Vítězná 5 in Malá Strana with a landmark painted ceiling.",14.4072200,50.0811100
+"Café Imperial","Cafe","1914 Art Deco and Cubist ceramic-tiled café-restaurant at Na Poříčí 15.",14.4330600,50.0897200
+"Grand Cafe Orient","Cafe","Unique 1912 Czech Cubist café inside the House of the Black Madonna at Ovocný trh 19.",14.4252800,50.0869400
+"Café Montmartre (Cabaret Montmartre)","Literary & Cabaret","1911 former cabaret and café at Řetězová 7 frequented by Kafka, Hašek, and Max Brod.",14.4177800,50.0855600
+"Václav Havel Library (Knihovna Václava Havla)","Literary","Archive and cultural space at Ostrovní 13 dedicated to playwright and president Václav Havel.",14.4169400,50.0808300
+"Václav Havel's Heart (Piazzetta of the National Theatre)","Landmark","Sculptural heart monument on Náměstí Václava Havla honoring the playwright and former president.",14.4141700,50.0811100
+"Shakespeare a synové","Literary","English-language and international bookshop at Krymská 12 in Vršovice.",14.4452800,50.0713900
+"The Globe Bookstore and Cafe","Literary","Prague's oldest English-language bookstore and café (founded 1993) at Pštrossova 6 in Nové Město.",14.4163900,50.0788900
+"Klementinum (Baroque Library)","Literary & Landmark","Historic Jesuit complex at Mariánské náměstí 5 housing the 1722 Baroque Library Hall and Astronomical Tower.",14.4163900,50.0866700
+"Strahov Monastery Library","Literary & Landmark","12th-century Premonstratensian abbey on Strahovské nádvoří housing the Baroque Theological and Philosophical Library Halls.",14.3894400,50.0863900
+"Karlův most (Charles Bridge)","Film & Landmark","14th-century stone bridge featured in Mission: Impossible (1996), Amadeus (1984), and Spider-Man: Far From Home.",14.4113900,50.0863900
+"Staroměstské náměstí (Old Town Square)","Film & Landmark","Historic central square featured in Mission: Impossible (1996) and EuroTrip.",14.4211100,50.0875000
+"Pražský hrad (Prague Castle)","Film & Landmark","Vast castle complex overlooking the Vltava, featured in Amadeus, Kafka (1991), and The Illusionist.",14.4005600,50.0908300
+"Valdštejnská zahrada (Wallenstein Garden)","Film & Landmark","Early Baroque palace garden in Malá Strana featured in Amadeus (1984).",14.4063900,50.0900000
+"Kampa Island & Liechtenstein Palace","Film","Riverside island featured in Mission: Impossible (1996) during the embassy infiltration and exploding aquarium scenes.",14.4083300,50.0844400
+"Národní muzeum (National Museum)","Film & Museum","1891 Neo-Renaissance museum at the top of Wenceslas Square featured in Casino Royale (2006) as a Venetian hotel.",14.4308300,50.0791700
+"Danube House (Karlín)","Film","Modernist glass office building at Karolinská 650 used for the opening black-and-white MI6 sequence in Casino Royale (2006).",14.4413900,50.0947200
+"Barrandov Studios","Film","Historic 1931 film studio complex at Kříženeckého náměstí 322 where Amadeus, Kolya, Mission: Impossible, and Jojo Rabbit were shot.",14.3888900,50.0322200
+"Kino Lucerna","Film","1909 Art Nouveau cinema inside the Lucerna Palace at Vodičkova 36, one of Europe's oldest continuously operating cinemas.",14.4255600,50.0813900
+"Kino Světozor","Film","Historic repertory and festival cinema in the Světozor Passage at Vodičkova 41.",14.4241700,50.0816700
+"Bio Oko","Film","1940 modernist neighborhood cinema at Františka Křížka 15 in Holešovice famous for deckchair seating.",14.4308300,50.0997200
+"Kino Aero","Film","1933 art-house and cult cinema tucked into a courtyard at Biskupcova 31 in Žižkov.",14.4716700,50.0902800
+"Kino Ponrepo (National Film Archive)","Film","Historic screening hall of the Czech National Film Archive at Bartolomějská 11 in Staré Město.",14.4163900,50.0838900
+"Kino Pilotů","Film","Three-screen independent cinema at Donská 19 in Vršovice.",14.4466700,50.0719400
+"Edison Filmhub","Film","Boutique independent cinema and café at Jeruzalémská 2 near Jindřišská Tower.",14.4316700,50.0847200
+"Karel Zeman Museum","Film & Museum","Interactive museum at Saská 3 beside Charles Bridge celebrating pioneering Czech stop-motion and trick-film director Karel Zeman.",14.4077800,50.0872200
+"Národní technické muzeum (National Technical Museum)","Museum","Major science, transport, and photography museum at Kostelní 42 on Letná.",14.4247200,50.0972200
+"DOX Centre for Contemporary Art","Museum","Contemporary art complex at Poupětova 1 in Holešovice crowned by the Gulliver wooden airship.",14.4472200,50.1066700
+"Veletržní palác (Trade Fair Palace - National Gallery)","Museum","1928 Functionalist palace at Dukelských hrdinů 47 housing the National Gallery's 19th- to 21st-century art collection.",14.4325000,50.1011100
+"Museum Kampa","Museum","Modern Central European art museum in the former Sova's Mills on Kampa Island.",14.4086100,50.0838900
+"Museo Picasso / House of the Black Madonna (Cubism Museum)","Museum","1912 Cubist building by Josef Gočár at Ovocný trh 19 housing the Museum of Czech Cubism.",14.4252800,50.0869400
+"Antonín Dvořák Museum (Vila Amerika)","Music & Museum","18th-century Baroque summerhouse at Ke Karlovu 20 dedicated to composer Antonín Dvořák.",14.4269400,50.0736100
+"Bedřich Smetana Museum","Music & Museum","Neo-Renaissance former waterworks building at Novotného lávka 1 beside Charles Bridge dedicated to Bedřich Smetana.",14.4136100,50.0852800
+"Czech Museum of Music","Music & Museum","Former Baroque church at Karmelitská 2 in Malá Strana displaying historic musical instruments.",14.4047200,50.0861100
+"Museum of Communism","Museum","Museum at V Celnici 10 chronicling post-war Czechoslovakia and the 1989 Velvet Revolution.",14.4302800,50.0880600
+"Lennon Wall (Lennonova zeď)","Music & Landmark","Malá Strana wall on Velkopřevorské náměstí covered since the 1980s in Beatles-inspired peace graffiti.",14.4066700,50.0861100
+"Dancing House (Tančící dům)","Landmark","1996 deconstructivist landmark by Frank Gehry and Vlado Milunić on Rašínovo nábřeží.",14.4141700,50.0755600
+"Václavské náměstí (Wenceslas Square)","Landmark","Historic boulevard in Nové Město central to modern Czech history and the 1989 Velvet Revolution.",14.4275000,50.0813900
+"Petřínská rozhledna (Petřín Lookout Tower)","Landmark","1891 63.5-meter steel observation tower modeled on the Eiffel Tower atop Petřín Hill.",14.3950000,50.0836100
+"Letná Metronome","Landmark","1991 giant kinetic metronome by Vratislav Novák overlooking the Vltava from Letná Park.",14.4161100,50.0947200
+" Náplavka (Rašínovo nábřeží)","Bar","Lively Vltava river embankment lined with boat bars, farmers' markets, and cultural barges.",14.4144400,50.0736100
+"U Fleků","Bar","Historic 1499 brewery and beer hall at Křemencova 11 in Nové Město famous for its dark lager and cabaret hall.",14.4172200,50.0788900
+"Lokál Dlouhááá","Bar","Popular tank-Pilsner beer hall at Dlouhá 33 in Staré Město.",14.4255600,50.0908300
+"U Černého vola (At the Black Ox)","Bar","Classic 16th-century Pilsner pub at Loretánské náměstí 1 in Hradčany.",14.3922200,50.0888900
+"U Hrocha (At the Hippo)","Bar","Traditional no-frills Malá Strana beer hall at Thunovská 10 below Prague Castle.",14.4016700,50.0894400
+"U Zlatého slona","Bar","Old-school Czech pub in Malá Strana near Malostranské náměstí.",14.4041700,50.0877800
+"Hemingway Bar","Bar","Award-winning craft cocktail bar at Karoliny Světlé 26 in Staré Město.",14.4141700,50.0844400
+"Anonymous Bar","Bar","Speakeasy cocktail bar at Michalská 12 in Staré Město inspired by V for Vendetta.",14.4202800,50.0852800
+"Black Angel's Bar","Bar","1930s-style subterranean cocktail bar beneath Hotel U Prince on Old Town Square.",14.4200000,50.0869400
+"Vzorkovna (Dog Bar)","Bar","Labyrinthine underground bohemian bar at Národní 11 with live music and token-based tabs.",14.4163900,50.0816700
+"Tretter's New York Bar","Bar","Classic American-style cocktail bar at V Kolkovně 3 in Josefov.",14.4211100,50.0897200
+"Pivovarský klub Benedict","Bar","Craft beer restaurant and bottle shop at Křižíkova 17 in Karlín.",14.4405600,50.0908300
+"BeerGeek Bar","Bar","Craft beer taproom at Vinohradská 62 near Jiřího z Poděbrad.",14.4494400,50.0777800
+"Dno pytle","Bar","Cult bohemian pub at Vinohradská 63 celebrating Jaroslav Hašek and Czech pub culture.",14.4497200,50.0780600
+"U Sadu","Bar","Eccentric multi-level Žižkov pub at Škroupovo náměstí 5 near the TV Tower.",14.4488900,50.0819400
+"Café Neustadt","Cafe","Courtyard café inside Novoměstská radnice (New Town Hall) on Karlovo náměstí.",14.4213900,50.0780600
+"Můj šálek kávy","Cafe","Flagship specialty coffee shop at Křižíkova 105 in Karlín.",14.4519400,50.0933300
+"EMA Espresso Bar","Cafe","Minimalist specialty espresso bar at Na Florenci 3 near Masarykovo nádraží.",14.4322200,50.0883300
+"Kavárna co hledá jméno","Cafe","Hidden courtyard café and art space in a former workshop at Stroupežnického 10 in Smíchov.",14.4036100,50.0713900
+"Café Letka","Cafe","Atmospheric distressed-plaster café at Letohradská 44 in Letná.",14.4269400,50.0994400
+"Cobra Bar & Cafe","Cafe","Popular Letná café, bistro, and late-night bar at Milady Horákové 8.",14.4277800,50.0986100
+"Café Jen","Cafe","Cozy neighborhood café at Kodaňská 37 in Vršovice.",14.4533300,50.0702800
+"Hotel Paris Prague","Hotel or Hostel","1904 Neo-Gothic and Art Nouveau landmark hotel at U Obecního domu 1 featured in Bohumil Hrabal's I Served the King of England.",14.4277800,50.0880600
+"Grand Hotel Evropa","Hotel or Hostel","1905 Art Nouveau landmark hotel on Wenceslas Square featured in Mission: Impossible and Titanic.",14.4263900,50.0819400
+"Hotel Imperial","Hotel or Hostel","1914 Art Deco luxury hotel at Na Poříčí 15.",14.4330600,50.0897200
+"Art Deco Imperial / Hotel Cosmopolitan","Hotel or Hostel","Historic Zlatnická hotel in Nové Město near Náměstí Republiky.",14.4316700,50.0891700
+"Botel Albatros","Hotel or Hostel","Floating boat hotel moored on the Vltava at Nábřeží Ludvíka Svobody.",14.4294400,50.0933300
+"Sir Toby's Hostel","Hotel or Hostel","Popular Holešovice hostel and brick cellar pub at Dělnická 24.",14.4488900,50.1030600
+"The MadHouse Prague","Hotel or Hostel","Social backpacker hostel at Spálená 39 in Nové Město.",14.4197200,50.0794400
+"Czech Inn","Hotel or Hostel","Design hostel and basement bar at Francouzská 76 in Vinohrady.",14.4455600,50.0725000
+"Sophie's Hostel","Hotel or Hostel","Boutique hostel at Melounova 2 in Nové Město near I.P. Pavlova.",14.4283300,50.0752800
+"Miss Sophie's Downtown","Hotel or Hostel","Boutique hotel at Opletalova 39 opposite Praha hlavní nádraží.",14.4336100,50.0836100
+"Hotel U Zlatého stromu","Hotel or Hostel","Historic hotel and music club at Karlova 6 beside Charles Bridge.",14.4147200,50.0861100
+"Praha hlavní nádraží (Main Railway Station)","Shops & Public Transport","Prague's main rail hub on Wilsonova featuring Josef Fanta's 1909 Art Nouveau Fantova kavárna dome.",14.4355600,50.0830600
+"Masarykovo nádraží","Shops & Public Transport","1845 railway terminus on Hybernská—Prague's oldest operating rail station.",14.4322200,50.0875000
+"Praha-Smíchov Railway Station","Shops & Public Transport","Major southern railway and metro interchange on Nádražní in Smíchov.",14.4086100,50.0613900
+"Nádraží Holešovice","Shops & Public Transport","Northern railway and Metro Line C hub in Holešovice.",14.4400000,50.1105600
+"Palladium","Shops & Public Transport","Large shopping center and transport hub on Náměstí Republiky built behind a 19th-century barracks facade.",14.4291700,50.0888900
+"Kotva Department Store","Shops & Public Transport","1975 Brutalist hexagonal department store on Náměstí Republiky.",14.4275000,50.0886100
+"Havelské tržiště (Havel's Market)","Shops & Public Transport","Historic open-air market operating since 1232 on Havelská street in Staré Město.",14.4216700,50.0850000
+"Holešovická tržnice (Prague Market)","Shops & Public Transport","1895 former slaughterhouse complex on Bubenské nábřeží housing markets, galleries, and theatres.",14.4455600,50.0994400
+"Můstek Metro Interchange","Shops & Public Transport","Central Metro Lines A and B transfer station at the foot of Wenceslas Square.",14.4236100,50.0836100
+"Malostranská Metro & Tram Hub","Shops & Public Transport","Primary transit gateway to Malá Strana, Prague Castle, and Prague Fringe venues on Klárov.",14.4094400,50.0911100
