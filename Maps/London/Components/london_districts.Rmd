@@ -1,0 +1,363 @@
+```{r london_districts_setup, include=FALSE}
+library(readr)
+library(dplyr)
+library(leaflet)
+
+London_Data_DF <- read_csv(
+  "[https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/London/london_leaflet_master_locations.csv](https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/London/london_leaflet_master_locations.csv)",
+  show_col_types = FALSE
+)
+
+```
+
+### Soho
+
+```{r echo=FALSE}
+soho_df <- London_Data_DF %>%
+  filter(Map_Name == "Soho") %>%
+  mutate(
+    icon_name = case_when(
+      Category == "Historically Significant Pubs" ~ "beer",
+      Category == "Music & Cabaret" ~ "music",
+      Category == "Literary & Intellectual Soho" ~ "book",
+      Category == "Theatre & Cinema" ~ "film",
+      TRUE ~ "landmark"
+    ),
+    marker_color = case_when(
+      Category == "Historically Significant Pubs" ~ "orange",
+      Category == "Music & Cabaret" ~ "purple",
+      Category == "Literary & Intellectual Soho" ~ "blue",
+      Category == "Theatre & Cinema" ~ "red",
+      TRUE ~ "cadetblue"
+    )
+  )
+
+soho_icons <- awesomeIcons(
+  icon = soho_df$icon_name,
+  library = "fa",
+  iconColor = "white",
+  markerColor = soho_df$marker_color
+)
+
+m_soho <- leaflet(soho_df) %>%
+  addTiles() %>%
+  setView(lng = -0.13330, lat = 51.51366, zoom = 16) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = soho_icons,
+    label = ~Location,
+    popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  )
+
+m_soho
+
+```
+
+### The City
+
+```{r echo=FALSE}
+city_df <- London_Data_DF %>%
+  filter(Map_Name == "The City") %>%
+  mutate(
+    icon_name = case_when(
+      Category == "Historically Significant Pubs" ~ "beer",
+      Category == "Roman & Medieval Londinium" ~ "chess-rook",
+      Category == "Wren Churches & Great Fire Monuments" ~ "church",
+      Category == "Financial Institutions & Victorian Arcades" ~ "university",
+      TRUE ~ "building"
+    ),
+    marker_color = case_when(
+      Category == "Historically Significant Pubs" ~ "orange",
+      Category == "Roman & Medieval Londinium" ~ "darkred",
+      Category == "Wren Churches & Great Fire Monuments" ~ "purple",
+      Category == "Financial Institutions & Victorian Arcades" ~ "green",
+      TRUE ~ "cadetblue"
+    )
+  )
+
+city_icons <- awesomeIcons(
+  icon = city_df$icon_name,
+  library = "fa",
+  iconColor = "white",
+  markerColor = city_df$marker_color
+)
+
+m_city <- leaflet(city_df) %>%
+  addTiles() %>%
+  setView(lng = -0.09227, lat = 51.51376, zoom = 15) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = city_icons,
+    label = ~Location,
+    popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  )
+
+m_city
+
+```
+
+### Wapping
+
+```{r echo=FALSE}
+wapping_df <- London_Data_DF %>%
+  filter(Map_Name == "Wapping") %>%
+  mutate(
+    icon_name = case_when(
+      Category == "Historically Significant Pubs" ~ "beer",
+      Category == "Maritime & Pirate Heritage" ~ "anchor",
+      Category == "Docks, Canals & Warehouses" ~ "ship",
+      Category == "Engineering & Transport" ~ "train",
+      TRUE ~ "tree"
+    ),
+    marker_color = case_when(
+      Category == "Historically Significant Pubs" ~ "orange",
+      Category == "Maritime & Pirate Heritage" ~ "darkblue",
+      Category == "Docks, Canals & Warehouses" ~ "cadetblue",
+      Category == "Engineering & Transport" ~ "red",
+      TRUE ~ "green"
+    )
+  )
+
+wapping_icons <- awesomeIcons(
+  icon = wapping_df$icon_name,
+  library = "fa",
+  iconColor = "white",
+  markerColor = wapping_df$marker_color
+)
+
+m_wapping <- leaflet(wapping_df) %>%
+  addTiles() %>%
+  setView(lng = -0.05654, lat = 51.50711, zoom = 14) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = wapping_icons,
+    label = ~Location,
+    popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  )
+
+m_wapping
+
+```
+
+### Earl's Court
+
+```{r echo=FALSE}
+earlscourt_df <- London_Data_DF %>%
+  filter(Map_Name == "Earlscourt") %>%
+  mutate(
+    icon_name = case_when(
+      Category == "Historically Significant Pubs" ~ "beer",
+      Category == "Music, Pop Culture & Theatre" ~ "music",
+      Category == "Literary & Artistic Residents" ~ "feather-alt",
+      Category == "Garden Squares & Cemeteries" ~ "leaf",
+      TRUE ~ "landmark"
+    ),
+    marker_color = case_when(
+      Category == "Historically Significant Pubs" ~ "orange",
+      Category == "Music, Pop Culture & Theatre" ~ "purple",
+      Category == "Literary & Artistic Residents" ~ "blue",
+      Category == "Garden Squares & Cemeteries" ~ "green",
+      TRUE ~ "cadetblue"
+    )
+  )
+
+earlscourt_icons <- awesomeIcons(
+  icon = earlscourt_df$icon_name,
+  library = "fa",
+  iconColor = "white",
+  markerColor = earlscourt_df$marker_color
+)
+
+m_earlscourt <- leaflet(earlscourt_df) %>%
+  addTiles() %>%
+  setView(lng = -0.18994, lat = 51.49273, zoom = 15) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = earlscourt_icons,
+    label = ~Location,
+    popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  )
+
+m_earlscourt
+
+```
+
+### Southwark
+
+```{r echo=FALSE}
+southwark_df <- London_Data_DF %>%
+  filter(Map_Name == "Southwark") %>%
+  mutate(
+    icon_name = case_when(
+      Category == "Historically Significant Pubs" ~ "beer",
+      Category == "Shakespearean & Elizabethan Bankside" ~ "theater-masks",
+      Category == "Dickensian & Prison History" ~ "book",
+      Category == "Modern Arts, Museums & Markets" ~ "palette",
+      TRUE ~ "building"
+    ),
+    marker_color = case_when(
+      Category == "Historically Significant Pubs" ~ "orange",
+      Category == "Shakespearean & Elizabethan Bankside" ~ "purple",
+      Category == "Dickensian & Prison History" ~ "darkred",
+      Category == "Modern Arts, Museums & Markets" ~ "blue",
+      TRUE ~ "cadetblue"
+    )
+  )
+
+southwark_icons <- awesomeIcons(
+  icon = southwark_df$icon_name,
+  library = "fa",
+  iconColor = "white",
+  markerColor = southwark_df$marker_color
+)
+
+m_southwark <- leaflet(southwark_df) %>%
+  addTiles() %>%
+  setView(lng = -0.09495, lat = 51.50480, zoom = 15) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = southwark_icons,
+    label = ~Location,
+    popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  )
+
+m_southwark
+
+```
+
+### Camden Town
+
+```{r echo=FALSE}
+camden_df <- London_Data_DF %>%
+  filter(Map_Name == "Cambden Town") %>%
+  mutate(
+    icon_name = case_when(
+      Category == "Historically Significant Pubs" ~ "beer",
+      Category == "Live Music & Nightlife Heritage" ~ "guitar",
+      Category == "Markets & Canal Heritage" ~ "shopping-bag",
+      Category == "Literary & Artistic Camden" ~ "book",
+      TRUE ~ "tree"
+    ),
+    marker_color = case_when(
+      Category == "Historically Significant Pubs" ~ "orange",
+      Category == "Live Music & Nightlife Heritage" ~ "purple",
+      Category == "Markets & Canal Heritage" ~ "blue",
+      Category == "Literary & Artistic Camden" ~ "red",
+      TRUE ~ "green"
+    )
+  )
+
+camden_icons <- awesomeIcons(
+  icon = camden_df$icon_name,
+  library = "fa",
+  iconColor = "white",
+  markerColor = camden_df$marker_color
+)
+
+m_camden <- leaflet(camden_df) %>%
+  addTiles() %>%
+  setView(lng = -0.14578, lat = 51.53904, zoom = 15) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = camden_icons,
+    label = ~Location,
+    popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  )
+
+m_camden
+
+```
+
+### Hammersmith
+
+```{r echo=FALSE}
+hammersmith_df <- London_Data_DF %>%
+  filter(Map_Name == "Hammersmith") %>%
+  mutate(
+    icon_name = case_when(
+      Category == "Historically Significant Pubs" ~ "beer",
+      Category == "Arts & Crafts, Literary & Thames Heritage" ~ "paint-brush",
+      Category == "Music, Theatre & Broadcasting" ~ "microphone",
+      Category == "Bridges, Architecture & Infrastructure" ~ "archway",
+      TRUE ~ "tree"
+    ),
+    marker_color = case_when(
+      Category == "Historically Significant Pubs" ~ "orange",
+      Category == "Arts & Crafts, Literary & Thames Heritage" ~ "blue",
+      Category == "Music, Theatre & Broadcasting" ~ "purple",
+      Category == "Bridges, Architecture & Infrastructure" ~ "cadetblue",
+      TRUE ~ "green"
+    )
+  )
+
+hammersmith_icons <- awesomeIcons(
+  icon = hammersmith_df$icon_name,
+  library = "fa",
+  iconColor = "white",
+  markerColor = hammersmith_df$marker_color
+)
+
+m_hammersmith <- leaflet(hammersmith_df) %>%
+  addTiles() %>%
+  setView(lng = -0.22921, lat = 51.49171, zoom = 14) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = hammersmith_icons,
+    label = ~Location,
+    popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  )
+
+m_hammersmith
+
+```
+
+### Elephant & Castle
+
+```{r echo=FALSE}
+elephant_df <- London_Data_DF %>%
+  filter(Map_Name == "Elephant & Castle") %>%
+  mutate(
+    icon_name = case_when(
+      Category == "Historically Significant Pubs" ~ "beer",
+      Category == "Charlie Chaplin & Music Hall Roots" ~ "film",
+      Category == "Georgian Squares & Literary Heritage" ~ "book",
+      Category == "Modernist Architecture & Brutalism" ~ "building",
+      TRUE ~ "tree"
+    ),
+    marker_color = case_when(
+      Category == "Historically Significant Pubs" ~ "orange",
+      Category == "Charlie Chaplin & Music Hall Roots" ~ "purple",
+      Category == "Georgian Squares & Literary Heritage" ~ "blue",
+      Category == "Modernist Architecture & Brutalism" ~ "cadetblue",
+      TRUE ~ "green"
+    )
+  )
+
+elephant_icons <- awesomeIcons(
+  icon = elephant_df$icon_name,
+  library = "fa",
+  iconColor = "white",
+  markerColor = elephant_df$marker_color
+)
+
+m_elephant <- leaflet(elephant_df) %>%
+  addTiles() %>%
+  setView(lng = -0.10244, lat = 51.48777, zoom = 14) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = elephant_icons,
+    label = ~Location,
+    popup = ~paste0("<strong>", Location, "</strong><br/><em>", Category, "</em><br/>", Description)
+  )
+
+m_elephant
+
+```
