@@ -1,0 +1,4 @@
+Recommended R leaflet Viewport
+Central Santiago: setView(lng = -70.6450, lat = -33.4400, zoom = 13)
+
+Greater Santiago + Maipo Valley Wineries & Cajón del Maipo: setView(lng = -70.6000, lat = -33.4800, zoom = 10)
