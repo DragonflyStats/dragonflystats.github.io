@@ -164,109 +164,127 @@ Map_Name,Location,Category,Description,X,Y
 "Soho","Lina Stores","Historic Landmarks & Architecture","18 Brewer St; iconic pastel-green Italian delicatessen serving Soho's Italian community since 1944.",-0.13515,51.51165
 "Soho","China Exchange (Chinatown Gate)","Historic Landmarks & Architecture","Gerrard St; pedestrianized heart of London's Chinatown with traditional paifang gates and guardian lions.",-0.13095,51.51168
 "Soho","Broadwick Street Cholera Pump","Historic Landmarks & Architecture","Broadwick St; replica pump with removed handle commemorating Dr John Snow's 1854 epidemiological breakthrough.",-0.13665,51.51335
-"Wapping","The Town of Ramsgate","Historically Significant Pubs","62 Wapping High St; 1540s riverside pub beside Wapping Old Stairs where Captain Blood and Judge Jeffreys were caught.",-0.06301,51.50345
-"Wapping","The Captain Kidd","Historically Significant Pubs","108 Wapping High St; converted 19th-century warehouse pub named after pirate William Kidd, hanged nearby in 1701.",-0.05895,51.50322
-"Wapping","The Prospect of Whitby","Historically Significant Pubs","57 Wapping Wall; London's oldest riverside tavern site (c.1520), featuring a flagstone floor and hangman's noose.",-0.05105,51.50692
-"Wapping","The Turner's Old Star","Historically Significant Pubs","14 Watts St; historic backstreet tavern once owned by landscape painter J.M.W. Turner.",-0.05585,51.50785
-"Wapping","The Dickens Inn","Historically Significant Pubs","Marble Quay, St Katharine Docks; 18th-century timber-framed spice warehouse relocated onto wheels in 1976.",-0.07155,51.50685
-"Wapping","The Grapes","Historically Significant Pubs","76 Narrow St; 1583 Limehouse tavern immortalized by Charles Dickens in Our Mutual Friend, co-owned by Ian McKellen.",-0.03497,51.50872
-"Wapping","The Star of the East","Historically Significant Pubs","805A Commercial Rd; grand Victorian corner pub in Limehouse with ornate tiling and maritime heritage.",-0.03385,51.51225
-"Wapping","The Old Rose","Historically Significant Pubs","126 The Highway; classic East End corner tavern on the historic Ratcliff Highway.",-0.05285,51.50965
-"Wapping","The George Tavern","Historically Significant Pubs","373 Commercial Rd; 17th-century coaching inn and live music venue mentioned in Samuel Pepys's diary.",-0.04855,51.51415
-"Wapping","The White Swan & Cuckoo","Historically Significant Pubs","97 Wapping Lane; traditional neighborhood local serving Wapping's historic dockland streets.",-0.05625,51.50735
-"Wapping","The Princess of Prussia","Historically Significant Pubs","15 Prescot St; 18th-century Georgian coaching inn with original wood panelling near Tower Hill.",-0.07185,51.51175
-"Wapping","Execution Dock Site","Maritime & Pirate Heritage","Wapping High St; Admiralty gallows site where pirates including Captain Kidd were hanged at low tide for 400 years.",-0.06045,51.50318
-"Wapping","Wapping Old Stairs","Maritime & Pirate Heritage","Wapping High St; ancient stone watermen's steps beside The Town of Ramsgate leading onto the Thames foreshore.",-0.06315,51.50335
-"Wapping","King Henry's Stairs","Maritime & Pirate Heritage","Wapping High St; historic Tudor riverside landing stairs connecting Wapping High Street to the Thames.",-0.06685,51.50425
-"Wapping","Pelican Stairs","Maritime & Pirate Heritage","Wapping Wall; narrow stone river stairs beside The Prospect of Whitby overlooking the Lower Pool.",-0.05085,51.50685
-"Wapping","Thames River Police Museum","Maritime & Pirate Heritage","98 Wapping High St; founded in 1798 as the Marine Police Force, the world's oldest continuous police force.",-0.05985,51.50332
-"Wapping","The Highway (Ratcliff Highway)","Maritime & Pirate Heritage","The Highway; notorious 18th-century sailortown thoroughfare lined with taverns, crimp houses, and exotic animal dealers.",-0.05515,51.50955
-"Wapping","Jamrach's Animal Emporium Site","Maritime & Pirate Heritage","179-180 The Highway; Victorian exotic animal dealership where a Bengal tiger famously escaped in 1857.",-0.05395,51.50948
-"Wapping","Wapping Pier Head","Maritime & Pirate Heritage","Wapping High St; two symmetrical rows of Grade II*-listed 1811 Georgian houses built for London Dock officials.",-0.06165,51.50375
-"Wapping","Alderman Stairs","Maritime & Pirate Heritage","St Katharine Way; historic Thames landing steps east of Tower Bridge used by Tudor and Stuart watermen.",-0.07255,51.50545
-"Wapping","New Crane Stairs","Maritime & Pirate Heritage","Wapping High St; historic riverside stairs named after a 17th-century cargo crane on the Wapping waterfront.",-0.05355,51.50465
-"Wapping","Limehouse Basin","Maritime & Pirate Heritage","Limehouse; 1820 dock basin linking the Regent's Canal and Limehouse Cut to the River Thames.",-0.03825,51.51085
-"Wapping","Dunbar Wharf","Maritime & Pirate Heritage","124 Narrow St; surviving Victorian riverside warehouse on Limehouse Reach built for Duncan Dunbar's fleet.",-0.03325,51.50865
-"Wapping","St Katharine Docks Marina","Docks, Canals & Warehouses","St Katharine Way; Thomas Telford's 1828 enclosed dock system built on the site of a medieval hospital.",-0.07125,51.50625
-"Wapping","Ivory House","Docks, Canals & Warehouses","St Katharine Docks; 1854 Italianate warehouse built to store ivory, mother-of-pearl, and luxury cargoes.",-0.07085,51.50645
-"Wapping","Tobacco Dock","Docks, Canals & Warehouses","Wapping Lane; Grade I-listed 1812 brick-and-cast-iron warehouse built to store imported Virginia tobacco.",-0.05925,51.50855
-"Wapping","Shadwell Basin","Docks, Canals & Warehouses","Glamis Rd; preserved 1832 London Docks water basin surrounded by dramatic red-brick dockside housing.",-0.05385,51.50725
-"Wapping","Hermitage Basin","Docks, Canals & Warehouses","Wapping High St; historic entrance basin to the London Docks, now a landscaped community water garden.",-0.06745,51.50565
-"Wapping","Spirit Quay & Ornamental Canal","Docks, Canals & Warehouses","Wapping; tranquil linear canal running through former London Dock warehouses with replica tall ships.",-0.06125,51.50665
-"Wapping","Oliver's Wharf","Docks, Canals & Warehouses","64 Wapping High St; 1870 tea warehouse that became London's first loft-style warehouse conversion in 1972.",-0.06285,51.50342
-"Wapping","Gun Wharves","Docks, Canals & Warehouses","Wapping High St; imposing Victorian brick spice and tea warehouses featuring iron wall-ties and loading bays.",-0.06365,51.50358
-"Wapping","Metropolitan Wharf","Docks, Canals & Warehouses","70 Wapping Wall; towering 1860s multi-storey brick riverside warehouse retaining original exterior cranes.",-0.05015,51.50725
-"Wapping","Wapping Hydraulic Power Station","Docks, Canals & Warehouses","Wapping Wall; 1890 pumping station that powered London's lifts and bridges until 1977, later an arts venue.",-0.05285,51.50615
-"Wapping","Free Trade Wharf","Docks, Canals & Warehouses","340 The Highway; former East India Company warehouse site overlooking Ratcliff Reach on the Thames.",-0.04485,51.50885
-"Wapping","Thames Tunnel (Brunel's Tunnel)","Engineering & Transport","Wapping Station; Marc and Isambard Kingdom Brunel's 1843 tunnel—the world's first underwater tunnel.",-0.05585,51.50435
-"Wapping","Brunel Engine House","Engineering & Transport","Tunnel Rd, Rotherhithe; 1825 engine house on the south bank housing steam pumps for the Thames Tunnel.",-0.05265,51.50115
-"Wapping","Tower Bridge (North Approach)","Engineering & Transport","Tower Bridge Approach; iconic 1894 Victorian bascule and suspension bridge bordering St Katharine Docks.",-0.07535,51.50655
-"Wapping","Glamis Road Bascule Bridge","Engineering & Transport","Glamis Rd; red-painted 1933 Scherzer rolling-lift bridge spanning the Shadwell Basin entrance lock.",-0.05295,51.50635
-"Wapping","Belgian Bridge (Ornamental Canal)","Engineering & Transport","Vaughan Way; historic 19th-century swing bridge preserved across the old London Docks canal.",-0.06425,51.50685
-"Wapping","Shadwell DLR & Overground","Engineering & Transport","Watney St; elevated railway viaduct cutting through historic East End docklands and Victorian terraces.",-0.05685,51.51135
-"Wapping","News International 'Fortress Wapping' Site","Engineering & Transport","1 Virginia St; site of Rupert Murdoch's 1986 printworks and the year-long Wapping printers' dispute.",-0.06485,51.50825
-"Wapping","Rotherhithe Tunnel North Portal","Engineering & Transport","Branch Rd; 1908 tiled circular rotunda entrance to Maurice Fitzmaurice's underwater road tunnel.",-0.04525,51.51055
-"Wapping","Limehouse Link Tunnel West Portal","Engineering & Transport","The Highway; 1993 cut-and-cover engineering tunnel connecting the City to Canary Wharf beneath Limehouse.",-0.04325,51.50945
-"Wapping","St John's Churchyard & Tower","Churches, Gardens & Parks","Scandrett St; 1756 brick Georgian church tower standing beside Wapping's old charity school.",-0.06045,51.50475
-"Wapping","St George in the East","Churches, Gardens & Parks","14 Cannon St Rd; monumental 1729 Nicholas Hawksmoor church gutted in the 1941 Blitz with a modern interior.",-0.06015,51.51035
-"Wapping","St Paul's Shadwell","Churches, Gardens & Parks","302 The Highway; 1820 'Church of the Sea Captains' where Captain James Cook's son was baptized.",-0.05245,51.50905
-"Wapping","St Anne's Limehouse","Churches, Gardens & Parks","Commercial Rd; dramatic 1730 Nicholas Hawksmoor church featuring a pyramid monument in its churchyard.",-0.03015,51.51215
-"Wapping","King Edward Memorial Park","Churches, Gardens & Parks","The Highway; 1922 riverside park in Shadwell featuring a memorial to Tudor Arctic explorer Hugh Willoughby.",-0.04885,51.50785
-"Wapping","Wapping Rose Garden","Churches, Gardens & Parks","Wapping High St; walled riverside garden built on the site of the historic King Edward VII Nautical School.",-0.05825,51.50345
-"Wapping","Wapping Woods","Churches, Gardens & Parks","Tench St; mature urban woodland planted across former London Docks land in the heart of Wapping.",-0.05855,51.50595
-"Wapping","Swedenborg Gardens","Churches, Gardens & Parks","Swedenborg Gardens; tranquil park marking the burial site of Swedish mystic Emanuel Swedenborg.",-0.06385,51.51015
-"Wapping","St Katharine's Church (Danish Church)","Churches, Gardens & Parks","4 St Katharine's Way; modern 1952 Danish church beside the marina with striking Nordic brickwork.",-0.06955,51.50545
-"Earlscourt","The Troubadour","Historically Significant Pubs","265 Old Brompton Rd; legendary 1954 coffeehouse and basement club where Bob Dylan, Jimi Hendrix, and Adele played.",-0.19204,51.48882
-"Earlscourt","The Blackbird","Historically Significant Pubs","209 Earl's Court Rd; classic Victorian corner pub beside the Tube station with ornate wood and etched glass.",-0.19325,51.49145
-"Earlscourt","The Prince of Teck","Historically Significant Pubs","161 Earl's Court Rd; 1868 corner pub with an elaborate Victorian stucco facade honoring the Duke of Teck.",-0.19425,51.49265
-"Earlscourt","The Coleherne (The Pembroke)","Historically Significant Pubs","261 Old Brompton Rd; historic 1866 corner pub famous in the 1970s-80s as a pioneering London gay bar.",-0.19185,51.48895
-"Earlscourt","The Drayton Arms","Historically Significant Pubs","153 Old Brompton Rd; grand 1890s Victorian gin palace with a high-ceilinged ballroom and fringe theatre upstairs.",-0.18465,51.49145
-"Earlscourt","The Scarsdale Tavern","Historically Significant Pubs","23A Edwardes Sq; 1837 Georgian neighborhood pub tucked beside Kensington's finest Regency garden square.",-0.19845,51.49725
-"Earlscourt","The Anglesea Arms","Historically Significant Pubs","15 Selwood Terrace; 1836 South Kensington corner pub where Charles Dickens once drank.",-0.17825,51.49025
-"Earlscourt","The Hereford Arms","Historically Significant Pubs","127 Gloucester Rd; Victorian red-brick corner pub with engraved glass screens near South Kensington.",-0.18285,51.49265
-"Earlscourt","The Atlas","Historically Significant Pubs","16 Seagrave Rd; Victorian West Brompton pub near the historic Empress Hall and Lillie Bridge grounds.",-0.19685,51.48485
-"Earlscourt","The Bolton","Historically Significant Pubs","326 Earl's Court Rd; historic Victorian corner tavern anchoring the southern end of Earl's Court Road.",-0.19045,51.48835
-"Earlscourt","Earl's Court Police Box (TARDIS)","Music, Pop Culture & Theatre","Earl's Court Rd; iconic blue police telephone box outside the station beloved by Doctor Who fans.",-0.19385,51.49225
-"Earlscourt","Garden Lodge (Freddie Mercury's Home)","Music, Pop Culture & Theatre","1 Logan Place; Neo-Georgian villa where Queen frontman Freddie Mercury lived from 1980 until 1991.",-0.19765,51.49455
-"Earlscourt","Finborough Theatre","Music, Pop Culture & Theatre","118 Finborough Rd; acclaimed 50-seat fringe theatre above a Victorian pub championing rediscovered plays.",-0.18945,51.48565
-"Earlscourt","Earl's Court Exhibition Centre Site","Music, Pop Culture & Theatre","Warwick Rd; site of the 1937 Art Deco arena that hosted Pink Floyd, Led Zeppelin, and Olympic boxing.",-0.19725,51.49015
-"Earlscourt","Empress State Building","Music, Pop Culture & Theatre","Empress Approach; 1961 rotating-design skyscraper built on the site of the 1887 Empress Hall arena.",-0.19855,51.48645
-"Earlscourt","64 Hogarth Road (Kangaroo Valley)","Music, Pop Culture & Theatre","Hogarth Rd; heart of 1960s-80s 'Kangaroo Valley', historic hub for Australian and New Zealand backpackers.",-0.19455,51.49325
-"Earlscourt","71 Redcliffe Gardens (Gielgud Plaque)","Music, Pop Culture & Theatre","71 Redcliffe Gardens; childhood home of Shakespearean actor Sir John Gielgud (1904–2000).",-0.18865,51.48745
-"Earlscourt","53-55 Coleherne Court","Music, Pop Culture & Theatre","Old Brompton Rd; 1904 mansion block where Princess Diana lived in Flat 60 before her 1981 royal wedding.",-0.18825,51.48985
-"Earlscourt","Bousfield Primary School","Music, Pop Culture & Theatre","The Boltons; 1956 Chamberlin, Powell & Bon modernist school built on the site of Beatrix Potter's bombed home.",-0.18625,51.48865
-"Earlscourt","Royal Albert Hall","Music, Pop Culture & Theatre","Kensington Gore; 1871 Victorian concert hall on the northern edge of South Kensington, home of the BBC Proms.",-0.17745,51.50095
-"Earlscourt","Leighton House Museum","Literary & Artistic Residents","12 Holland Park Rd; extraordinary studio-house of Victorian painter Frederic Leighton with an Arab Hall.",-0.20325,51.49865
-"Earlscourt","Linley Sambourne House","Literary & Artistic Residents","18 Stafford Terrace; preserved 1875 Aesthetic Movement townhouse of Punch magazine chief cartoonist.",-0.19745,51.49985
-"Earlscourt","34 Nevern Square (Agatha Christie)","Literary & Artistic Residents","34 Nevern Sq; apartment where crime novelist Agatha Christie lived in the 1920s.",-0.19655,51.49315
-"Earlscourt","105 Lexham Gardens (Sir Richard Burton)","Literary & Artistic Residents","105 Lexham Gardens; residence of Victorian explorer and Arabian Nights translator Sir Richard Francis Burton.",-0.19225,51.49585
-"Earlscourt","28 Bramham Gardens (W.S. Gilbert)","Literary & Artistic Residents","28 Bramham Gardens; late Victorian red-brick home of dramatist and Gilbert & Sullivan librettist W.S. Gilbert.",-0.19045,51.49125
-"Earlscourt","14 Wetherby Gardens (J.M. Barrie)","Literary & Artistic Residents","14 Wetherby Gardens; Kensington residence of Scottish playwright and Peter Pan creator J.M. Barrie.",-0.18525,51.49065
-"Earlscourt","134 Cromwell Road (Alfred Hitchcock)","Literary & Artistic Residents","134 Cromwell Rd; site of Gainsborough Pictures' studio offices where Alfred Hitchcock lived in the 1920s.",-0.18565,51.49455
-"Earlscourt","31 Coleherne Road (Howard Carter)","Literary & Artistic Residents","31 Coleherne Rd; London home of Egyptologist Howard Carter, discoverer of Tutankhamun's tomb in 1922.",-0.19125,51.48765
-"Earlscourt","195 Coleherne Court (Hattie Jacques)","Literary & Artistic Residents","Old Brompton Rd; longtime home of beloved British comedy actress Hattie Jacques.",-0.18785,51.49015
-"Earlscourt","40 Hogarth Road (Edwin Lutyens)","Literary & Artistic Residents","40 Hogarth Rd; early Earl's Court residence of architect Sir Edwin Lutyens.",-0.19385,51.49345
-"Earlscourt","Brompton Cemetery","Garden Squares & Cemeteries","Fulham Rd; 1840 'Magnificent Seven' cemetery with a domed Anglican chapel, catacombs, and Emmeline Pankhurst's grave.",-0.19065,51.48465
-"Earlscourt","Holland Park & Kyoto Garden","Garden Squares & Cemeteries","Ilchester Place; 54-acre park surrounding ruined Jacobean Holland House with a tranquil Japanese garden.",-0.20385,51.50245
-"Earlscourt","Edwardes Square","Garden Squares & Cemeteries","Edwardes Sq; 1811 Regency garden square featuring a Greek Revival temple lodge and historic French connections.",-0.19815,51.49665
-"Earlscourt","Bramham Gardens","Garden Squares & Cemeteries","Bramham Gardens; sweeping communal garden square framed by late-19th-century Flemish Revival red-brick houses.",-0.19025,51.49185
-"Earlscourt","Courtfield Gardens","Garden Squares & Cemeteries","Courtfield Gardens; leafy Victorian garden square built on the former estate of Lord Kensington.",-0.18825,51.49265
-"Earlscourt","Nevern Square","Garden Squares & Cemeteries","Nevern Sq; 1880s garden square designed by Walter Graves with terracotta Queen Anne Revival mansions.",-0.19615,51.49265
-"Earlscourt","Earl's Court Square","Garden Squares & Cemeteries","Earl's Court Sq; secluded Victorian residential square with mature plane trees and a central communal garden.",-0.19485,51.49045
-"Earlscourt","The Boltons","Garden Squares & Cemeteries","The Boltons; prestigious oval garden square built in the 1850s around St Mary's Church.",-0.18525,51.48765
-"Earlscourt","Redcliffe Square","Garden Squares & Cemeteries","Redcliffe Sq; 1870s South Kensington garden square centered on St Luke's Victorian Gothic church.",-0.18865,51.48645
-"Earlscourt","Kensington Gardens (South Gate)","Garden Squares & Cemeteries","Kensington Gore; royal parkland bordering South Kensington, home to the Albert Memorial and Serpentine.",-0.17925,51.50245
-"Earlscourt","Design Museum","Architecture, Museums & Landmarks","224-238 Kensington High St; 1962 parabolic-roofed former Commonwealth Institute transformed into a museum in 2016.",-0.20025,51.49985
-"Earlscourt","Natural History Museum","Architecture, Museums & Landmarks","Cromwell Rd; Alfred Waterhouse's 1881 Romanesque terracotta cathedral of natural science.",-0.17635,51.49665
-"Earlscourt","Victoria and Albert Museum (V&A)","Architecture, Museums & Landmarks","Cromwell Rd; world's leading museum of decorative arts and design founded in 1852.",-0.17225,51.49665
-"Earlscourt","Science Museum","Architecture, Museums & Landmarks","Exhibition Rd; landmark museum showcasing Stephenson's Rocket, Apollo 10, and industrial history.",-0.17455,51.49765
-"Earlscourt","St Cuthbert's Church","Architecture, Museums & Landmarks","50 Philbeach Gardens; 1887 Arts and Crafts Gothic church famous for its William Morris textiles and reredos.",-0.19725,51.49285
-"Earlscourt","St Jude's Church Courtfield Gardens","Architecture, Museums & Landmarks","Courtfield Gardens; 1870 Victorian Gothic church with a towering 205-foot spire visible across Earl's Court.",-0.18725,51.49245
-"Earlscourt","Kensington Roof Gardens","Architecture, Museums & Landmarks","99 Kensington High St; 1938 rooftop gardens six storeys above Derry & Toms with Spanish and Tudor themes.",-0.19125,51.50125
-"Earlscourt","Earl's Court Tube Station (Warwick Rd)","Architecture, Museums & Landmarks","Warwick Rd; 1915 Edwardian station facade with original 1878 wrought-iron train shed roof.",-0.19565,51.49145
-"Earlscourt","Baden-Powell House","Architecture, Museums & Landmarks","65-67 Queen's Gate; 1961 modernist Scouting landmark built as a tribute to Lord Robert Baden-Powell.",-0.17955,51.49485
-"Earlscourt","Michelin House","Architecture, Museums & Landmarks","81 Fulham Rd; dazzling 1911 Art Nouveau tyre depot adorned with stained glass of Bibendum the Michelin Man.",-0.16885,51.49365
-"Southwark","The George Inn","Historically Significant Pubs","77 Borough High St; London's sole surviving 17th-century galleried coaching inn, frequented by Charles Dickens.",-0.08985,51.50425
+"Wapping","The Town of Ramsgate","Historically Significant Pubs","62 Wapping High St; 1540s riverside pub beside Wapping Old Stairs where Captain Blood and Judge Jeffreys were caught.",-0.0630124,51.5034518
+"Wapping","The Captain Kidd","Historically Significant Pubs","108 Wapping High St; converted 19th-century warehouse pub named after pirate William Kidd, hanged nearby in 1701.",-0.0589532,51.5032215
+"Wapping","The Prospect of Whitby","Historically Significant Pubs","57 Wapping Wall; London's oldest riverside tavern site (c.1520), featuring a flagstone floor and hangman's noose.",-0.0510518,51.5069234
+"Wapping","The Turner's Old Star","Historically Significant Pubs","14 Watts St; historic backstreet tavern once owned by landscape painter J.M.W. Turner.",-0.0558521,51.5078519
+"Wapping","The Dickens Inn","Historically Significant Pubs","Marble Quay, St Katharine Docks; 18th-century timber-framed spice warehouse relocated onto wheels in 1976.",-0.0715536,51.5068522
+"Wapping","The Grapes","Historically Significant Pubs","76 Narrow St; 1583 Limehouse tavern immortalized by Charles Dickens in Our Mutual Friend, co-owned by Ian McKellen.",-0.0349715,51.5087241
+"Wapping","The Star of the East","Historically Significant Pubs","805A Commercial Rd; grand Victorian corner pub in Limehouse with ornate tiling and maritime heritage.",-0.0338524,51.5122517
+"Wapping","The Old Rose","Historically Significant Pubs","126 The Highway; classic East End corner tavern on the historic Ratcliff Highway.",-0.0528519,51.5096528
+"Wapping","The George Tavern","Historically Significant Pubs","373 Commercial Rd; 17th-century coaching inn and live music venue mentioned in Samuel Pepys's diary.",-0.0485527,51.5141514
+"Wapping","The White Swan & Cuckoo","Historically Significant Pubs","97 Wapping Lane; traditional neighborhood local serving Wapping's historic dockland streets.",-0.0562516,51.5073523
+"Wapping","The Princess of Prussia","Historically Significant Pubs","15 Prescot St; 18th-century Georgian coaching inn with original wood panelling near Tower Hill.",-0.0718529,51.5117516
+"Wapping","Execution Dock Site","Maritime & Pirate Heritage","Wapping High St; Admiralty gallows site where pirates including Captain Kidd were hanged at low tide for 400 years.",-0.0604513,51.5031827
+"Wapping","Wapping Old Stairs","Maritime & Pirate Heritage","Wapping High St; ancient stone watermen's steps beside The Town of Ramsgate leading onto the Thames foreshore.",-0.0631528,51.5033519
+"Wapping","King Henry's Stairs","Maritime & Pirate Heritage","Wapping High St; historic Tudor riverside landing stairs connecting Wapping High Street to the Thames.",-0.0668514,51.5042526
+"Wapping","Pelican Stairs","Maritime & Pirate Heritage","Wapping Wall; narrow stone river stairs beside The Prospect of Whitby overlooking the Lower Pool.",-0.0508522,51.5068515
+"Wapping","Thames River Police Museum","Maritime & Pirate Heritage","98 Wapping High St; founded in 1798 as the Marine Police Force, the world's oldest continuous police force.",-0.0598531,51.5033218
+"Wapping","The Highway (Ratcliff Highway)","Maritime & Pirate Heritage","The Highway; notorious 18th-century sailortown thoroughfare lined with taverns, crimp houses, and exotic animal dealers.",-0.0551517,51.5095524
+"Wapping","Jamrach's Animal Emporium Site","Maritime & Pirate Heritage","179-180 The Highway; Victorian exotic animal dealership where a Bengal tiger famously escaped in 1857.",-0.0539526,51.5094813
+"Wapping","Wapping Pier Head","Maritime & Pirate Heritage","Wapping High St; two symmetrical rows of Grade II*-listed 1811 Georgian houses built for London Dock officials.",-0.0616519,51.5037528
+"Wapping","Alderman Stairs","Maritime & Pirate Heritage","St Katharine Way; historic Thames landing steps east of Tower Bridge used by Tudor and Stuart watermen.",-0.0725523,51.5054517
+"Wapping","New Crane Stairs","Maritime & Pirate Heritage","Wapping High St; historic riverside stairs named after a 17th-century cargo crane on the Wapping waterfront.",-0.0535515,51.5046529
+"Wapping","Limehouse Basin","Maritime & Pirate Heritage","Limehouse; 1820 dock basin linking the Regent's Canal and Limehouse Cut to the River Thames.",-0.0382528,51.5108514
+"Wapping","Dunbar Wharf","Maritime & Pirate Heritage","124 Narrow St; surviving Victorian riverside warehouse on Limehouse Reach built for Duncan Dunbar's fleet.",-0.0332516,51.5086522
+"Wapping","St Katharine Docks Marina","Docks, Canals & Warehouses","St Katharine Way; Thomas Telford's 1828 enclosed dock system built on the site of a medieval hospital.",-0.0712524,51.5062519
+"Wapping","Ivory House","Docks, Canals & Warehouses","St Katharine Docks; 1854 Italianate warehouse built to store ivory, mother-of-pearl, and luxury cargoes.",-0.0708517,51.5064526
+"Wapping","Tobacco Dock","Docks, Canals & Warehouses","Wapping Lane; Grade I-listed 1812 brick-and-cast-iron warehouse built to store imported Virginia tobacco.",-0.0592529,51.5085513
+"Wapping","Shadwell Basin","Docks, Canals & Warehouses","Glamis Rd; preserved 1832 London Docks water basin surrounded by dramatic red-brick dockside housing.",-0.0538514,51.5072527
+"Wapping","Hermitage Basin","Docks, Canals & Warehouses","Wapping High St; historic entrance basin to the London Docks, now a landscaped community water garden.",-0.0674521,51.5056518
+"Wapping","Spirit Quay & Ornamental Canal","Docks, Canals & Warehouses","Wapping; tranquil linear canal running through former London Dock warehouses with replica tall ships.",-0.0612526,51.5066515
+"Wapping","Oliver's Wharf","Docks, Canals & Warehouses","64 Wapping High St; 1870 tea warehouse that became London's first loft-style warehouse conversion in 1972.",-0.0628518,51.5034224
+"Wapping","Gun Wharves","Docks, Canals & Warehouses","Wapping High St; imposing Victorian brick spice and tea warehouses featuring iron wall-ties and loading bays.",-0.0636523,51.5035819
+"Wapping","Metropolitan Wharf","Docks, Canals & Warehouses","70 Wapping Wall; towering 1860s multi-storey brick riverside warehouse retaining original exterior cranes.",-0.0501517,51.5072528
+"Wapping","Wapping Hydraulic Power Station","Docks, Canals & Warehouses","Wapping Wall; 1890 pumping station that powered London's lifts and bridges until 1977, later an arts venue.",-0.0528525,51.5061516
+"Wapping","Free Trade Wharf","Docks, Canals & Warehouses","340 The Highway; former East India Company warehouse site overlooking Ratcliff Reach on the Thames.",-0.0448519,51.5088523
+"Wapping","Thames Tunnel (Brunel's Tunnel)","Engineering & Transport","Wapping Station; Marc and Isambard Kingdom Brunel's 1843 tunnel—the world's first underwater tunnel.",-0.0558524,51.5043517
+"Wapping","Brunel Engine House","Engineering & Transport","Tunnel Rd, Rotherhithe; 1825 engine house on the south bank housing steam pumps for the Thames Tunnel.",-0.0526516,51.5011528
+"Wapping","Tower Bridge (North Approach)","Engineering & Transport","Tower Bridge Approach; iconic 1894 Victorian bascule and suspension bridge bordering St Katharine Docks.",-0.0753528,51.5065514
+"Wapping","Glamis Road Bascule Bridge","Engineering & Transport","Glamis Rd; red-painted 1933 Scherzer rolling-lift bridge spanning the Shadwell Basin entrance lock.",-0.0529513,51.5063525
+"Wapping","Belgian Bridge (Ornamental Canal)","Engineering & Transport","Vaughan Way; historic 19th-century swing bridge preserved across the old London Docks canal.",-0.0642522,51.5068519
+"Wapping","Shadwell DLR & Overground","Engineering & Transport","Watney St; elevated railway viaduct cutting through historic East End docklands and Victorian terraces.",-0.0568518,51.5113526
+"Wapping","News International 'Fortress Wapping' Site","Engineering & Transport","1 Virginia St; site of Rupert Murdoch's 1986 printworks and the year-long Wapping printers' dispute.",-0.0648527,51.5082515
+"Wapping","Rotherhithe Tunnel North Portal","Engineering & Transport","Branch Rd; 1908 tiled circular rotunda entrance to Maurice Fitzmaurice's underwater road tunnel.",-0.0452514,51.5105523
+"Wapping","Limehouse Link Tunnel West Portal","Engineering & Transport","The Highway; 1993 cut-and-cover engineering tunnel connecting the City to Canary Wharf beneath Limehouse.",-0.0432521,51.5094518
+"Wapping","St John's Churchyard & Tower","Churches, Gardens & Parks","Scandrett St; 1756 brick Georgian church tower standing beside Wapping's old charity school.",-0.0604526,51.5047514
+"Wapping","St George in the East","Churches, Gardens & Parks","14 Cannon St Rd; monumental 1729 Nicholas Hawksmoor church gutted in the 1941 Blitz with a modern interior.",-0.0601518,51.5103527
+"Wapping","St Paul's Shadwell","Churches, Gardens & Parks","302 The Highway; 1820 'Church of the Sea Captains' where Captain James Cook's son was baptized.",-0.0524523,51.5090516
+"Wapping","St Anne's Limehouse","Churches, Gardens & Parks","Commercial Rd; dramatic 1730 Nicholas Hawksmoor church featuring a pyramid monument in its churchyard.",-0.0301515,51.5121524
+"Wapping","King Edward Memorial Park","Churches, Gardens & Parks","The Highway; 1922 riverside park in Shadwell featuring a memorial to Tudor Arctic explorer Hugh Willoughby.",-0.0488527,51.5078519
+"Wapping","Wapping Rose Garden","Churches, Gardens & Parks","Wapping High St; walled riverside garden built on the site of the historic King Edward VII Nautical School.",-0.0582519,51.5034525
+"Wapping","Wapping Woods","Churches, Gardens & Parks","Tench St; mature urban woodland planted across former London Docks land in the heart of Wapping.",-0.0585524,51.5059513
+"Wapping","Swedenborg Gardens","Churches, Gardens & Parks","Swedenborg Gardens; tranquil park marking the burial site of Swedish mystic Emanuel Swedenborg.",-0.0638516,51.5101528
+"Wapping","St Katharine's Church (Danish Church)","Churches, Gardens & Parks","4 St Katharine's Way; modern 1952 Danish church beside the marina with striking Nordic brickwork.",-0.0695522,51.5054517
+"Limehouse","The Narrow","Historically Significant Pubs","44 Narrow St; Grade II-listed 18th-century former dockmaster's house and riverside gastropub overlooking Limehouse Reach.",-0.0365418,51.5089234
+"Limehouse","The Ship","Historically Significant Pubs","290 Westferry Rd; historic waterside pub on the western edge of the Isle of Dogs facing Limehouse Reach.",-0.0289412,51.5048619
+"Limehouse","Booty's Riverside Bar","Historically Significant Pubs","92A Narrow St; intimate waterside tavern nestled beside historic brick warehouses along Narrow Street.",-0.0342186,51.5086842
+"Limehouse","The Railway Tavern","Historically Significant Pubs","561 Commercial Rd; classic Victorian East End railway pub beside Limehouse station.",-0.0398425,51.5123417
+"Limehouse","Limehouse Chinatown (Pennyfields & Ming St)","Maritime & Pirate Heritage","Pennyfields; site of London's original late-19th-century Chinatown established by Chinese merchant seamen.",-0.0308416,51.5106428
+"Limehouse","Duke Shore Wharf & Stairs","Maritime & Pirate Heritage","Narrow St; ancient riverside landing stairs and 19th-century warehouse adjacent to The Grapes.",-0.0346819,51.5086124
+"Limehouse","Limehouse Pier","Maritime & Pirate Heritage","Narrow St; historic Thames riverboat pier serving Limehouse Reach and East End river traffic.",-0.0358214,51.5087916
+"Limehouse","Ratcliff Cross Stairs","Maritime & Pirate Heritage","Narrow St; historic Tudor embarkation stairs where Martin Frobisher and Hugh Willoughby departed on Arctic voyages.",-0.0428617,51.5086423
+"Limehouse","Blyth's Wharf","Maritime & Pirate Heritage","Narrow St; surviving 19th-century timber-framed and brick dockside warehouse on Limehouse Reach.",-0.0324185,51.5087129
+"Limehouse","Limehouse Cut Entrance Lock","Docks, Canals & Warehouses","Limehouse Basin; 1770 lock connecting London's oldest artificial canal to the Regent's Canal and Thames.",-0.0376412,51.5112418
+"Limehouse","Regent's Canal Commercial Road Lock","Docks, Canals & Warehouses","Commercial Rd; 1820 brick canal lock carrying the Regent's Canal north from Limehouse Basin toward Mile End.",-0.0371849,51.5126415
+"Limehouse","Limehouse Marina & Lock","Docks, Canals & Warehouses","Limehouse Basin; historic ship lock linking the Thames at Limehouse Reach to the enclosed basin.",-0.0379416,51.5094622
+"Limehouse","Sun Wharf","Docks, Canals & Warehouses","36 Narrow St; converted Victorian riverside grain and timber warehouse overlooking the Thames.",-0.0371218,51.5090841
+"Limehouse","Victoria Wharf","Docks, Canals & Warehouses","Narrow St; imposing Victorian brick riverside warehouse converted into waterside apartments.",-0.0336415,51.5086617
+"Limehouse","Limehouse Town Hall","Architecture, Museums & Landmarks","646 Commercial Rd; grand 1879 Italianate civic hall that hosted Clement Attlee and historic East End rallies.",-0.0329418,51.5125624
+"Limehouse","Limehouse Library (Passmore Edwards)","Architecture, Museums & Landmarks","638 Commercial Rd; 1901 red-brick and terracotta public library funded by philanthropist John Passmore Edwards.",-0.0334812,51.5125219
+"Limehouse","The Mission (Queen Victoria Seamen's Rest)","Architecture, Museums & Landmarks","121-131 East India Dock Rd; historic 1843 Methodist sailors' home landmark at the eastern gateway to Limehouse.",-0.0258419,51.5118621
+"Limehouse","Limehouse DLR & National Rail Station","Engineering & Transport","Branch Rd; 1840 London and Blackwall Railway viaduct station connecting the City, Docklands, and Essex.",-0.0396417,51.5124813
+"Limehouse","Ropemakers Fields","Churches, Gardens & Parks","Narrow St; riverside park featuring a bandstand and mature plane trees on the site of historic ropeworks.",-0.0328413,51.5092416
+"Limehouse","St Anne's Limehouse Pyramid Monument","Churches, Gardens & Parks","Three Colt St; enigmatic 18th-century stone pyramid designed by Nicholas Hawksmoor in St Anne's churchyard.",-0.0304816,51.5119825"Earlscourt","The Troubadour","Historically Significant Pubs","265 Old Brompton Rd; legendary 1954 coffeehouse and basement club where Bob Dylan, Jimi Hendrix, and Adele played.",-0.1920412,51.4888234
+"Earlscourt","The Blackbird","Historically Significant Pubs","209 Earl's Court Rd; classic Victorian corner pub beside the Tube station with ornate wood and etched glass.",-0.1931846,51.4915428
+"Earlscourt","The Prince of Teck","Historically Significant Pubs","161 Earl's Court Rd; 1868 corner pub with an elaborate Victorian stucco facade honoring the Duke of Teck.",-0.1942183,51.4926319
+"Earlscourt","The Coleherne (The Pembroke)","Historically Significant Pubs","261 Old Brompton Rd; historic 1866 corner pub famous in the 1970s-80s as a pioneering London gay bar.",-0.1918264,51.4889412
+"Earlscourt","The Drayton Arms","Historically Significant Pubs","153 Old Brompton Rd; grand 1890s Victorian gin palace with a high-ceilinged ballroom and fringe theatre upstairs.",-0.1846391,51.4914287
+"Earlscourt","The Scarsdale Tavern","Historically Significant Pubs","23A Edwardes Sq; 1837 Georgian neighborhood pub tucked beside Kensington's finest Regency garden square.",-0.1984723,51.4972416
+"Earlscourt","The Anglesea Arms","Historically Significant Pubs","15 Selwood Terrace; 1836 South Kensington corner pub where Charles Dickens once drank.",-0.1782418,51.4902385
+"Earlscourt","The Hereford Arms","Historically Significant Pubs","127 Gloucester Rd; Victorian red-brick corner pub with engraved glass screens near South Kensington.",-0.1828642,51.4926419
+"Earlscourt","The Atlas","Historically Significant Pubs","16 Seagrave Rd; Victorian West Brompton pub near the historic Empress Hall and Lillie Bridge grounds.",-0.1968415,51.4848623
+"Earlscourt","The Bolton","Historically Significant Pubs","326 Earl's Court Rd; historic Victorian corner tavern anchoring the southern end of Earl's Court Road.",-0.1904382,51.4883417
+"Earlscourt","Earl's Court Police Box (TARDIS)","Music, Pop Culture & Theatre","Earl's Court Rd; iconic blue police telephone box outside the station beloved by Doctor Who fans.",-0.1938427,51.4922614
+"Earlscourt","Garden Lodge (Freddie Mercury's Home)","Music, Pop Culture & Theatre","1 Logan Place; Neo-Georgian villa where Queen frontman Freddie Mercury lived from 1980 until 1991.",-0.1976389,51.4945612
+"Earlscourt","Finborough Theatre","Music, Pop Culture & Theatre","118 Finborough Rd; acclaimed 50-seat fringe theatre above a Victorian pub championing rediscovered plays.",-0.1894618,51.4856429
+"Earlscourt","Earl's Court Exhibition Centre Site","Music, Pop Culture & Theatre","Warwick Rd; site of the 1937 Art Deco arena that hosted Pink Floyd, Led Zeppelin, and Olympic boxing.",-0.1972416,51.4901384
+"Earlscourt","Empress State Building","Music, Pop Culture & Theatre","Empress Approach; 1961 rotating-design skyscraper built on the site of the 1887 Empress Hall arena.",-0.1985614,51.4864418
+"Earlscourt","64 Hogarth Road (Kangaroo Valley)","Music, Pop Culture & Theatre","Hogarth Rd; heart of 1960s-80s 'Kangaroo Valley', historic hub for Australian and New Zealand backpackers.",-0.1945387,51.4932615
+"Earlscourt","71 Redcliffe Gardens (Gielgud Plaque)","Music, Pop Culture & Theatre","71 Redcliffe Gardens; childhood home of Shakespearean actor Sir John Gielgud (1904–2000).",-0.1886419,51.4874382
+"Earlscourt","53-55 Coleherne Court","Music, Pop Culture & Theatre","Old Brompton Rd; 1904 mansion block where Princess Diana lived in Flat 60 before her 1981 royal wedding.",-0.1882613,51.4898416
+"Earlscourt","Bousfield Primary School","Music, Pop Culture & Theatre","The Boltons; 1956 Chamberlin, Powell & Bon modernist school built on the site of Beatrix Potter's bombed home.",-0.1862417,51.4886624
+"Earlscourt","Royal Albert Hall","Music, Pop Culture & Theatre","Kensington Gore; 1871 Victorian concert hall on the northern edge of South Kensington, home of the BBC Proms.",-0.1774385,51.5009412
+"Earlscourt","Leighton House Museum","Literary & Artistic Residents","12 Holland Park Rd; extraordinary studio-house of Victorian painter Frederic Leighton with an Arab Hall.",-0.2032618,51.4986427
+"Earlscourt","Linley Sambourne House","Literary & Artistic Residents","18 Stafford Terrace; preserved 1875 Aesthetic Movement townhouse of Punch magazine chief cartoonist.",-0.1974382,51.4998615
+"Earlscourt","34 Nevern Square (Agatha Christie)","Literary & Artistic Residents","34 Nevern Sq; apartment where crime novelist Agatha Christie lived in the 1920s.",-0.1965619,51.4931423
+"Earlscourt","105 Lexham Gardens (Sir Richard Burton)","Literary & Artistic Residents","105 Lexham Gardens; residence of Victorian explorer and Arabian Nights translator Sir Richard Francis Burton.",-0.1922416,51.4958628
+"Earlscourt","28 Bramham Gardens (W.S. Gilbert)","Literary & Artistic Residents","28 Bramham Gardens; late Victorian red-brick home of dramatist and Gilbert & Sullivan librettist W.S. Gilbert.",-0.1904612,51.4912419
+"Earlscourt","14 Wetherby Gardens (J.M. Barrie)","Literary & Artistic Residents","14 Wetherby Gardens; Kensington residence of Scottish playwright and Peter Pan creator J.M. Barrie.",-0.1852384,51.4906617
+"Earlscourt","134 Cromwell Road (Alfred Hitchcock)","Literary & Artistic Residents","134 Cromwell Rd; site of Gainsborough Pictures' studio offices where Alfred Hitchcock lived in the 1920s.",-0.1856615,51.4945421
+"Earlscourt","31 Coleherne Road (Howard Carter)","Literary & Artistic Residents","31 Coleherne Rd; London home of Egyptologist Howard Carter, discoverer of Tutankhamun's tomb in 1922.",-0.1912418,51.4876623
+"Earlscourt","195 Coleherne Court (Hattie Jacques)","Literary & Artistic Residents","Old Brompton Rd; longtime home of beloved British comedy actress Hattie Jacques.",-0.1878614,51.4901415
+"Earlscourt","40 Hogarth Road (Edwin Lutyens)","Literary & Artistic Residents","40 Hogarth Rd; early Earl's Court residence of architect Sir Edwin Lutyens.",-0.1938389,51.4934612
+"Earlscourt","Brompton Cemetery","Garden Squares & Cemeteries","Fulham Rd; 1840 'Magnificent Seven' cemetery with a domed Anglican chapel, catacombs, and Emmeline Pankhurst's grave.",-0.1906617,51.4846428
+"Earlscourt","Holland Park & Kyoto Garden","Garden Squares & Cemeteries","Ilchester Place; 54-acre park surrounding ruined Jacobean Holland House with a tranquil Japanese garden.",-0.2038412,51.5024619
+"Earlscourt","Edwardes Square","Garden Squares & Cemeteries","Edwardes Sq; 1811 Regency garden square featuring a Greek Revival temple lodge and historic French connections.",-0.1981615,51.4966424
+"Earlscourt","Bramham Gardens","Garden Squares & Cemeteries","Bramham Gardens; sweeping communal garden square framed by late-19th-century Flemish Revival red-brick houses.",-0.1902387,51.4918613
+"Earlscourt","Courtfield Gardens","Garden Squares & Cemeteries","Courtfield Gardens; leafy Victorian garden square built on the former estate of Lord Kensington.",-0.1882619,51.4926418
+"Earlscourt","Nevern Square","Garden Squares & Cemeteries","Nevern Sq; 1880s garden square designed by Walter Graves with terracotta Queen Anne Revival mansions.",-0.1961413,51.4926625
+"Earlscourt","Earl's Court Square","Garden Squares & Cemeteries","Earl's Court Sq; secluded Victorian residential square with mature plane trees and a central communal garden.",-0.1948618,51.4904416
+"Earlscourt","The Boltons","Garden Squares & Cemeteries","The Boltons; prestigious oval garden square built in the 1850s around St Mary's Church.",-0.1852382,51.4876614
+"Earlscourt","Redcliffe Square","Garden Squares & Cemeteries","Redcliffe Sq; 1870s South Kensington garden square centered on St Luke's Victorian Gothic church.",-0.1886615,51.4864427
+"Earlscourt","Kensington Gardens (South Gate)","Garden Squares & Cemeteries","Kensington Gore; royal parkland bordering South Kensington, home to the Albert Memorial and Serpentine.",-0.1792416,51.5024618
+"Earlscourt","Design Museum","Architecture, Museums & Landmarks","224-238 Kensington High St; 1962 parabolic-roofed former Commonwealth Institute transformed into a museum in 2016.",-0.2002614,51.4998423
+"Earlscourt","Natural History Museum","Architecture, Museums & Landmarks","Cromwell Rd; Alfred Waterhouse's 1881 Romanesque terracotta cathedral of natural science.",-0.1763419,51.4966617
+"Earlscourt","Victoria and Albert Museum (V&A)","Architecture, Museums & Landmarks","Cromwell Rd; world's leading museum of decorative arts and design founded in 1852.",-0.1722612,51.4966415
+"Earlscourt","Science Museum","Architecture, Museums & Landmarks","Exhibition Rd; landmark museum showcasing Stephenson's Rocket, Apollo 10, and industrial history.",-0.1745386,51.4976621
+"Earlscourt","St Cuthbert's Church","Architecture, Museums & Landmarks","50 Philbeach Gardens; 1887 Arts and Crafts Gothic church famous for its William Morris textiles and reredos.",-0.1972617,51.4928419
+"Earlscourt","St Jude's Church Courtfield Gardens","Architecture, Museums & Landmarks","Courtfield Gardens; 1870 Victorian Gothic church with a towering 205-foot spire visible across Earl's Court.",-0.1872413,51.4924614
+"Earlscourt","Kensington Roof Gardens","Architecture, Museums & Landmarks","99 Kensington High St; 1938 rooftop gardens six storeys above Derry & Toms with Spanish and Tudor themes.",-0.1912618,51.5012426
+"Earlscourt","Earl's Court Tube Station (Warwick Rd)","Architecture, Museums & Landmarks","Warwick Rd; 1915 Edwardian station facade with original 1878 wrought-iron train shed roof.",-0.1956415,51.4914618
+"Earlscourt","Baden-Powell House","Architecture, Museums & Landmarks","65-67 Queen's Gate; 1961 modernist Scouting landmark built as a tribute to Lord Robert Baden-Powell.",-0.1795612,51.4948425
+"Earlscourt","Michelin House","Architecture, Museums & Landmarks","81 Fulham Rd; dazzling 1911 Art Nouveau tyre depot adorned with stained glass of Bibendum the Michelin Man.",-0.1688417,51.4936613"Southwark","The George Inn","Historically Significant Pubs","77 Borough High St; London's sole surviving 17th-century galleried coaching inn, frequented by Charles Dickens.",-0.08985,51.50425
 "Southwark","The Anchor Bankside","Historically Significant Pubs","34 Park St; 18th-century riverside tavern where Samuel Pepys watched the 1666 Great Fire of London.",-0.09285,51.50725
 "Southwark","The Market Porter","Historically Significant Pubs","9 Stoney St; famous Borough Market pub licensed for early-morning trading for market porters.",-0.09085,51.50565
 "Southwark","The Rake","Historically Significant Pubs","14A Winchester Walk; tiny Borough Market taproom that helped pioneer London's modern craft beer movement.",-0.09045,51.50585

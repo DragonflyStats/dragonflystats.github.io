@@ -115,7 +115,7 @@ m_city
 
 ```{r echo=FALSE}
 wapping_df <- London_Data_DF %>%
-  filter(Map_Name == "Wapping") %>%
+  filter(Map_Name %in% c("Wapping","Limehouse")) %>%
   mutate(
     icon_name = case_when(
       Category == "Historically Significant Pubs" ~ "beer",

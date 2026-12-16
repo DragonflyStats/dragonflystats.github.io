@@ -1,0 +1,200 @@
+```{r berlin_setup, include=FALSE}
+library(leaflet)
+library(leaflet.extras)
+library(htmlwidgets)
+library(tidyverse)
+
+# Update this URL/path to your hosted Berlin + Potsdam_Wannsee master CSV
+berlin_master_df <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/Berlin_Locations.csv") %>%
+  filter(Map_Name %in% c("Berlin", "Potsdam_Wannsee")) %>%
+  mutate(Category = trimws(Category))
+
+# Consolidate compound CSV categories into 7 clean visual groups
+berlin_cat_meta <- tibble(
+  Group = c(
+    "Film & Cinema",
+    "Music, Cabaret & Nightlife",
+    "Literary & Theatre",
+    "Museums & Contemporary Art",
+    "Historic & Cold War Sites",
+    "Palaces, Architecture & Landmarks",
+    "Pop Culture, Parks & Gastronomy"
+  ),
+  icon_name = c("film", "music", "book", "university", "shield", "landmark", "star"),
+  marker_color = c("red", "purple", "blue", "cadetblue", "darkred", "darkblue", "green"),
+  hex_color = c("#d63e2a", "#d252b9", "#38aadd", "#436978", "#a23336", "#0067a3", "#72b026")
+)
+
+berlin_master_df <- berlin_master_df %>%
+  mutate(
+    Group = case_when(
+      grepl("^Film", Category, ignore.case = TRUE) ~ "Film & Cinema",
+      grepl("^Music", Category, ignore.case = TRUE) ~ "Music, Cabaret & Nightlife",
+      grepl("^Literary", Category, ignore.case = TRUE) ~ "Literary & Theatre",
+      grepl("^Museum|^Art", Category, ignore.case = TRUE) ~ "Museums & Contemporary Art",
+      grepl("Cold War|Stasi|Topographie|Gedenkstätte|Cecilienhof|Wannsee-Konferenz", Location, ignore.case = TRUE) ~ "Historic & Cold War Sites",
+      grepl("^Historic|^Landmark", Category, ignore.case = TRUE) ~ "Palaces, Architecture & Landmarks",
+      TRUE ~ "Pop Culture, Parks & Gastronomy"
+    )
+  ) %>%
+  left_join(berlin_cat_meta, by = "Group")
+
+# Reusable builder with click-to-filter legend and reset EasyButton
+build_berlin_map <- function(df, lng, lat, zoom, legend_title = "Berlin & Potsdam") {
+  m <- leaflet(df, width = "100%", height = "650px") %>%
+    addTiles() %>%
+    setView(lng = lng, lat = lat, zoom = zoom)
+
+  lapply(berlin_cat_meta$Group, function(grp_name) {
+    sub_df <- df %>% filter(Group == grp_name)
+    if (nrow(sub_df) > 0) {
+      sub_icons <- awesomeIcons(
+        icon = sub_df$icon_name,
+        library = "fa",
+        iconColor = "white",
+        markerColor = sub_df$marker_color
+      )
+      m <<- m %>%
+        addAwesomeMarkers(
+          data = sub_df,
+          lng = ~X,
+          lat = ~Y,
+          group = grp_name,
+          icon = sub_icons,
+          label = ~Location,
+          popup = ~paste0(
+            "<strong>", Location, "</strong><br/>",
+            "<em>", Category, " (", Map_Name, ")</em><br/>",
+            Description
+          )
+        )
+    }
+  })
+
+  cats_js_array <- paste0(
+    "[",
+    paste0("'", berlin_cat_meta$Group, "'", collapse = ", "),
+    "]"
+  )
+
+  reset_js <- sprintf(
+    "function(btn, map) {
+      var cats = %s;
+      cats.forEach(function(c) {
+        var grp = map.layerManager.getLayerGroup(c);
+        if (grp && !map.hasLayer(grp)) map.addLayer(grp);
+      });
+      var legendItems = map.getContainer().querySelectorAll('.info.legend i');
+      legendItems.forEach(function(el) {
+        el.parentElement.style.opacity = '1';
+        el.parentElement.style.fontWeight = 'normal';
+      });
+      map.setView([%s, %s], %s);
+    }",
+    cats_js_array, lat, lng, zoom
+  )
+
+  m %>%
+    addLegend(
+      position = "bottomright",
+      colors = berlin_cat_meta$hex_color,
+      labels = berlin_cat_meta$Group,
+      title = paste0(legend_title, " (Click to Filter)"),
+      opacity = 0.9
+    ) %>%
+    addEasyButton(
+      easyButton(
+        icon = "fa-refresh",
+        title = "Reset Map & Show All Categories",
+        onClick = JS(reset_js)
+      )
+    ) %>%
+    onRender("
+      function(el, x) {
+        var map = this;
+        var activeCat = null;
+        var legend = el.querySelector('.info.legend');
+        if (!legend) return;
+
+        var swatches = legend.querySelectorAll('i');
+        swatches.forEach(function(swatch) {
+          var row = swatch.parentElement;
+          var labelText = row.textContent.trim();
+          row.style.cursor = 'pointer';
+          row.style.padding = '2px 4px';
+          row.style.borderRadius = '3px';
+
+          row.addEventListener('click', function() {
+            if (activeCat === labelText) {
+              activeCat = null;
+              swatches.forEach(function(s) {
+                var catName = s.parentElement.textContent.trim();
+                var grp = map.layerManager.getLayerGroup(catName);
+                if (grp && !map.hasLayer(grp)) map.addLayer(grp);
+                s.parentElement.style.opacity = '1';
+                s.parentElement.style.fontWeight = 'normal';
+              });
+            } else {
+              activeCat = labelText;
+              swatches.forEach(function(s) {
+                var catName = s.parentElement.textContent.trim();
+                var grp = map.layerManager.getLayerGroup(catName);
+                if (catName === labelText) {
+                  if (grp && !map.hasLayer(grp)) map.addLayer(grp);
+                  s.parentElement.style.opacity = '1';
+                  s.parentElement.style.fontWeight = 'bold';
+                } else {
+                  if (grp && map.hasLayer(grp)) map.removeLayer(grp);
+                  s.parentElement.style.opacity = '0.4';
+                  s.parentElement.style.fontWeight = 'normal';
+                }
+              });
+            }
+          });
+        });
+      }
+    ")
+}
+```
+
+### Berlin & Potsdam Overview
+
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+build_berlin_map(
+  df = berlin_master_df,
+  lng = 13.2800,
+  lat = 52.4700,
+  zoom = 11,
+  legend_title = "Berlin & Potsdam"
+)
+```
+
+### Central Berlin
+
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+berlin_only_df <- berlin_master_df %>%
+  filter(Map_Name == "Berlin")
+
+build_berlin_map(
+  df = berlin_only_df,
+  lng = 13.3880,
+  lat = 52.5120,
+  zoom = 13,
+  legend_title = "Berlin Categories"
+)
+```
+
+### Potsdam & Wannsee
+
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+potsdam_df <- berlin_master_df %>%
+  filter(Map_Name == "Potsdam_Wannsee")
+
+build_berlin_map(
+  df = potsdam_df,
+  lng = 13.0950,
+  lat = 52.4120,
+  zoom = 12,
+  legend_title = "Potsdam & Wannsee"
+)
+```

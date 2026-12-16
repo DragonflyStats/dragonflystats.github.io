@@ -1,107 +1,204 @@
+```{r ny_setup, include=FALSE}
+library(leaflet)
+library(leaflet.extras)
+library(htmlwidgets)
+library(tidyverse)
+
+myDF <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/New_York/Locations-Set-1.csv") %>%
+  filter(Map_Name == "New_York") %>%
+  mutate(Category = trimws(Category))
+
+# Consolidate detailed CSV categories into 7 clean visual groups
+ny_cat_meta <- tibble(
+  Group = c(
+    "Film & Performing Arts",
+    "Music & Cabaret",
+    "Literary",
+    "Art & Museums",
+    "Food, Drink & Nightlife",
+    "Hotels & Historic Landmarks",
+    "Parks & Public Spaces"
+  ),
+  icon_name = c("film", "music", "book", "university", "cutlery", "building", "tree"),
+  marker_color = c("red", "purple", "blue", "cadetblue", "orange", "darkblue", "green"),
+  hex_color = c("#d63e2a", "#d252b9", "#38aadd", "#436978", "#f69730", "#0067a3", "#72b026")
+)
+
+myDF <- myDF %>%
+  mutate(
+    Group = case_when(
+      grepl("Film|Performing Arts|Theatre", Category, ignore.case = TRUE) ~ "Film & Performing Arts",
+      grepl("Music|Cabaret", Category, ignore.case = TRUE) ~ "Music & Cabaret",
+      grepl("Literary", Category, ignore.case = TRUE) ~ "Literary",
+      grepl("Museum|Art|Architecture", Category, ignore.case = TRUE) ~ "Art & Museums",
+      grepl("Gastronomy", Category, ignore.case = TRUE) ~ "Food, Drink & Nightlife",
+      grepl("Hotel|Historic|Landmark", Category, ignore.case = TRUE) ~ "Hotels & Historic Landmarks",
+      TRUE ~ "Parks & Public Spaces"
+    )
+  ) %>%
+  left_join(ny_cat_meta, by = "Group")
+
+# Reusable builder with click-to-filter legend and reset EasyButton
+build_ny_map <- function(df, lng, lat, zoom, legend_title = "New York Categories") {
+  m <- leaflet(df, width = "100%", height = "650px") %>%
+    addTiles() %>%
+    setView(lng = lng, lat = lat, zoom = zoom)
+
+  lapply(ny_cat_meta$Group, function(grp_name) {
+    sub_df <- df %>% filter(Group == grp_name)
+    if (nrow(sub_df) > 0) {
+      sub_icons <- awesomeIcons(
+        icon = sub_df$icon_name,
+        library = "fa",
+        iconColor = "white",
+        markerColor = sub_df$marker_color
+      )
+      m <<- m %>%
+        addAwesomeMarkers(
+          data = sub_df,
+          lng = ~X,
+          lat = ~Y,
+          group = grp_name,
+          icon = sub_icons,
+          label = ~Location,
+          popup = ~paste0(
+            "<strong>", Location, "</strong><br/>",
+            "<em>", Category, "</em><br/>",
+            Description
+          )
+        )
+    }
+  })
+
+  cats_js_array <- paste0(
+    "[",
+    paste0("'", ny_cat_meta$Group, "'", collapse = ", "),
+    "]"
+  )
+
+  reset_js <- sprintf(
+    "function(btn, map) {
+      var cats = %s;
+      cats.forEach(function(c) {
+        var grp = map.layerManager.getLayerGroup(c);
+        if (grp && !map.hasLayer(grp)) map.addLayer(grp);
+      });
+      var legendItems = map.getContainer().querySelectorAll('.info.legend i');
+      legendItems.forEach(function(el) {
+        el.parentElement.style.opacity = '1';
+        el.parentElement.style.fontWeight = 'normal';
+      });
+      map.setView([%s, %s], %s);
+    }",
+    cats_js_array, lat, lng, zoom
+  )
+
+  m %>%
+    addLegend(
+      position = "bottomright",
+      colors = ny_cat_meta$hex_color,
+      labels = ny_cat_meta$Group,
+      title = paste0(legend_title, " (Click to Filter)"),
+      opacity = 0.9
+    ) %>%
+    addEasyButton(
+      easyButton(
+        icon = "fa-refresh",
+        title = "Reset Map & Show All Categories",
+        onClick = JS(reset_js)
+      )
+    ) %>%
+    onRender("
+      function(el, x) {
+        var map = this;
+        var activeCat = null;
+        var legend = el.querySelector('.info.legend');
+        if (!legend) return;
+
+        var swatches = legend.querySelectorAll('i');
+        swatches.forEach(function(swatch) {
+          var row = swatch.parentElement;
+          var labelText = row.textContent.trim();
+          row.style.cursor = 'pointer';
+          row.style.padding = '2px 4px';
+          row.style.borderRadius = '3px';
+
+          row.addEventListener('click', function() {
+            if (activeCat === labelText) {
+              activeCat = null;
+              swatches.forEach(function(s) {
+                var catName = s.parentElement.textContent.trim();
+                var grp = map.layerManager.getLayerGroup(catName);
+                if (grp && !map.hasLayer(grp)) map.addLayer(grp);
+                s.parentElement.style.opacity = '1';
+                s.parentElement.style.fontWeight = 'normal';
+              });
+            } else {
+              activeCat = labelText;
+              swatches.forEach(function(s) {
+                var catName = s.parentElement.textContent.trim();
+                var grp = map.layerManager.getLayerGroup(catName);
+                if (catName === labelText) {
+                  if (grp && !map.hasLayer(grp)) map.addLayer(grp);
+                  s.parentElement.style.opacity = '1';
+                  s.parentElement.style.fontWeight = 'bold';
+                } else {
+                  if (grp && map.hasLayer(grp)) map.removeLayer(grp);
+                  s.parentElement.style.opacity = '0.4';
+                  s.parentElement.style.fontWeight = 'normal';
+                }
+              });
+            }
+          });
+        });
+      }
+    ")
+}
+```
 
 ### New York
 
-```{r echo=FALSE, include=FALSE}
-
-
-library(leaflet)
-library(leaflet.extras)
-library(tidyverse)
-myDF <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/New_York/New_York_Locations.csv")
-m <- myDF %>% leaflet() %>%
-  addTiles() %>%  # Add default OpenStreetMap map tiles
-  setView(lng = -73.99, lat = 40.7506832232061 , zoom = 12) %>%
-  addMarkers(lng= myDF$Long, lat= myDF$Lat,popup=myDF$Name)
-m
-
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+build_ny_map(
+  df = myDF,
+  lng = -73.9850,
+  lat = 40.7420,
+  zoom = 12,
+  legend_title = "New York City"
+)
 ```
 
 ### Manhattan
 
-```{r echo=FALSE}
-# myDF <- read.csv("raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
-
-
-icons_Green <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "green"
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+build_ny_map(
+  df = myDF,
+  lng = -73.9930,
+  lat = 40.7410,
+  zoom = 14,
+  legend_title = "Manhattan"
 )
-
-
-icons_Red <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "lightred"
-)
-
-icons_Yellow <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "orange"
-)
-
-
-icons_Blue <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "lightblue"
-)
-
-
-
-icons_Purple <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "darkpurple"
-)
-
-icons_Black <- awesomeIcons(
-  icon = 'ios-close',
-  iconColor = 'black',
-  library = 'ion',
-  markerColor = "gray"
-)
-
-#myDF <- read.csv("https://raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
-m <- myDF %>% leaflet() %>%
-  addTiles() %>%  # Add default OpenStreetMap map tiles
-  setView(lng = -73.99, lat = 40.7506832232061 , zoom = 14) %>%
-  addMarkers(lng= myDF$Long, lat= myDF$Lat,popup=myDF$Name)
-m
-
 ```
-
-
-
 
 ### Long Island
 
-<h4>Long Island</h4>
+<h4>Long Island City & Astoria</h4>
 
-```{r echo=FALSE}
-
-# myDF <- read.csv("https://raw.githubusercontent.com/New-York-Explorer/Locations/main/Locations-Set-1.csv")
-m <- myDF %>% leaflet() %>%
-  addTiles() %>%  # Add default OpenStreetMap map tiles
-  setView(lng = -73.92541052547556, lat = 40.76195824916284 , zoom = 14) %>%
-  addMarkers(lng= myDF$Long, lat= myDF$Lat,popup=myDF$Name)
-m
-
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+build_ny_map(
+  df = myDF,
+  lng = -73.9300,
+  lat = 40.7610,
+  zoom = 14,
+  legend_title = "Long Island City & Astoria"
+)
 ```
-
-
 
 ### About
 
-An R project to discover the wonderful city of New York
+An R project to discover the wonderful city of New York.
 
 ### Contributors
 
-* Kevin O'Brien
-* Liam Arbetman
+- Kevin O'Brien
+- Liam Arbetman

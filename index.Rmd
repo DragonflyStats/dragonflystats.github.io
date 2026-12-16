@@ -265,6 +265,14 @@ Column {.tabset}
 ```{r child="maps/Prague/Prague.Rmd"}
 ```
 
+Berlin {data-navmenu="Maps"}
+===========================================
+
+Column {.tabset}
+--------------------
+
+```{r child="maps/Berlin/Berlin.Rmd"}
+```
 
 Rome {data-navmenu="Maps"}
 ===========================================
