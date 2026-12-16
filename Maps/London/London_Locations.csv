@@ -1,11 +1,58 @@
-Location,Latitude,Longitude,Type
-Microsoft Times Square, 40.756811748892126, -73.98957414231597,Conference Centre
-"Times Sq. and 42 St.",40.756698,-73.9923207,Public Transport
-RockefellerCenter,Landmark,40.756698,-73.9923207,LandMark
-Whitney Museum of American Art,40.7399624,-74.0099589,Museum
-14 St %2F 8 Av,40.7399624,-74.0099589,Public Transport
-Pier 54,40.7399624,-74.0099589,Landmark
-Madison Square Garden,40.751309,-73.9970956,Landmark
-Kobrick Coffee Co.,40.7399093,-74.0069469,Cafe
-High Line (Southern Terminus), 40.73946015457555, -74.00818606335316,Landmark
-Birdland Jazz Club,40.749991,-74.0079507,Music Venue
+Map_Name,Location,Category,Description,X,Y
+"London","The French House","Literary & Pop Culture","Historic 1891 Soho pub at 49 Dean Street frequented by Dylan Thomas, Francis Bacon, Brendan Behan, and Jeffrey Bernard.",-0.1319526,51.5124381
+"London","Bradley's Spanish Bar","Music & Pop Culture","Retro 1950s vinyl-jukebox bar at 42–44 Hanway Street just off Oxford Street in Soho.",-0.1329080,51.5165172
+"London","Ronnie Scott's Jazz Club","Music & Cabaret","World-famous 1959 jazz club at 47 Frith Street in Soho hosting Miles Davis, Chet Baker, and Nina Simone.",-0.1315833,51.5133611
+"London","Trisha's (The New Evaristo Club)","Music & Pop Culture","Legendary subterranean late-night Soho members' bar at 57 Greek Street.",-0.1311944,51.5139722
+"London","Jazz After Dark","Music & Cabaret","Intimate live jazz, funk, and soul club at 9 Greek Street in Soho.",-0.1306111,51.5145833
+"London","Bar Italia","Pop Culture & Film","1949 neon-lit Italian espresso bar at 22 Frith Street featured in Pulp's song and Quadrophenia.",-0.1313889,51.5136111
+"London","The Coach & Horses (Greek Street)","Literary & Pop Culture","Historic Soho pub at 29 Greek Street made famous by landlord Norman Balon and Private Eye lunches.",-0.1309722,51.5133333
+"London","The Pillars of Hercules","Literary","Historic pub at 7 Greek Street on Manette Street featured in Charles Dickens's A Tale of Two Cities.",-0.1305556,51.5147222
+"London","House of St Barnabas","Literary & Historic","18th-century Georgian townhouse on Greek Street and Soho Square linked to Dickens's A Tale of Two Cities.",-0.1311111,51.5150000
+"London","The Dog and Duck","Literary & Pop Culture","1897 glazed-tile Victorian pub at 18 Bateman Street in Soho frequented by George Orwell and Dante Gabriel Rossetti.",-0.1323611,51.5141667
+"London","The Admiral Duncan","Pop Culture & Historic","Historic 1832 pub at 54 Old Compton Street at the heart of Soho's LGBTQ+ village.",-0.1321944,51.5127778
+"London","The Toucan","Music & Pop Culture","Classic Soho Irish pub at 19 Carlisle Street near Soho Square.",-0.1333333,51.5147222
+"London","The Colony Room Club (Historic Site)","Literary & Art","Former legendary drinking club at 41 Dean Street presided over by Muriel Belcher and frequented by Lucian Freud and Francis Bacon.",-0.1320833,51.5126389
+"London","Gargoyle Club (Historic Site)","Music & Cabaret","Former 1925 bohemian rooftop club at 69 Dean Street founded by David Tennant and frequented by Virginia Woolf and Henri Matisse.",-0.1326389,51.5140278
+"London","The Marquee Club (90 Wardour Street Site)","Music & Cabaret","Site of the iconic rock and R&B club where The Rolling Stones, The Who, Jimi Hendrix, and David Bowie played.",-0.1341667,51.5136111
+"London","100 Club","Music & Cabaret","Historic live music basement venue at 100 Oxford Street hosting jazz since 1942 and the 1976 punk festival.",-0.1355556,51.5161111
+"London","Trident Studios (17 St Anne's Court)","Music & Pop Culture","Historic Soho recording studio where The Beatles recorded Hey Jude and David Bowie recorded Ziggy Stardust.",-0.1347222,51.5144444
+"London","23 Heddon Street (Ziggy Stardust Cover Site)","Music & Pop Culture","Soho cul-de-sac just off Regent Street photographed in 1972 for David Bowie's Ziggy Stardust album sleeve.",-0.1394444,51.5105556
+"London","Denmark Street (Tin Pan Alley)","Music & Pop Culture","Historic street of music publishers, guitar shops, and studios where The Rolling Stones and Sex Pistols recorded.",-0.1294444,51.5152778
+"London","Soho Theatre","Music & Cabaret","Flagship contemporary theatre, comedy, and cabaret venue at 21 Dean Street.",-0.1326389,51.5143056
+"London","Prince Edward Theatre","Music & Theatre","1930 Art Deco West End theatre on Old Compton Street staging major musicals.",-0.1308333,51.5136111
+"London","Palace Theatre","Music & Theatre","1891 Victorian terracotta theatre on Cambridge Circus.",-0.1291667,51.5133333
+"London","Curzon Soho","Film","Flagship independent art-house cinema at 99 Shaftesbury Avenue.",-0.1305556,51.5127778
+"London","Prince Charles Cinema","Film","Cult repertory and sing-along cinema at 7 Leicester Place just south of Soho.",-0.1302778,51.5113889
+"London","Soho Square","Film & Literary","17th-century garden square featured in Victorian literature and British cinema.",-0.1322222,51.5152778
+"London","28 Dean Street (Karl Marx's Flat)","Literary & Historic","Soho building above Leoni's Quo Vadis where Karl Marx lived with his family in the 1850s.",-0.1322222,51.5133333
+"London","Foyles Flagship Bookshop (107 Charing Cross Road)","Literary","Historic multi-story independent bookshop on London's famous bookselling street.",-0.1297222,51.5144444
+"London","Cecil Court","Literary & Film","Victorian pedestrian alley off Charing Cross Road lined with antiquarian bookshops, inspiration for Diagon Alley.",-0.1269444,51.5102778
+"London","Hammersmith Apollo (Eventim Apollo)","Music & Cabaret","1932 Grade II*-listed Art Deco concert hall at 45 Queen Caroline Street, iconic for rock concerts and stand-up comedy.",-0.2244444,51.4908333
+"London","Lyric Hammersmith Theatre","Music & Theatre","Historic 1895 Frank Matcham auditorium preserved inside a modern cultural complex on King Street.",-0.2266667,51.4930556
+"London","Riverside Studios","Film & Theatre","Former film and BBC television studios at 101 Queen Caroline Street beside Hammersmith Bridge, now an arts and cinema center.",-0.2275000,51.4888889
+"London","Hammersmith Bridge","Film & Landmark","1887 Victorian suspension bridge across the Thames featured in British films and Boat Race broadcasts.",-0.2300000,51.4883333
+"London","The Dove (Upper Mall, Hammersmith)","Literary & Historic","17th-century riverside pub at 19 Upper Mall frequented by Graham Greene, Ernest Hemingway, and William Morris.",-0.2355556,51.4902778
+"London","Kelmscott House (26 Upper Mall)","Literary & Art","Georgian riverside home of Arts and Crafts pioneer and writer William Morris from 1878 to 1896.",-0.2377778,51.4905556
+"London","The Old Ship (Upper Mall)","Pop Culture","Historic Thames-side pub at 25 Upper Mall in Hammersmith.",-0.2375000,51.4902778
+"London","The Rutland Arms & Blue Anchor (Lower Mall)","Pop Culture & Film","Historic Thameside pubs along Lower Mall beside Hammersmith Bridge.",-0.2313889,51.4894444
+"London","Bush Hall","Music & Cabaret","1904 Edwardian dance hall at 310 Uxbridge Road in Shepherd's Bush hosting intimate live gigs and comedy.",-0.2319444,51.5050000
+"London","O2 Shepherd's Bush Empire","Music & Cabaret","1903 Frank Matcham music hall on Shepherd's Bush Green converted into a premier live music venue.",-0.2244444,51.5033333
+"London","BBC Television Centre (White City)","Film & Pop Culture","1960 iconic circular modernist headquarters of BBC Television on Wood Lane.",-0.2261111,51.5102778
+"London","Olympia London","Music & Pop Culture","1886 barrel-vaulted glass exhibition hall in West Kensington hosting major cultural fairs and concerts.",-0.2102778,51.4961111
+"London","Leighton House Museum","Art & Architecture","19th-century studio-house of Victorian painter Frederic, Lord Leighton at 12 Holland Park Road.",-0.2030556,51.4975000
+"London","Design Museum (Kensington High Street)","Art & Architecture","1960s parabolic-roofed Commonwealth Institute building redesigned as London's flagship design museum.",-0.2002778,51.4997222
+"London","Southwark Playhouse Elephant","Music & Theatre","Acclaimed off-West End theatre and bar at 1 Dante Place in Elephant & Castle.",-0.1041667,51.4922222
+"London","Ministry of Sound","Music & Cabaret","World-renowned 1991 nightclub in a former bus garage at 103 Gaunt Street in Elephant & Castle.",-0.0994444,51.4977778
+"London","Corsica Studios","Music & Cabaret","Independent underground electronic music venue tucked under railway arches at 4–5 Elephant Road.",-0.0986111,51.4936111
+"London","Mercato Metropolitano","Gastronomy & Pop Culture","Sustainable community food market and cultural hub in a former paper factory at 42 Newington Causeway.",-0.0988889,51.4983333
+"London","The Cinema Museum","Film","Museum of cinema history and memorabilia housed in the former Lambeth Workhouse at 2 Dugard Way where Charlie Chaplin once lived.",-0.1044444,51.4902778
+"London","Imperial War Museum London","Museum & Historic","1815 former Bethlem Royal Hospital building in Geraldine Mary Harmsworth Park on Lambeth Road.",-0.1086111,51.4958333
+"London","Michael Faraday Memorial (Elephant & Castle)","Historic & Landmark","1961 stainless-steel modernist monument at the Elephant & Castle roundabout honoring scientist Michael Faraday, born nearby in Newington Butts.",-0.1005556,51.4947222
+"London","Metropolitan Tabernacle","Historic & Architecture","1861 neoclassical Baptist church with a Corinthian portico on Elephant & Castle.",-0.1013889,51.4933333
+"London","Cuming Museum / Walworth Town Hall","Museum & Historic","1865 civic building at 151 Walworth Road housing Southwark's local history and Cuming collection.",-0.0969444,51.4883333
+"London","East Street Market","Pop Culture","Historic Victorian street market operating off Walworth Road since 1880.",-0.0941667,51.4877778
+"London","Pullens Yards (Iliffe Yard & Peacock Yard)","Art & Pop Culture","1880s Victorian artisan workshops and artist studios in Walworth.",-0.1025000,51.4886111
+"London","London South Bank University (LSBU - Borough Road)","Pop Culture & Historic","Historic technical institute and university campus at 103 Borough Road in Elephant & Castle.",-0.1019444,51.4983333
+"London","The Electric Elephant","Pop Culture & Gastronomy","Independent neighborhood café, pizzeria, and community hangout at 186A Crampton Street in Walworth / Elephant & Castle.",-0.1019036,51.4896432
+"London","Walworth Garden","Nature & Pop Culture","Award-winning community garden, wildlife sanctuary, and horticultural charity at 206 Manor Place in Walworth.",-0.1047531,51.4870212
+"London","Dexy's Midnight Runners - Come On Eileen Filming Location","Music & Film","Corner of Brook Drive and Hayles Street in Elephant & Castle where Kevin Rowland and Dexy's Midnight Runners filmed the 1982 Come On Eileen music video.",-0.1060947,51.4934916
