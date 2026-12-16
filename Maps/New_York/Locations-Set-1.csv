@@ -1,60 +1,81 @@
-Name,Lat,Long,Type
-"The Jane Hotel",40.73828372078493, -74.00945961744118,Hotel
-"Whitney Museum of American Art",40.73971444852248, -74.00889098913096,Museum
-"Hotel New Yorker",40.752708077029936, -73.99346255872318,Hotel
-"The Actors Studio",40.76027081807878, -73.99323048675208,Performing Arts
-"Intrepid",40.76460239281368, -73.99958210348751,Military Museum
-"The Charging Bull",40.7045637191517, -74.01387013549859, Sculpture
-"Studio 54",40.764527469552384, -73.98365502907981,Performing Arts
-"Summit One Vanderbilt", 40.752731469509456, -73.97873537312748,Skyscrapper
-"Hess Triangle",40.73352121989346, -74.00306664306927,Public Place
-"Dumbo (Brooklyn Bridge Photo Location)", 40.7032209,-73.9896075,Public Place
-"Ellis Island",40.69927022248942, -74.03958146397082,Museum
-"Times Square",40.75900660684385, -73.9850438634147,Public Place
-"Society of Illustrators",40.76486860607619, -73.96695628057113,Museum
-"The Skyscraper Museum",40.705755578682734, -74.01753108984758,Museum
-"Ghostbusters HQ (Fire Station)",40.71961430246664, -74.00654804480915,Film Location
-"Fame (Exterior Film Location)",40.7581258,-73.9839637,Film Location
-"Mulberry Street",40.71949022599292, -73.99728350209749,Public Place
-"New York Public Library",40.7529235,-73.9816784,Public Place
-"Irish Hunger Memorial",40.71506961128918, -74.01636810209767,Public Place
-"Gerde's Folk City (Former)", 40.728889, -73.994722,Peforming Arts
-"CBGB (Former)",40.725278,-73.991944,Peforming Arts
-"FDR Four Freedoms State Park",40.750541753269225, -73.96061626114327,Public Place
-"Queensbridge Park",40.75634079906792, -73.94984636629115,Public Place
-"Museum of the Moving Image",40.7564258842075, -73.92375283055188,Museum
-"Bohemian Beer Garden & The Prague Room",40.772677906874, -73.9158564072249,Bar
-"Spiderman Filming Location",40.75036233809451, -73.99455207616072,Public Place
-"Cafe Au Go Go",40.728295,-73.999422,Performing Arts
-"Empire State Building",40.748333,-73.985278,Landmark
-"Sniffen Court (Location of The Doors Strange Days Album Cover)",40.7472855,-73.9778354,Historic Location
-"The Algonquin Hotel",40.75591943299444, -73.98239942131414,Hotel
-"Gertrude Stein Statue",40.75333902886438, -73.98313434661918,Public Place
-"The Kneeling Fireman",40.75381497329006, -73.979508878508,Public Place
-"Madison Square Garden",40.7506832232061, -73.99388932893085,Venue
-"Union Square",40.73583437332788, -73.99048639875156,Public Place
-"Governor's Island (Ferry)",40.6929039043384, -74.01542079263128,Public Place
-"Fotografiska Museum",40.73917669864068, -73.9868085297345,Museum
-"Chumley's",40.73188165988072, -74.00504710205436,Bar
-"The Algonquin Hotel",40.75591943299444, -73.98239942131414,Hotel
-"Gertrude Stein Statue",40.75333902886438, -73.98313434661918,Public Place
-"The Kneeling Fireman",40.75381497329006, -73.979508878508,Public Place
-"Madison Square Garden",40.7506832232061, -73.99388932893085,Venue
-"Union Square",40.73583437332788, -73.99048639875156,Public Place
-"Governor's Island (Ferry)",40.6929039043384, -74.01542079263128,Public Place
-"Kettle of Fish",40.73380242295701, -74.0023954952138,Bar
-"McSorley's Old Ale House",40.728697028829664, -73.98966661813253,Bar
-"Minetta Tavern",40.73006309095825, -74.00066973694896,Bar
-"Washington Square",40.730843588152766, -73.99770857820134,Public Place
-"Little Island",40.74203212810644, -74.0105558437637, Public Place
-"Pete's Tavern",40.73649441137006, -73.9866338580696,Bar
-"Flatiron Building",40.741388154874414, -73.98948772845348, Public Place
-"The Dead Rabbit",40.70326620146236, -74.01103634560278,Cocktail
-"Bowery Ballroom",40.720349681367274, -73.99337272210644,Performing Arts
-"Housing Works Bookstore",40.7238434,-73.9979484,Bookshop
-"Albertine",40.7767185,-73.9683326,Bookshop
-"Bargemusic",40.7031305,-73.9978417,Performing Arts
-"The Brooklyn Cat Cafe",40.6958765,-73.9995376,Cafe
-"Emily Warren Roebling Plaza",40.7045199,-73.9936617,Park
-"Beastie Boys Square",40.7200049,-73.988788,Landmark
-"Boris & Horton",40.7294936,-73.9826833,Cafe
+Map_Name,Location,Category,Description,X,Y
+"New_York","The Jane Hotel","Hotel & Pop Culture","1908 Georgian Revival sailors' hotel at 113 Jane Street in the Meatpacking District where Titanic survivors stayed.",-74.0094596,40.7382837
+"New_York","Whitney Museum of American Art","Art & Museum","2015 Renzo Piano museum at 99 Gansevoort Street beside the High Line dedicated to 20th- and 21st-century American art.",-74.0088910,40.7397144
+"New_York","Hotel New Yorker","Landmark & Historic","1929 Art Deco Midtown landmark at 481 Eighth Avenue where Nikola Tesla lived in his final years.",-73.9934626,40.7527081
+"New_York","The Actors Studio","Performing Arts & Film","Historic 1947 drama workshop at 432 West 44th Street in Hell's Kitchen led by Lee Strasberg and famous for Method acting.",-73.9932305,40.7602708
+"New_York","Intrepid Sea, Air & Space Museum","Museum & Historic","World War II aircraft carrier USS Intrepid docked at Pier 86 on the Hudson River.",-73.9995821,40.7646024
+"New_York","Charging Bull (Bowling Green)","Art & Landmark","1989 bronze sculpture by Arturo Di Modica installed as guerrilla art outside the New York Stock Exchange.",-74.0138701,40.7045637
+"New_York","Studio 54","Music & Pop Culture","Legendary late-1970s disco nightclub and former Broadway theatre at 254 West 54th Street.",-73.9836550,40.7645275
+"New_York","Summit One Vanderbilt","Landmark & Pop Culture","2020 Midtown supertall skyscraper at 45 East 42nd Street featuring mirrored sky-box observation decks.",-73.9787354,40.7527315
+"New_York","Hess Triangle","Historic & Pop Culture","Tiny 500-square-inch triangular mosaic plaque at Seventh Avenue and Christopher Street born of a 1910s eminent domain dispute.",-74.0030666,40.7335212
+"New_York","DUMBO (Washington Street Manhattan Bridge View)","Film & Landmark","Iconic Brooklyn cobblestone street framing the Manhattan Bridge tower, featured in Once Upon a Time in America.",-73.9896075,40.7032209
+"New_York","Ellis Island National Museum of Immigration","Museum & Historic","Historic 1892–1954 federal immigration station in New York Harbor.",-74.0395815,40.6992702
+"New_York","Times Square","Film & Pop Culture","Neon-lit Midtown crossroads featured in Midnight Cowboy, Taxi Driver, and Vanilla Sky.",-73.9850439,40.7590066
+"New_York","Society of Illustrators","Art & Museum","1901 illustration arts organization and museum housed in an 1875 carriage house at 128 East 63rd Street.",-73.9669563,40.7648686
+"New_York","The Skyscraper Museum","Museum & Architecture","Battery Park City museum at 39 Battery Place celebrating New York's high-rise architectural history.",-74.0175311,40.7057556
+"New_York","Ghostbusters HQ (Hook & Ladder Company 8)","Film","1903 Beaux-Arts firehouse at 14 North Moore Street in Tribeca used as Ghostbusters headquarters.",-74.0065480,40.7196143
+"New_York","Fame Exterior Filming Location (46th Street)","Film & Music","West 46th Street block between Sixth and Seventh Avenues where students dance on yellow cabs in Alan Parker's Fame (1980).",-73.9839637,40.7581258
+"New_York","Mulberry Street (Little Italy)","Film & Gastronomy","Historic spine of Manhattan's Little Italy featured in Mean Streets, The Godfather, and Donnie Brasco.",-73.9972835,40.7194902
+"New_York","New York Public Library (Stephen A. Schwarzman Building)","Literary & Film","1911 Beaux-Arts flagship library on Fifth Avenue guarded by Patience and Fortitude, featured in Ghostbusters and Breakfast at Tiffany's.",-73.9816784,40.7529235
+"New_York","Irish Hunger Memorial","Historic & Art","2002 hillside stone cottage and native Irish flora installation by Brian Tolle in Battery Park City.",-74.0163681,40.7150696
+"New_York","Gerde's Folk City (Former Site)","Music & Cabaret","Legendary Greenwich Village folk club at 11 West 4th Street where Bob Dylan made his New York debut in 1961.",-73.9947220,40.7288890
+"New_York","CBGB (Former Site)","Music & Cabaret","Iconic punk and new-wave club at 315 Bowery that launched The Ramones, Patti Smith, Blondie, and Talking Heads.",-73.9919440,40.7252780
+"New_York","FDR Four Freedoms State Park","Landmark & Architecture","2012 granite monument designed by Louis Kahn at the southern tip of Roosevelt Island.",-73.9606163,40.7505418
+"New_York","Queensbridge Park","Music & Landmark","East River waterfront park in Long Island City beside the Queensboro Bridge, rooted in Queensbridge hip-hop history.",-73.9498464,40.7563408
+"New_York","Museum of the Moving Image","Film & Museum","Screen-culture museum at 36-01 35th Avenue in Astoria, Queens on the historic Kaufman Astoria Studios lot.",-73.9237528,40.7564259
+"New_York","Bohemian Hall & Beer Garden","Gastronomy & Pop Culture","1910 Czech and Slovak beer garden at 29-19 24th Avenue in Astoria, New York's oldest surviving beer garden.",-73.9158564,40.7726779
+"New_York","Spider-Man Pizza Delivery Filming Location (West 34th Street)","Film","Midtown block near Penn Station featured in Sam Raimi's Spider-Man 2 (2004).",-73.9945521,40.7503623
+"New_York","Cafe Au Go Go (Former Site)","Music & Cabaret","1960s basement coffeehouse and rock club at 152 Bleecker Street where Jimi Hendrix, Cream, and Lenny Bruce performed.",-73.9994220,40.7282950
+"New_York","Empire State Building","Film & Landmark","1931 Art Deco skyscraper at 350 Fifth Avenue immortalized in King Kong (1933), An Affair to Remember, and Sleepless in Seattle.",-73.9852780,40.7483330
+"New_York","Sniffen Court (The Doors Strange Days Cover)","Music & Architecture","1864 Romanesque Revival carriage-house mews at 150–158 East 36th Street photographed for The Doors' 1967 Strange Days sleeve.",-73.9778354,40.7472855
+"New_York","The Algonquin Hotel","Literary & Hotel","1902 Midtown hotel at 59 West 44th Street famous for Dorothy Parker and the Algonquin Round Table.",-73.9823994,40.7559194
+"New_York","Gertrude Stein Statue (Bryant Park)","Literary & Art","Bronze seated sculpture of modernist writer Gertrude Stein by Jo Davidson in Bryant Park.",-73.9831343,40.7533390
+"New_York","The Kneeling Fireman (FDNY Tribute)","Historic & Art","Bronze memorial statue on East 43rd Street honoring New York firefighters.",-73.9795089,40.7538150
+"New_York","Madison Square Garden","Music & Pop Culture","World-famous Midtown arena above Penn Station hosting historic concerts from Elvis and John Lennon to Billy Joel.",-73.9938893,40.7506832
+"New_York","Union Square","Literary & Pop Culture","Historic 14th Street plaza ringed by radical publishing history, Andy Warhol's Factory, and the Greenmarket.",-73.9904864,40.7358344
+"New_York","Governors Island Ferry Terminal (Battery Maritime Building)","Historic & Landmark","1909 Beaux-Arts green cast-iron ferry terminal at 10 South Street serving Governors Island.",-74.0154208,40.6929039
+"New_York","Fotografiska New York (Historic Church Missions House)","Art & Museum","1894 Flemish Renaissance Revival landmark at 281 Park Avenue South in Gramercy.",-73.9868085,40.7391767
+"New_York","Chumley's (Former Speakeasy)","Literary & Pop Culture","1922 Prohibition speakeasy at 86 Bedford Street in the West Village where F. Scott Fitzgerald, Steinbeck, and Willa Cather drank.",-74.0050471,40.7318817
+"New_York","Kettle of Fish","Literary & Pop Culture","Historic Village bar at 59 Christopher Street (originally MacDougal Street) frequented by Jack Kerouac and Bob Dylan.",-74.0023955,40.7338024
+"New_York","McSorley's Old Ale House","Literary & Pop Culture","1854 East Village tavern at 15 East 7th Street celebrated in Joseph Mitchell's New Yorker essays and E.E. Cummings's poetry.",-73.9896666,40.7286970
+"New_York","Minetta Tavern","Literary & Gastronomy","1937 Greenwich Village bistro at 113 MacDougal Street frequented by Ernest Hemingway, Eugene O'Neill, and Dylan Thomas.",-74.0006697,40.7300631
+"New_York","Washington Square Park","Film & Music","Greenwich Village square framed by the 1892 marble arch, folk-music gatherings, and When Harry Met Sally.",-73.9977086,40.7308436
+"New_York","Little Island (Pier 55)","Art & Performing Arts","2021 Heatherwick Studio tulip-pillared public park and amphitheatre floating on the Hudson River.",-74.0105558,40.7420321
+"New_York","Pete's Tavern","Literary & Gastronomy","1864 Gramercy tavern at 129 East 18th Street where O. Henry wrote The Gift of the Magi.",-73.9866339,40.7364944
+"New_York","Flatiron Building","Film & Architecture","1902 triangular Beaux-Arts skyscraper at 175 Fifth Avenue featured in Spider-Man and Bell, Book and Candle.",-73.9894877,40.7413882
+"New_York","The Dead Rabbit","Gastronomy & Pop Culture","Award-winning Irish cocktail parlor and taproom at 30 Water Street in the Financial District.",-74.0110363,40.7032662
+"New_York","Bowery Ballroom","Music & Cabaret","1929 Art Deco building at 6 Delancey Street converted into one of New York's premier indie rock concert halls.",-73.9933727,40.7203497
+"New_York","Housing Works Bookstore","Literary","Mahogany-balconied nonprofit used bookshop and café at 126 Crosby Street in SoHo.",-73.9979484,40.7238434
+"New_York","Albertine","Literary","French-and-English bookshop housed inside the Payne Whitney Mansion at 972 Fifth Avenue with a hand-painted zodiac ceiling.",-73.9683326,40.7767185
+"New_York","Bargemusic","Music & Cabaret","Floating chamber-music concert hall moored in a converted steel coffee barge beneath the Brooklyn Bridge.",-73.9978417,40.7031305
+"New_York","Brooklyn Cat Cafe","Pop Culture & Gastronomy","Nonprofit rescue cat café at 76 Montague Street in Brooklyn Heights.",-73.9995376,40.6958765
+"New_York","Emily Warren Roebling Plaza","Historic & Landmark","Waterfront park beneath the Brooklyn Bridge honoring the engineer who oversaw the bridge's completion.",-73.9936617,40.7045199
+"New_York","Beastie Boys Square","Music & Pop Culture","Corner of Ludlow and Rivington Streets on the Lower East Side photographed for the Beastie Boys' 1989 Paul's Boutique cover.",-73.9887880,40.7200049
+"New_York","Boris & Horton","Pop Culture & Gastronomy","First Department of Health-approved dog-friendly café at 195 Avenue A in the East Village.",-73.9826833,40.7294936
+"New_York","White Horse Tavern","Literary & Pop Culture","1880 Hudson Street tavern at 567 Hudson Street where Dylan Thomas drank his final whiskeys in 1953 and Norman Mailer held court.",-74.0066667,40.7358333
+"New_York","Chelsea Hotel","Literary & Music","1884 Victorian Gothic landmark at 222 West 23rd Street home to Bob Dylan, Patti Smith, Leonard Cohen, Arthur Miller, and Dylan Thomas.",-73.9966667,40.7444444
+"New_York","The Strand Book Store","Literary","1927 independent literary landmark at 828 Broadway boasting 18 miles of new, used, and rare books.",-73.9908333,40.7333333
+"New_York","McNally Jackson Books (Prince Street)","Literary","Flagship Nolita independent bookstore at 52 Prince Street.",-73.9961111,40.7227778
+"New_York","The Stonewall Inn","Historic & Pop Culture","19th-century Christopher Street tavern and National Monument, birthplace of the 1969 LGBTQ+ rights uprising.",-74.0022222,40.7338889
+"New_York","Village Vanguard","Music & Cabaret","1935 wedge-shaped basement jazz club at 178 Seventh Avenue South where Bill Evans, John Coltrane, and Miles Davis recorded live albums.",-74.0016667,40.7361111
+"New_York","Blue Note Jazz Club","Music & Cabaret","Iconic Greenwich Village jazz club at 131 West 3rd Street hosting Dizzy Gillespie, Oscar Peterson, and Sarah Vaughan.",-74.0005556,40.7308333
+"New_York","Small's Jazz Club","Music & Cabaret","Intimate subterranean jazz club at 183 West 10th Street famous for late-night jam sessions.",-74.0027778,40.7344444
+"New_York","Cafe Wha?","Music & Cabaret","115 MacDougal Street basement club where Bob Dylan, Jimi Hendrix, Bruce Springsteen, and Richard Pryor launched their careers.",-74.0005556,40.7297222
+"New_York","The Bitter End","Music & Cabaret","New York's oldest rock club (founded 1961) at 147 Bleecker Street, launching pad for Joan Baez, Joni Mitchell, and Lady Gaga.",-73.9991667,40.7283333
+"New_York","Electric Lady Studios","Music & Pop Culture","1970 recording studio at 52 West 8th Street custom-built by Jimi Hendrix and used by Stevie Wonder, Patti Smith, and David Bowie.",-73.9991667,40.7327778
+"New_York","Carnegie Hall","Music & Theatre","1891 terracotta concert hall at 881 Seventh Avenue that hosted Tchaikovsky, Benny Goodman's 1938 jazz concert, and The Beatles.",-73.9800000,40.7650000
+"New_York","Lincoln Center for the Performing Arts","Music & Theatre","1960s modernist cultural complex on the Upper West Side housing the Metropolitan Opera, New York Philharmonic, and Juilliard.",-73.9836111,40.7725000
+"New_York","Radio City Music Hall","Music & Film","1932 Art Deco showplace at 1260 Sixth Avenue in Rockefeller Center, home of the Rockettes.",-73.9800000,40.7600000
+"New_York","Apollo Theater","Music & Cabaret","1914 Harlem landmark at 253 West 125th Street famous for Amateur Night and launching Ella Fitzgerald, Billie Holiday, and James Brown.",-73.9500000,40.8100000
+"New_York","The Dakota","Music & Film","1884 German Renaissance apartment building at 1 West 72nd Street featured in Rosemary's Baby and longtime home of John Lennon.",-73.9761111,40.7766667
+"New_York","Strawberry Fields (Central Park)","Music & Landmark","Central Park landscape memorial across from The Dakota centered on the Imagine mosaic honoring John Lennon.",-73.9752778,40.7758333
+"New_York","Bethesda Terrace & Fountain (Central Park)","Film & Landmark","1860s Minton-tiled arcade and Angel of the Waters fountain featured in Angels in America, Home Alone 2, and John Wick.",-73.9708333,40.7744444
+"New_York","Katz's Delicatessen","Film & Gastronomy","1888 Lower East Side delicatessen at 205 East Houston Street famous for pastrami and the iconic scene in When Harry Met Sally.",-73.9875000,40.7222222
+"New_York","Tom's Restaurant (Monk's Café)","Film & Pop Culture","112th Street and Broadway diner in Morningside Heights whose exterior served as Monk's Café in Seinfeld and inspired Suzanne Vega's song.",-73.9655556,40.8055556
+"New_York","90 Bedford Street (Friends Apartment Exterior)","Film & Pop Culture","Greenwich Village corner apartment building at Bedford and Grove Streets used for exterior shots on the sitcom Friends.",-74.0052778,40.7322222
+"New_York","66 Perry Street (Carrie Bradshaw's Stoop)","Film & Pop Culture","West Village brownstone stoop featured as Carrie Bradshaw's residence in Sex and the City.",-74.0038889,40.7355556
+"New_York","Tiffany & Co. Flagship (727 Fifth Avenue)","Film & Landmark","1940 limestone flagship store immortalized in Truman Capote's novella and Blake Edwards's Breakfast at Tiffany's (1961).",-73.9738889,40.7627778
+"New_York","Grand Central Terminal","Film & Architecture","1913 Beaux-Arts railway terminal on 42nd Street featured in North by Northwest, The Fisher King, and Men in Black.",-73.9772222,40.7527778
+"New_York","The Morgan Library & Museum","Literary & Museum","1906 McKim, Mead & White library at 225 Madison Avenue housing Gutenberg Bibles, Dickens manuscripts, and Mozart scores.",-73.9813889,40.7491667
+"New_York","Brooklyn Academy of Music (BAM)","Performing Arts & Film","1908 cultural institution at 30 Lafayette Avenue in Fort Greene renowned for avant-garde theatre, opera, and BAMcinématek.",-73.9777778,40.6866667
+"New_York","St. Ann's Warehouse","Performing Arts","Converted 1860 tobacco warehouse in Brooklyn Bridge Park staging internationally acclaimed experimental theatre.",-73.9925000,40.7033333
