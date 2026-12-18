@@ -1,11 +1,16 @@
+
 ```{r berlin_setup, include=FALSE}
 library(leaflet)
 library(leaflet.extras)
 library(htmlwidgets)
 library(tidyverse)
 
-# Update this URL/path to your hosted Berlin + Potsdam_Wannsee master CSV
-berlin_master_df <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/Berlin_Locations.csv") %>%
+# Load hosted Berlin + Potsdam_Wannsee master CSV
+berlin_master_df <- read.csv(
+  "[https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/Berlin_Locations.csv](https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/Berlin_Locations.csv)",
+  encoding = "UTF-8",
+  stringsAsFactors = FALSE
+) %>%
   filter(Map_Name %in% c("Berlin", "Potsdam_Wannsee")) %>%
   mutate(Category = trimws(Category))
 
@@ -45,7 +50,7 @@ build_berlin_map <- function(df, lng, lat, zoom, legend_title = "Berlin & Potsda
     addTiles() %>%
     setView(lng = lng, lat = lat, zoom = zoom)
 
-  lapply(berlin_cat_meta$Group, function(grp_name) {
+  for (grp_name in berlin_cat_meta$Group) {
     sub_df <- df %>% filter(Group == grp_name)
     if (nrow(sub_df) > 0) {
       sub_icons <- awesomeIcons(
@@ -54,7 +59,7 @@ build_berlin_map <- function(df, lng, lat, zoom, legend_title = "Berlin & Potsda
         iconColor = "white",
         markerColor = sub_df$marker_color
       )
-      m <<- m %>%
+      m <- m %>%
         addAwesomeMarkers(
           data = sub_df,
           lng = ~X,
@@ -69,7 +74,7 @@ build_berlin_map <- function(df, lng, lat, zoom, legend_title = "Berlin & Potsda
           )
         )
     }
-  })
+  }
 
   cats_js_array <- paste0(
     "[",
@@ -155,6 +160,7 @@ build_berlin_map <- function(df, lng, lat, zoom, legend_title = "Berlin & Potsda
       }
     ")
 }
+
 ```
 
 ### Berlin & Potsdam Overview
@@ -167,6 +173,7 @@ build_berlin_map(
   zoom = 11,
   legend_title = "Berlin & Potsdam"
 )
+
 ```
 
 ### Central Berlin
@@ -182,6 +189,7 @@ build_berlin_map(
   zoom = 13,
   legend_title = "Berlin Categories"
 )
+
 ```
 
 ### Potsdam & Wannsee
@@ -197,4 +205,73 @@ build_berlin_map(
   zoom = 12,
   legend_title = "Potsdam & Wannsee"
 )
+
+```
+
+### Berlin Film Locations (1920s–Present)
+
+This project maps filming locations across Berlin spanning four eras of German and international cinema—from Weimar-era classics and Cold War espionage to post-reunification thrillers and contemporary productions. Built with R and the `leaflet` package, the interactive map pairs color-coded markers and Font Awesome icons with toggleable era layers.
+
+```{r berlin_film_map, echo=FALSE, warning=FALSE, message=FALSE}
+# Load hosted CSV using readr::read_csv for reliable UTF-8 & en-dash handling
+film_df <- readr::read_csv(
+  "[https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/berlin_film_locations.csv](https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/berlin_film_locations.csv)",
+  show_col_types = FALSE
+)
+
+# Normalize column names and dashes in Category so factor matching never drops rows
+era_levels <- c(
+  "Weimar Cinema (1920s–1933)",
+  "Cold War & Divided Berlin (1945–1989)",
+  "Post-Reunification & 1990s (1990–1999)",
+  "21st Century Cinema (2000–Present)"
+)
+
+film_df <- film_df %>%
+  mutate(
+    Category = trimws(gsub("-", "–", Category)),
+    Category = factor(Category, levels = era_levels),
+    marker_color = case_when(
+      Category == "Weimar Cinema (1920s–1933)" ~ "gray",
+      Category == "Cold War & Divided Berlin (1945–1989)" ~ "darkred",
+      Category == "Post-Reunification & 1990s (1990–1999)" ~ "orange",
+      Category == "21st Century Cinema (2000–Present)" ~ "cadetblue",
+      TRUE ~ "blue"
+    ),
+    icon_name = case_when(
+      Category == "Weimar Cinema (1920s–1933)" ~ "film",
+      Category == "Cold War & Divided Berlin (1945–1989)" ~ "video-camera",
+      Category == "Post-Reunification & 1990s (1990–1999)" ~ "star",
+      Category == "21st Century Cinema (2000–Present)" ~ "camera",
+      TRUE ~ "map-marker"
+    )
+  )
+
+icons <- awesomeIcons(
+  icon = film_df$icon_name,
+  iconColor = "white",
+  library = "fa",
+  markerColor = film_df$marker_color
+)
+
+film_df %>%
+  leaflet(width = "100%", height = "650px") %>%
+  addTiles() %>%
+  setView(lng = 13.3880, lat = 52.5120, zoom = 12) %>%
+  addAwesomeMarkers(
+    lng = ~Longitude,
+    lat = ~Latitude,
+    icon = icons,
+    group = ~as.character(Category),
+    popup = ~paste0(
+      "<b>", `Location Name`, "</b><br>",
+      "<i>", Category, "</i><br>",
+      Description
+    )
+  ) %>%
+  addLayersControl(
+    overlayGroups = era_levels,
+    options = layersControlOptions(collapsed = FALSE)
+  )
+
 ```
