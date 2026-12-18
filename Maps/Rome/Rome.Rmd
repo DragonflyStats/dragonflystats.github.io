@@ -153,3 +153,88 @@ m <- roman_holiday_df %>%
 
 m
 ```
+
+
+### Rome Film Locations (1900s–Present)
+
+This project maps 52 filming locations across Rome spanning five eras of Italian and international cinema—from early silent epics and postwar Neorealism to *La Dolce Vita*, 1970s genre cinema, and contemporary productions. Built with R and the `leaflet` package, the interactive map pairs color-coded markers and Font Awesome icons with toggleable era layers.
+
+<style type="text/css">
+.main-container {
+  max-width: 95% !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+</style>
+
+```{r rome_film_setup, include=FALSE}
+library(leaflet)
+library(leaflet.extras)
+library(tidyverse)
+
+```
+
+```{r echo=FALSE, warning=FALSE, message=FALSE}
+# Load CSV with UTF-8 encoding so the en-dash (–) in Category matches exactly
+film_df <- read.csv("https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Rome/rome_film_locations.csv", encoding = "UTF-8")
+
+# Ordered chronologically for the layer control
+era_levels <- c(
+  "Silent & Early Sound Era (1900s–1942)",
+  "Italian Neorealism (1943–1952)",
+  "Golden Age & La Dolce Vita (1953–1969)",
+  "Genre Cinema, Giallo & Years of Lead (1970–1984)",
+  "Modern & Contemporary Cinema (1985–Present)"
+)
+
+film_df <- film_df %>%
+  mutate(
+    Category = factor(Category, levels = era_levels),
+    marker_color = case_when(
+      Category == "Silent & Early Sound Era (1900s–1942)" ~ "gray",
+      Category == "Italian Neorealism (1943–1952)" ~ "darkred",
+      Category == "Golden Age & La Dolce Vita (1953–1969)" ~ "orange",
+      Category == "Genre Cinema, Giallo & Years of Lead (1970–1984)" ~ "purple",
+      Category == "Modern & Contemporary Cinema (1985–Present)" ~ "cadetblue",
+      TRUE ~ "blue"
+    ),
+    icon_name = case_when(
+      Category == "Silent & Early Sound Era (1900s–1942)" ~ "film",
+      Category == "Italian Neorealism (1943–1952)" ~ "video-camera",
+      Category == "Golden Age & La Dolce Vita (1953–1969)" ~ "star",
+      Category == "Genre Cinema, Giallo & Years of Lead (1970–1984)" ~ "eye",
+      Category == "Modern & Contemporary Cinema (1985–Present)" ~ "camera",
+      TRUE ~ "map-marker"
+    )
+  )
+
+icons <- awesomeIcons(
+  icon = film_df$icon_name,
+  iconColor = "white",
+  library = "fa",
+  markerColor = film_df$marker_color
+)
+
+m <- film_df %>%
+  leaflet(width = "100%", height = "650px") %>%
+  addTiles() %>%
+  setView(lng = 12.5000, lat = 41.8800, zoom = 12) %>%
+  addAwesomeMarkers(
+    lng = ~Longitude,
+    lat = ~Latitude,
+    icon = icons,
+    group = ~as.character(Category),
+    popup = ~paste0(
+      "<b>", Location.Name, "</b><br>",
+      "<i>", Category, "</i><br>",
+      Description
+    )
+  ) %>%
+  addLayersControl(
+    overlayGroups = era_levels,
+    options = layersControlOptions(collapsed = FALSE)
+  )
+
+m
+
+```
