@@ -1,4 +1,4 @@
-Map_Name,Location,Category,Description,X,Y
+"Map_Name","Location","Category","Description","X","Y"
 "Santiago_De_Chile","Plaza de Armas","Historic & Landmark","Historic central square of Santiago founded in 1541, framed by the Metropolitan Cathedral and Royal Court Palace.",-70.65056,-33.43778
 "Santiago_De_Chile","Catedral Metropolitana de Santiago","Historic & Architecture","18th-century Neoclassical cathedral on the western side of Plaza de Armas.",-70.65194,-33.43778
 "Santiago_De_Chile","Museo Histórico Nacional","Museum & Historic","1808 Real Audiencia palace on Plaza de Armas chronicling Chilean history.",-70.65028,-33.43694
@@ -9,7 +9,7 @@ Map_Name,Location,Category,Description,X,Y
 "Santiago_De_Chile","Teatro Municipal de Santiago","Music & Theatre","1857 Neoclassical opera house and ballet theatre at Agustinas 794.",-70.64778,-33.44083
 "Santiago_De_Chile","Museo Chileno de Arte Precolombino","Museum & Art","1807 former Royal Customs House at Bandera 361 housing pre-Columbian art from across the Americas.",-70.65222,-33.43889
 "Santiago_De_Chile","Ex Congreso Nacional","Historic & Architecture","1876 Neoclassical former parliament building surrounded by landscaped gardens on Catedral.",-70.65361,-33.43944
-"Santiago_De_Chile","Palacio Pereira","Historic & Architecture","1874 Neoclassical mansion at Huérfanos 1515 restored as a heritage and cultural space.",-70.65861,-33.44000
+"Santiago_De_Chile","Palacio Pereira","Historic & Architecture","1874 Neoclassical mansion at Huérfanos 1515 restored as a heritage and cultural space.",-70.65861,-33.44
 "Santiago_De_Chile","Barrio París-Londres","Film & Architecture","Cobblestone 1920s European-style quarter beside Iglesia San Francisco featured in Chilean cinema.",-70.64806,-33.44472
 "Santiago_De_Chile","Iglesia y Museo de San Francisco","Historic & Art","1618 colonial stone church on Alameda housing the Colonial Art Museum.",-70.64778,-33.44361
 "Santiago_De_Chile","Londres 38","Historic & Literary","Former Pinochet-era detention center turned human rights memorial in Barrio París-Londres.",-70.64833,-33.44444
@@ -17,7 +17,7 @@ Map_Name,Location,Category,Description,X,Y
 "Santiago_De_Chile","Paseo Bandera","Art & Pop Culture","Colorful pedestrian street mural promenade in downtown Santiago.",-70.65222,-33.44139
 "Santiago_De_Chile","Mercado Central de Santiago","Gastronomy & Architecture","1872 wrought-iron market hall on Ismael Valdés Vergara famous for seafood restaurants.",-70.65083,-33.43333
 "Santiago_De_Chile","Estación Mapocho (Centro Cultural)","Music & Theatre","1912 Beaux-Arts former railway terminus converted into a major theatre, concert, and book-fair venue.",-70.65389,-33.43167
-"Santiago_De_Chile","La Piojera","Pop Culture & Music","1896 traditional Chilean bar (picada) near Estación Mapocho famous for terremoto cocktails and cueca music.",-70.65444,-33.43250
+"Santiago_De_Chile","La Piojera","Pop Culture & Music","1896 traditional Chilean bar (picada) near Estación Mapocho famous for terremoto cocktails and cueca music.",-70.65444,-33.4325
 "Santiago_De_Chile","La Vega Central","Gastronomy & Pop Culture","Historic bustling produce market in Recoleta across the Mapocho river.",-70.65139,-33.42833
 "Santiago_De_Chile","Parque Forestal","Literary & Nature","1905 French-style riverside park stretching along the Mapocho river.",-70.64167,-33.43583
 "Santiago_De_Chile","Museo Nacional de Bellas Artes","Art & Architecture","1910 Belle Époque fine arts museum in Parque Forestal modeled on Paris's Petit Palais.",-70.64361,-33.43556
@@ -27,12 +27,12 @@ Map_Name,Location,Category,Description,X,Y
 "Santiago_De_Chile","Centro Cultural Gabriela Mistral (GAM)","Music & Theatre","Landmark modernist cultural complex on Alameda named after Nobel poet Gabriela Mistral, hosting theatre and dance.",-70.63972,-33.43944
 "Santiago_De_Chile","Museo de Artes Visuales (MAVI UC)","Art & Museum","Contemporary Chilean art museum tucked into Plaza Mulato Gil de Castro in Barrio Lastarria.",-70.63944,-33.43806
 "Santiago_De_Chile","Plaza Baquedano (Plaza Italia)","Pop Culture & Historic","Central civic roundabout linking Providencia and Santiago Centro, focal point of Chilean celebrations and protests.",-70.63444,-33.43722
-"Santiago_De_Chile","Teatro Universidad de Chile","Music & Theatre","Historic modernist theatre on Plaza Baquedano home to the Chilean National Symphony Orchestra.",-70.63417,-33.43750
+"Santiago_De_Chile","Teatro Universidad de Chile","Music & Theatre","Historic modernist theatre on Plaza Baquedano home to the Chilean National Symphony Orchestra.",-70.63417,-33.4375
 "Santiago_De_Chile","Teatro Nescafé de las Artes","Music & Theatre","1949 theatre at Manuel Montt 032 in Providencia hosting concerts, drama, and comedy.",-70.61944,-33.42944
 "Santiago_De_Chile","La Chascona (Casa Museo Pablo Neruda)","Literary","Ship-inspired Bellavista hillside house built by Nobel poet Pablo Neruda for Matilde Urrutia at Fernando Márquez de la Plata 0192.",-70.63444,-33.43111
 "Santiago_De_Chile","Barrio Bellavista (Pío Nono & Constitución)","Music & Pop Culture","Bohemian nightlife and arts quarter between the Mapocho river and Cerro San Cristóbal.",-70.63528,-33.43333
 "Santiago_De_Chile","Patio Bellavista","Gastronomy & Pop Culture","Open-air dining, craft, and live-music complex at Constitución 30–70 in Bellavista.",-70.63472,-33.43444
-"Santiago_De_Chile","Centro Mori Bellavista","Music & Theatre","Contemporary theatre venue at Constitución 183 in Barrio Bellavista.",-70.63444,-33.43250
+"Santiago_De_Chile","Centro Mori Bellavista","Music & Theatre","Contemporary theatre venue at Constitución 183 in Barrio Bellavista.",-70.63444,-33.4325
 "Santiago_De_Chile","Teatro San Ginés","Music & Theatre","Popular comedy and theatre complex at Mallinkrodt 76 in Barrio Bellavista.",-70.63639,-33.43222
 "Santiago_De_Chile","Bar Constitución","Music & Pop Culture","Late-night indie rock and DJ club at Constitución 61 in Barrio Bellavista.",-70.63472,-33.43389
 "Santiago_De_Chile","Club Chocolate","Music & Cabaret","Live music hall and nightclub at Ernesto Pinto Lagarrigue 192 in Bellavista.",-70.63694,-33.43194
@@ -42,80 +42,100 @@ Map_Name,Location,Category,Description,X,Y
 "Santiago_De_Chile","Jardín Japonés (Parque Metropolitano)","Nature","1978 Japanese garden with lotus ponds and panoramic Andes views on Cerro San Cristóbal.",-70.62583,-33.42333
 "Santiago_De_Chile","Cementerio General de Santiago","Historic & Literary","1821 monumental cemetery in Recoleta containing the tombs of Salvador Allende, Violeta Parra, and Víctor Jara.",-70.64861,-33.41222
 "Santiago_De_Chile","Memorial del Detenido Desaparecido (Cementerio General)","Historic","1994 stone memorial wall honoring victims of the 1973–1990 military dictatorship.",-70.64944,-33.41361
-"Barrio Patronato","Pop Culture & Gastronomy","Historic textile and multicultural commercial district at the foot of Cerro San Cristóbal in Recoleta.",-70.64306,-33.42889
-"Museo de la Memoria y los Derechos Humanos","Museum & Historic","2010 glass-and-copper museum at Matucana 501 documenting human rights abuses during Chile's 1973–1990 dictatorship.",-70.67944,-33.43972
-"Parque Quinta Normal","Museum & Nature","1841 urban park in western Santiago housing major science, rail, and art museums.",-70.68194,-33.44167
-"Museo Nacional de Historia Natural","Museum","1830 natural history museum inside Quinta Normal featuring a 17-meter Greta sei whale skeleton.",-70.68167,-33.44222
-"Museo Ferroviario de Santiago","Museum & Historic","Open-air steam locomotive museum inside Parque Quinta Normal.",-70.68333,-33.44389
-"Museo Artequin","Art & Museum","1889 iron-and-glass Chilean Pavilion from the Paris World's Fair relocated to Portales 3530.",-70.68444,-33.44556
-"Museo de Arte Contemporáneo (MAC Quinta Normal)","Art & Museum","Neoclassical palace at Matucana 464 housing contemporary art exhibitions.",-70.67972,-33.44278
-"Centro Cultural Matucana 100","Music & Theatre","Multidisciplinary arts, theatre, cinema, and concert center at Av. Matucana 100.",-70.67944,-33.44611
-"Estación Central (Alameda Railway Station)","Historic & Architecture","1897 iron-roofed railway terminal designed by Gustave Eiffel's firm at Alameda 3170.",-70.67889,-33.45194
-"Planetario Chile (USACH)","Museum & Pop Culture","1985 pyramid-domed planetarium on the Universidad de Santiago campus.",-70.68611,-33.44944
-"Barrio Concha y Toro","Film & Architecture","1920s cobbled historic neighborhood near República with European mansions and a central fountain.",-70.66528,-33.44722
-"Barrio Yungay (Plaza Yungay)","Literary & Pop Culture","1839 bohemian heritage neighborhood celebrated for street murals, traditional bars, and literary history.",-70.67361,-33.44194
-"Peluquería Francesa & Boulevard Lavaud","Gastronomy & Historic","1868 antique-filled barbershop and bistro at Compañía de Jesús 2789 in Barrio Yungay.",-70.67444,-33.44139
-"Museo del Sonido","Music & Museum","Sound and phonograph museum housed in a restored 1916 mansion at Huérfanos 2919 in Barrio Yungay.",-70.67611,-33.44222
-"Club Hípico de Santiago","Historic & Architecture","1869 thoroughbred racecourse in southern Santiago with a historic grandstand.",-70.66694,-33.46194
-"Parque O'Higgins","Pop Culture & Music","1873 sprawling urban park hosting Lollapalooza Chile and Independence Day fondas.",-70.66028,-33.46444
-"Movistar Arena","Music & Pop Culture","1956/2006 domed indoor arena inside Parque O'Higgins hosting major international concerts.",-70.66194,-33.46278
-"Fantasilandia","Pop Culture","1978 flagship amusement park inside Parque O'Higgins.",-70.66361,-33.46111
-"Estadio Víctor Jara (formerly Estadio Chile)","Music & Historic","1969 indoor stadium on Arturo Godoy named after folk singer Víctor Jara, who was detained and killed here in 1973.",-70.67694,-33.45306
-"Barrio Italia (Avenida Italia)","Art & Gastronomy","Tree-lined Providencia-Ñuñoa avenue famous for antique restorers, design boutiques, cafés, and galleries.",-70.62528,-33.44528
-"Factoría Italia","Gastronomy & Pop Culture","Converted historic hat factory at Av. Italia 850 housing design studios and eateries.",-70.62556,-33.44417
-"Café Literario Parque Bustamante","Literary","Glass-and-concrete public reading room and literary café inside Parque Bustamante.",-70.63167,-33.44389
-"Fundación Cultural de Providencia","Art & Music","1920s Neo-Renaissance palace at Av. Nueva Providencia 1995 hosting art shows and chamber concerts.",-70.61389,-33.42444
-"Mercado Providencia","Gastronomy","1940s neighborhood produce and food market at Av. Providencia 1550.",-70.61861,-33.42694
-"Liguria (Manuel Montt)","Gastronomy & Pop Culture","Iconic Chilean bistro and bar at Av. Providencia 1353 beloved by writers, musicians, and politicians.",-70.62056,-33.42806
-"Bar El Tunel","Music & Pop Culture","Classic Providencia bohemian bar and live music hangout near Manuel Montt.",-70.61972,-33.42972
-"Gran Torre Santiago (Sky Costanera)","Landmark","300-meter supertall skyscraper in Providencia—South America's tallest building—with a 360-degree observation deck.",-70.60667,-33.41694
-"Parque de las Esculturas (Providencia)","Art & Nature","Open-air riverside sculpture garden along the Mapocho featuring works by Marta Colvin and Federico Assler.",-70.61194,-33.41833
-"Plaza Ñuñoa","Music & Pop Culture","Lively Ñuñoa civic square ringed by theatres, bars, and cafés.",-70.59361,-33.45556
-"Teatro UC (Teatro de la Universidad Católica)","Music & Theatre","Historic 1943 theatre on Plaza Ñuñoa (Jorge Washington 26) central to modern Chilean drama.",-70.59389,-33.45583
-"Sala SCD Plaza Egaña / Bellavista (Bar de René)","Music & Pop Culture","Legendary rock and punk live music bar at Santa Isabel 0369 in Providencia.",-70.62639,-33.44611
-"Estadio Nacional Julio Martínez Prádanos","Historic & Music","1938 national stadium in Ñuñoa, site of the 1962 FIFA World Cup final, 1973 detention center, and historic concerts.",-70.61056,-33.46444
-"Casa Museo Eduardo Frei Montalva","Museum & Historic","1940s residence at Hindenburg 683 in Providencia where President Eduardo Frei Montalva lived.",-70.62389,-33.43750
-"Barrio El Golf (Isidora Goyenechea)","Gastronomy & Architecture","Upscale Las Condes avenue known for modern towers, cafés, and sculpture plazas.",-70.59861,-33.41556
-"Centro Cultural Las Condes","Art & Theatre","Historic colonial-style estate at Av. Apoquindo 6570 hosting art exhibitions and theatre.",-70.56361,-33.40944
-"Centro Artesanal Los Dominicos (Pueblito Los Dominicos)","Art & Pop Culture","Traditional adobe artisan village beside Iglesia San Vicente Ferrer in Las Condes.",-70.54250,-33.40833
-"Parque Bicentenario (Vitacura)","Nature & Art","Modern riverside park in Vitacura with black-necked swans, lagoons, and contemporary sculptures.",-70.60056,-33.40167
-"Museo Ralli Santiago","Art & Museum","Museum at Alonso de Sotomayor 4110 in Vitacura housing Latin American and Surrealist art including Dalí.",-70.58778,-33.39361
-"Museo de la Moda","Art & Pop Culture","Contemporary museum at Av. Vitacura 4562 showcasing historic fashion and pop-culture garments.",-70.58389,-33.39083
-"Casa Piedra / Parque Araucano","Nature & Pop Culture","Expansive urban park in Las Condes hosting open-air festivals and cultural events.",-70.57639,-33.40361
-"Centro Cultural Gabriela Mistral / Casa de la Cultura de Ñuñoa","Art & Historic","19th-century Palacio Ossa at Av. Irarrázaval 4055 serving as Ñuñoa's cultural hub.",-70.58778,-33.45500
-"Cine Arte Normandie","Film","Classic independent repertory cinema at Tarapacá 1181 in Santiago Centro.",-70.65194,-33.44694
-"Teatro Caupolicán","Music & Cabaret","1936 octagonal arena at San Diego 850 famous for historic rock, jazz, and Nueva Canción concerts.",-70.65028,-33.45556
-"Teatro Cariola","Music & Theatre","1954 Art Deco theatre at San Diego 246 hosting rock concerts and theatrical productions.",-70.65056,-33.44722
-"Teatro Coliseo","Music & Cabaret","Historic downtown theatre at Nataniel Cox 59 hosting live music and comedy.",-70.65250,-33.44528
-"Blondie Club","Music & Pop Culture","Iconic alternative, goth, and indie nightclub at Alameda 2879 near Unión Latinoamericana.",-70.67444,-33.45083
-"Club Subterráneo","Music & Pop Culture","Underground electronic and hip-hop club at Paseo Orrego Luco 46 in Providencia.",-70.61056,-33.42194
-"El Perseguidor (Barrio Lastarria / Providencia)","Literary & Music","Jazz and literary-themed café-bar named after Julio Cortázar's story.",-70.63889,-33.43778
-"Librería Qué Leo (Provicencia / Lastarria)","Literary","Independent Chilean bookstore chain anchor at José Victorino Lastarria 90.",-70.63917,-33.43750
-"Librería Metales Pesados","Literary & Art","Independent arts and humanities bookstore at José Miguel de la Barra 460 near Bellas Artes.",-70.64222,-33.43667
-"Librería Catalonia","Literary","Acclaimed independent bookstore at Santa Isabel 1235 in Providencia.",-70.62583,-33.44639
-"Museo Violeta Parra (Historic Site - Vicuña Mackenna 37)","Music & Art","Cultural foundation celebrating folklorist, musician, and visual artist Violeta Parra.",-70.63444,-33.43833
-"Peña de los Parra (Historic Site - Carmen 340)","Music & Historic","1965 folk music club founded by Isabel and Ángel Parra that launched Chile's Nueva Canción movement.",-70.63750,-33.44694
-"Villa Grimaldi (Parque por la Paz)","Historic","Former secret police compound in Peñalolén transformed into a landscaped peace and memory park.",-70.54278,-33.46389
-"Templo Bahá'í de Sudamérica (Peñalolén)","Art & Architecture","2016 translucent cast-glass and marble temple in the Andean foothills overlooking Santiago.",-70.51167,-33.47667
-"Viña Cousiño Macul (Peñalolén)","Wine & Historic","1856 historic Maipo Valley winery estate and underground cellars at Av. Quilín 7100.",-70.55694,-33.48583
-"Viña Santa Carolina (Macul)","Wine & Historic","1875 national monument winery and barrel cellar at Til Til 2228 in Macul.",-70.61778,-33.47556
-"Viña Concha y Toro (Pirque)","Wine & Historic","1883 flagship Maipo Valley winery estate and Casillero del Diablo cellars south of Santiago.",-70.57361,-33.63583
-"Viña Santa Rita (Alto Jahuel, Buin)","Wine & Historic","1880 historic winery estate housing the Museo Andino and gardens south of Santiago.",-70.67444,-33.72639
-"Cajón del Maipo (San José de Maipo)","Nature & Historic","Andean river canyon southeast of Santiago famous for hiking, hot springs, and historic mountain railways.",-70.35194,-33.64389
-"Embalse El Yeso","Nature","Turquoise high-Andean reservoir at 2,500 meters elevation in Cajón del Maipo.",-70.09167,-33.67500
-"Observatorio Astronómico Nacional (Cerro Calán)","Historic & Science","1852 national astronomical observatory atop Cerro Calán in Las Condes.",-70.53667,-33.39611
-"Cerro Manquehue","Nature","1,638-meter peak in Vitacura offering panoramic hikes above the Santiago valley.",-70.58194,-33.35139
-"Santuario de la Naturaleza Yerba Loca","Nature","Glacial Andean valley and mountain reserve along the road to Farellones.",-70.35944,-33.33889
-"Farellones & Valle Nevado","Nature & Pop Culture","High-Andes ski villages east of Santiago.",-70.24861,-33.35472
-"Cervecería Kunstmann Kneipe (Bellavista)","Gastronomy","Craft beer pub and restaurant at Constitución 57 in Barrio Bellavista.",-70.63472,-33.43361
-"Confitería Torres","Literary & Gastronomy","1879 historic café-restaurant at Alameda 1570 frequented by writers, artists, and Chilean presidents.",-70.65806,-33.44417
-"Café Haiti","Pop Culture","1950s standing-only espresso bar on Paseo Ahumada emblematic of downtown Santiago café culture.",-70.65056,-33.43972
-"Club de la Unión","Historic & Architecture","1925 Beaux-Arts private club palace on Alameda beside Universidad de Chile.",-70.65222,-33.44306
-"Casa Central Universidad de Chile","Historic & Literary","1872 Neoclassical flagship university building on Alameda associated with Andrés Bello and Pablo Neruda.",-70.65111,-33.44361
-"Barrio Dieciocho & Palacio Cousiño","Historic & Architecture","1878 French-style aristocratic mansion at Dieciocho 438 with opulent imported interiors.",-70.65694,-33.45250
-"Parque Almagro & Iglesia de los Sacramentinos","Landmark & Architecture","1934 Basilican church inspired by Paris's Sacré-Cœur at the southern end of Paseo Bulnes.",-70.65194,-33.45083
-"Persa Biobío (Barrio Franklin)","Pop Culture & Art","Vast weekend flea market, antique warehouse, and street-art hub in southern Santiago.",-70.64278,-33.47361
-"Factoría Franklin","Gastronomy & Pop Culture","Artisanal distillery, bakery, and culinary hub at Franklin 741 in Barrio Franklin.",-70.64333,-33.47444
-"Mercado Tirso de Molina","Gastronomy","Modernist two-story food hall across the Mapocho river beside La Vega Central.",-70.65167,-33.43139
-"Plaza Brasil","Art & Pop Culture","Leafy western downtown square ringed by colorful 19th-century mansions, murals, and cafés.",-70.66611,-33.44167
-"Galpón Víctor Jara (Historic Site - Plaza Brasil)","Music & Historic","Former cultural and live music venue at Huérfanos 2146 on Plaza Brasil.",-70.66639,-33.44222
+"Santiago_De_Chile","Cerro Santa Lucía","Historic & Nature","19th-century landscaped hill park at the historic founding site of Santiago, featuring neoclassical terraces, Castillo Hidalgo, and panoramic city views.",-70.6438889,-33.4402778
+"Santiago_De_Chile","Barrio Lastarria","Literary & Pop Culture","Bohemian heritage neighborhood next to Parque Forestal lined with independent cinemas, bookstores, street-side cafés, and galleries.",-70.6416667,-33.4383333
+"Santiago_De_Chile","Teatro Municipal de Santiago","Music & Theatre","1857 Neoclassical opera house and national landmark hosting ballet, symphony concerts, and classic opera.",-70.6476111,-33.4410278
+"Santiago_De_Chile","Centro Gabriela Mistral (GAM)","Art & Theatre","Modernist cultural complex on Alameda built from the historic UNCTAD III building, serving as a hub for contemporary theatre, dance, and visual arts.",-70.6398611,-33.4396111
+"Santiago_De_Chile","Museo Nacional de Bellas Artes","Museum & Art","1910 Beaux-Arts palace in Parque Forestal housing Chile's premier fine arts collection, paired with the Museo de Arte Contemporáneo (MAC).",-70.6438611,-33.4355833
+"Santiago_De_Chile","Parque Forestal","Nature & Architecture","Early 20th-century tree-lined urban park along the Mapocho River inspired by Parisian boulevards and anchored by the Fuente Alemana monument.",-70.6444444,-33.4358333
+"Santiago_De_Chile","La Chascona","Literary & Museum","Pablo Neruda's whimsical, ship-inspired house museum tucked against the slopes of Cerro San Cristóbal in Barrio Bellavista.",-70.6344722,-33.43125
+"Santiago_De_Chile","Mercado Central de Santiago","Gastronomy & Historic","1872 wrought-iron market hall celebrated for Chilean seafood restaurants and traditional culinary heritage.",-70.6509722,-33.4333056
+"Santiago_De_Chile","La Vega Central","Gastronomy & Pop Culture","Sprawling historic produce market north of the Mapocho River known for vibrant local food stalls and working-class Santiago culture.",-70.6497222,-33.4283333
+"Santiago_De_Chile","Cerro San Cristóbal (Parque Metropolitano)","Landmark & Nature","Iconic hill overlooking Santiago crowned by the Virgin statue, accessed via the 1925 heritage funicular and panoramic cable car.",-70.6344444,-33.4252778
+"Santiago_De_Chile","Museo Chileno de Arte Precolombino","Museum & Historic","Historic 1807 Palacio de la Real Aduana showcasing pre-Columbian ceramics, textiles, and artifacts from across the Americas.",-70.6522222,-33.4388889
+"Santiago_De_Chile","Biblioteca Nacional de Chile","Literary & Architecture","1925 Beaux-Arts national library on Alameda housing one of South America's most important literary and historical archives.",-70.6458333,-33.4422222
+"Santiago_De_Chile","Barrio Bellavista","Music & Pop Culture","Lively arts and nightlife quarter between the Mapocho River and Cerro San Cristóbal, known for street murals, theatres, and live music.",-70.6352778,-33.4330556
+"Santiago_De_Chile","Barrio Brasil","Historic & Pop Culture","Historic residential square and neighborhood defined by colorful early 20th-century architecture, murals, and indie cultural spaces.",-70.6669444,-33.4408333
+"Santiago_De_Chile","Barrio Italia","Pop Culture & Gastronomy","Leafy design district spanning Providencia and Ñuñoa filled with antique restorers, artisan galleries, and courtyard cafés.",-70.6258333,-33.4452778
+"Santiago_De_Chile","Estadio Nacional Julio Martínez Prádanos","Historic & Pop Culture","1938 national stadium in Ñuñoa marking the 1962 World Cup final, a 1973 dictatorship detention site, and major international concerts.",-70.6105556,-33.4644444
+"Santiago_De_Chile","Cementerio General de Santiago","Historic & Literary","1821 monumental cemetery holding the mausoleums of Salvador Allende, Violeta Parra, Víctor Jara, and generations of Chilean writers.",-70.6497222,-33.4136111
+"Santiago_De_Chile","Teatro Caupolicán","Music & Theatre","1936 octagonal concert hall on Calle San Diego famed for historic Nueva Canción, jazz, and rock performances.",-70.6519444,-33.4555556
+"Santiago_De_Chile","Cineteca Nacional de Chile","Film & Architecture","National film archive and repertory cinema located beneath Plaza de la Ciudadanía showcasing restored Chilean cinema.",-70.6538889,-33.4441667
+"Santiago_De_Chile","Sky Costanera","Landmark & Architecture","300-meter supertall glass skyscraper in Providencia offering a 360-degree observation deck across the Santiago basin and the Andes.",-70.6066667,-33.4177778
+"Santiago_De_Chile","Barrio Patronato","Pop Culture & Gastronomy","Historic textile and multicultural commercial district at the foot of Cerro San Cristóbal in Recoleta.",-70.64306,-33.42889
+"Santiago_De_Chile","Museo de la Memoria y los Derechos Humanos","Museum & Historic","2010 glass-and-copper museum at Matucana 501 documenting human rights abuses during Chile's 1973–1990 dictatorship.",-70.67944,-33.43972
+"Santiago_De_Chile","Parque Quinta Normal","Museum & Nature","1841 urban park in western Santiago housing major science, rail, and art museums.",-70.68194,-33.44167
+"Santiago_De_Chile","Museo Nacional de Historia Natural","Museum","1830 natural history museum inside Quinta Normal featuring a 17-meter Greta sei whale skeleton.",-70.68167,-33.44222
+"Santiago_De_Chile","Museo Ferroviario de Santiago","Museum & Historic","Open-air steam locomotive museum inside Parque Quinta Normal.",-70.68333,-33.44389
+"Santiago_De_Chile","Museo Artequin","Art & Museum","1889 iron-and-glass Chilean Pavilion from the Paris World's Fair relocated to Portales 3530.",-70.68444,-33.44556
+"Santiago_De_Chile","Museo de Arte Contemporáneo (MAC Quinta Normal)","Art & Museum","Neoclassical palace at Matucana 464 housing contemporary art exhibitions.",-70.67972,-33.44278
+"Santiago_De_Chile","Centro Cultural Matucana 100","Music & Theatre","Multidisciplinary arts, theatre, cinema, and concert center at Av. Matucana 100.",-70.67944,-33.44611
+"Santiago_De_Chile","Estación Central (Alameda Railway Station)","Historic & Architecture","1897 iron-roofed railway terminal designed by Gustave Eiffel's firm at Alameda 3170.",-70.67889,-33.45194
+"Santiago_De_Chile","Planetario Chile (USACH)","Museum & Pop Culture","1985 pyramid-domed planetarium on the Universidad de Santiago campus.",-70.68611,-33.44944
+"Santiago_De_Chile","Barrio Concha y Toro","Film & Architecture","1920s cobbled historic neighborhood near República with European mansions and a central fountain.",-70.66528,-33.44722
+"Santiago_De_Chile","Barrio Yungay (Plaza Yungay)","Literary & Pop Culture","1839 bohemian heritage neighborhood celebrated for street murals, traditional bars, and literary history.",-70.67361,-33.44194
+"Santiago_De_Chile","Peluquería Francesa & Boulevard Lavaud","Gastronomy & Historic","1868 antique-filled barbershop and bistro at Compañía de Jesús 2789 in Barrio Yungay.",-70.67444,-33.44139
+"Santiago_De_Chile","Museo del Sonido","Music & Museum","Sound and phonograph museum housed in a restored 1916 mansion at Huérfanos 2919 in Barrio Yungay.",-70.67611,-33.44222
+"Santiago_De_Chile","Club Hípico de Santiago","Historic & Architecture","1869 thoroughbred racecourse in southern Santiago with a historic grandstand.",-70.66694,-33.46194
+"Santiago_De_Chile","Parque O'Higgins","Pop Culture & Music","1873 sprawling urban park hosting Lollapalooza Chile and Independence Day fondas.",-70.66028,-33.46444
+"Santiago_De_Chile","Movistar Arena","Music & Pop Culture","1956/2006 domed indoor arena inside Parque O'Higgins hosting major international concerts.",-70.66194,-33.46278
+"Santiago_De_Chile","Fantasilandia","Pop Culture","1978 flagship amusement park inside Parque O'Higgins.",-70.66361,-33.46111
+"Santiago_De_Chile","Estadio Víctor Jara (formerly Estadio Chile)","Music & Historic","1969 indoor stadium on Arturo Godoy named after folk singer Víctor Jara, who was detained and killed here in 1973.",-70.67694,-33.45306
+"Santiago_De_Chile","Barrio Italia (Avenida Italia)","Art & Gastronomy","Tree-lined Providencia-Ñuñoa avenue famous for antique restorers, design boutiques, cafés, and galleries.",-70.62528,-33.44528
+"Santiago_De_Chile","Factoría Italia","Gastronomy & Pop Culture","Converted historic hat factory at Av. Italia 850 housing design studios and eateries.",-70.62556,-33.44417
+"Santiago_De_Chile","Café Literario Parque Bustamante","Literary","Glass-and-concrete public reading room and literary café inside Parque Bustamante.",-70.63167,-33.44389
+"Santiago_De_Chile","Fundación Cultural de Providencia","Art & Music","1920s Neo-Renaissance palace at Av. Nueva Providencia 1995 hosting art shows and chamber concerts.",-70.61389,-33.42444
+"Santiago_De_Chile","Mercado Providencia","Gastronomy","1940s neighborhood produce and food market at Av. Providencia 1550.",-70.61861,-33.42694
+"Santiago_De_Chile","Liguria (Manuel Montt)","Gastronomy & Pop Culture","Iconic Chilean bistro and bar at Av. Providencia 1353 beloved by writers, musicians, and politicians.",-70.62056,-33.42806
+"Santiago_De_Chile","Bar El Tunel","Music & Pop Culture","Classic Providencia bohemian bar and live music hangout near Manuel Montt.",-70.61972,-33.42972
+"Santiago_De_Chile","Gran Torre Santiago (Sky Costanera)","Landmark","300-meter supertall skyscraper in Providencia—South America's tallest building—with a 360-degree observation deck.",-70.60667,-33.41694
+"Santiago_De_Chile","Parque de las Esculturas (Providencia)","Art & Nature","Open-air riverside sculpture garden along the Mapocho featuring works by Marta Colvin and Federico Assler.",-70.61194,-33.41833
+"Santiago_De_Chile","Plaza Ñuñoa","Music & Pop Culture","Lively Ñuñoa civic square ringed by theatres, bars, and cafés.",-70.59361,-33.45556
+"Santiago_De_Chile","Teatro UC (Teatro de la Universidad Católica)","Music & Theatre","Historic 1943 theatre on Plaza Ñuñoa (Jorge Washington 26) central to modern Chilean drama.",-70.59389,-33.45583
+"Santiago_De_Chile","Sala SCD Plaza Egaña / Bellavista (Bar de René)","Music & Pop Culture","Legendary rock and punk live music bar at Santa Isabel 0369 in Providencia.",-70.62639,-33.44611
+"Santiago_De_Chile","Estadio Nacional Julio Martínez Prádanos","Historic & Music","1938 national stadium in Ñuñoa, site of the 1962 FIFA World Cup final, 1973 detention center, and historic concerts.",-70.61056,-33.46444
+"Santiago_De_Chile","Casa Museo Eduardo Frei Montalva","Museum & Historic","1940s residence at Hindenburg 683 in Providencia where President Eduardo Frei Montalva lived.",-70.62389,-33.4375
+"Santiago_De_Chile","Barrio El Golf (Isidora Goyenechea)","Gastronomy & Architecture","Upscale Las Condes avenue known for modern towers, cafés, and sculpture plazas.",-70.59861,-33.41556
+"Santiago_De_Chile","Centro Cultural Las Condes","Art & Theatre","Historic colonial-style estate at Av. Apoquindo 6570 hosting art exhibitions and theatre.",-70.56361,-33.40944
+"Santiago_De_Chile","Centro Artesanal Los Dominicos (Pueblito Los Dominicos)","Art & Pop Culture","Traditional adobe artisan village beside Iglesia San Vicente Ferrer in Las Condes.",-70.5425,-33.40833
+"Santiago_De_Chile","Parque Bicentenario (Vitacura)","Nature & Art","Modern riverside park in Vitacura with black-necked swans, lagoons, and contemporary sculptures.",-70.60056,-33.40167
+"Santiago_De_Chile","Museo Ralli Santiago","Art & Museum","Museum at Alonso de Sotomayor 4110 in Vitacura housing Latin American and Surrealist art including Dalí.",-70.58778,-33.39361
+"Santiago_De_Chile","Museo de la Moda","Art & Pop Culture","Contemporary museum at Av. Vitacura 4562 showcasing historic fashion and pop-culture garments.",-70.58389,-33.39083
+"Santiago_De_Chile","Casa Piedra / Parque Araucano","Nature & Pop Culture","Expansive urban park in Las Condes hosting open-air festivals and cultural events.",-70.57639,-33.40361
+"Santiago_De_Chile","Centro Cultural Gabriela Mistral / Casa de la Cultura de Ñuñoa","Art & Historic","19th-century Palacio Ossa at Av. Irarrázaval 4055 serving as Ñuñoa's cultural hub.",-70.58778,-33.455
+"Santiago_De_Chile","Cine Arte Normandie","Film","Classic independent repertory cinema at Tarapacá 1181 in Santiago Centro.",-70.65194,-33.44694
+"Santiago_De_Chile","Teatro Caupolicán","Music & Cabaret","1936 octagonal arena at San Diego 850 famous for historic rock, jazz, and Nueva Canción concerts.",-70.65028,-33.45556
+"Santiago_De_Chile","Teatro Cariola","Music & Theatre","1954 Art Deco theatre at San Diego 246 hosting rock concerts and theatrical productions.",-70.65056,-33.44722
+"Santiago_De_Chile","Teatro Coliseo","Music & Cabaret","Historic downtown theatre at Nataniel Cox 59 hosting live music and comedy.",-70.6525,-33.44528
+"Santiago_De_Chile","Blondie Club","Music & Pop Culture","Iconic alternative, goth, and indie nightclub at Alameda 2879 near Unión Latinoamericana.",-70.67444,-33.45083
+"Santiago_De_Chile","Club Subterráneo","Music & Pop Culture","Underground electronic and hip-hop club at Paseo Orrego Luco 46 in Providencia.",-70.61056,-33.42194
+"Santiago_De_Chile","El Perseguidor (Barrio Lastarria / Providencia)","Literary & Music","Jazz and literary-themed café-bar named after Julio Cortázar's story.",-70.63889,-33.43778
+"Santiago_De_Chile","Librería Qué Leo (Provicencia / Lastarria)","Literary","Independent Chilean bookstore chain anchor at José Victorino Lastarria 90.",-70.63917,-33.4375
+"Santiago_De_Chile","Librería Metales Pesados","Literary & Art","Independent arts and humanities bookstore at José Miguel de la Barra 460 near Bellas Artes.",-70.64222,-33.43667
+"Santiago_De_Chile","Librería Catalonia","Literary","Acclaimed independent bookstore at Santa Isabel 1235 in Providencia.",-70.62583,-33.44639
+"Santiago_De_Chile","Museo Violeta Parra (Historic Site - Vicuña Mackenna 37)","Music & Art","Cultural foundation celebrating folklorist, musician, and visual artist Violeta Parra.",-70.63444,-33.43833
+"Santiago_De_Chile","Peña de los Parra (Historic Site - Carmen 340)","Music & Historic","1965 folk music club founded by Isabel and Ángel Parra that launched Chile's Nueva Canción movement.",-70.6375,-33.44694
+"Santiago_De_Chile","Villa Grimaldi (Parque por la Paz)","Historic","Former secret police compound in Peñalolén transformed into a landscaped peace and memory park.",-70.54278,-33.46389
+"Santiago_De_Chile","Templo Bahá'í de Sudamérica (Peñalolén)","Art & Architecture","2016 translucent cast-glass and marble temple in the Andean foothills overlooking Santiago.",-70.51167,-33.47667
+"Santiago_De_Chile","Viña Cousiño Macul (Peñalolén)","Wine & Historic","1856 historic Maipo Valley winery estate and underground cellars at Av. Quilín 7100.",-70.55694,-33.48583
+"Santiago_De_Chile","Viña Santa Carolina (Macul)","Wine & Historic","1875 national monument winery and barrel cellar at Til Til 2228 in Macul.",-70.61778,-33.47556
+"Santiago_De_Chile","Viña Concha y Toro (Pirque)","Wine & Historic","1883 flagship Maipo Valley winery estate and Casillero del Diablo cellars south of Santiago.",-70.57361,-33.63583
+"Santiago_De_Chile","Viña Santa Rita (Alto Jahuel, Buin)","Wine & Historic","1880 historic winery estate housing the Museo Andino and gardens south of Santiago.",-70.67444,-33.72639
+"Santiago_De_Chile","Cajón del Maipo (San José de Maipo)","Nature & Historic","Andean river canyon southeast of Santiago famous for hiking, hot springs, and historic mountain railways.",-70.35194,-33.64389
+"Santiago_De_Chile","Embalse El Yeso","Nature","Turquoise high-Andean reservoir at 2,500 meters elevation in Cajón del Maipo.",-70.09167,-33.675
+"Santiago_De_Chile","Observatorio Astronómico Nacional (Cerro Calán)","Historic & Science","1852 national astronomical observatory atop Cerro Calán in Las Condes.",-70.53667,-33.39611
+"Santiago_De_Chile","Cerro Manquehue","Nature","1,638-meter peak in Vitacura offering panoramic hikes above the Santiago valley.",-70.58194,-33.35139
+"Santiago_De_Chile","Santuario de la Naturaleza Yerba Loca","Nature","Glacial Andean valley and mountain reserve along the road to Farellones.",-70.35944,-33.33889
+"Santiago_De_Chile","Farellones & Valle Nevado","Nature & Pop Culture","High-Andes ski villages east of Santiago.",-70.24861,-33.35472
+"Santiago_De_Chile","Cervecería Kunstmann Kneipe (Bellavista)","Gastronomy","Craft beer pub and restaurant at Constitución 57 in Barrio Bellavista.",-70.63472,-33.43361
+"Santiago_De_Chile","Confitería Torres","Literary & Gastronomy","1879 historic café-restaurant at Alameda 1570 frequented by writers, artists, and Chilean presidents.",-70.65806,-33.44417
+"Santiago_De_Chile","Café Haiti","Pop Culture","1950s standing-only espresso bar on Paseo Ahumada emblematic of downtown Santiago café culture.",-70.65056,-33.43972
+"Santiago_De_Chile","Club de la Unión","Historic & Architecture","1925 Beaux-Arts private club palace on Alameda beside Universidad de Chile.",-70.65222,-33.44306
+"Santiago_De_Chile","Casa Central Universidad de Chile","Historic & Literary","1872 Neoclassical flagship university building on Alameda associated with Andrés Bello and Pablo Neruda.",-70.65111,-33.44361
+"Santiago_De_Chile","Barrio Dieciocho & Palacio Cousiño","Historic & Architecture","1878 French-style aristocratic mansion at Dieciocho 438 with opulent imported interiors.",-70.65694,-33.4525
+"Santiago_De_Chile","Parque Almagro & Iglesia de los Sacramentinos","Landmark & Architecture","1934 Basilican church inspired by Paris's Sacré-Cœur at the southern end of Paseo Bulnes.",-70.65194,-33.45083
+"Santiago_De_Chile","Persa Biobío (Barrio Franklin)","Pop Culture & Art","Vast weekend flea market, antique warehouse, and street-art hub in southern Santiago.",-70.64278,-33.47361
+"Santiago_De_Chile","Factoría Franklin","Gastronomy & Pop Culture","Artisanal distillery, bakery, and culinary hub at Franklin 741 in Barrio Franklin.",-70.64333,-33.47444
+"Santiago_De_Chile","Mercado Tirso de Molina","Gastronomy","Modernist two-story food hall across the Mapocho river beside La Vega Central.",-70.65167,-33.43139
+"Santiago_De_Chile","Plaza Brasil","Art & Pop Culture","Leafy western downtown square ringed by colorful 19th-century mansions, murals, and cafés.",-70.66611,-33.44167
+"Santiago_De_Chile","Galpón Víctor Jara (Historic Site - Plaza Brasil)","Music & Historic","Former cultural and live music venue at Huérfanos 2146 on Plaza Brasil.",-70.66639,-33.44222

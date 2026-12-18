@@ -7,7 +7,7 @@ library(tidyverse)
 
 # Load hosted Berlin + Potsdam_Wannsee master CSV
 berlin_master_df <- read.csv(
-  "[https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/Berlin_Locations.csv](https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/Berlin_Locations.csv)",
+  "https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/Berlin_Locations.csv",
   encoding = "UTF-8",
   stringsAsFactors = FALSE
 ) %>%
@@ -215,7 +215,7 @@ This project maps filming locations across Berlin spanning four eras of German a
 ```{r berlin_film_map, echo=FALSE, warning=FALSE, message=FALSE}
 # Load hosted CSV using readr::read_csv for reliable UTF-8 & en-dash handling
 film_df <- readr::read_csv(
-  "[https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/berlin_film_locations.csv](https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/berlin_film_locations.csv)",
+  "https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Berlin/berlin_film_locations.csv",
   show_col_types = FALSE
 )
 
