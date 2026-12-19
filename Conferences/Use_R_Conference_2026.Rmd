@@ -61,30 +61,62 @@ Across the parallel tracks and virtual presentation room, notable technical them
 
 ---
 
-# References
+#### References
 
 1. useR! | LF Events. <https://events.linuxfoundation.org/user/>
 2. useR! 2026 Official Website. <https://user2026.r-project.org/>
 3. useR! 2022. <https://user2022.r-project.org/>
 4. About useR! — useR! 2022. <https://user2022.r-project.org/about/user/>
 
+
+---
+
 ### Organizing Committee
 
+#### Conference Chair
+
+* **Przemysław Biecek** (Warsaw University of Technology, University of Warsaw, Centre for Credible AI)
 
 
-<h2 data-anchor-id="organising-committee">Organising Committee</h2>
-<ul>
-<li>James Black</li>
-<li>Emily Ruff</li>
-<li>Linux Foundation Events Team</li>
-</ul>
 
-<h2 data-anchor-id="additional-support">Additional Support</h2>
-<p>We’d like to thank the R Consortium for their fiduciary oversight and support of the core compoments of useR! (e.g.&nbsp;this website theme, R User Groups globally, and R-ladies)</p>
+#### Organizing Committee
 
-<h2 data-anchor-id="working-groups">Working groups</h2>
-<p><strong>Website</strong>: James Black (Quarto theme by Ben Ubah working under an R Consortium Grant)</p>
-<p><strong>Diversity &amp; Inclusion</strong>: Binod J. Bogati, Ozan Evkaya, Lydia Gibson</p>
-<p><strong>Online experience</strong>: Mayank Agrawal</p>
-<p><strong>Social experience</strong>: Robert Mueller, Moritz Lang</p>
-<p><strong>Marketing</strong>: Steven Kell, Kevin O’Brien</p>
+* Bogumił Kamiński (SGH Warsaw School of Economics)
+* Dillon Sparks (Bridge to Enter Advanced Mathematics (BEAM), R Forwards)
+* Dominik Batorski (University of Warsaw)
+* Heidi Seibold (Digital Research Academy)
+* Julia Pauquet (Digital Research Academy)
+* Anna Szalwa (Warsaw University of Technology)
+* Kamil Sijko (Moderna)
+* Katarzyna Kopczewska (University of Warsaw)
+* Katarzyna Woźnica (Warsaw University of Technology, Systems Research Institute PAS)
+* Ewelina Kędzior (SGH Warsaw School of Economics)
+* Kevin Patrick O'Brien (Coillte Teo)
+* Maciej Beręsewicz (Poznań University of Economics and Business, Statistical Office in Poznan)
+* Olga Mierzwa-Sulima (Appsilon)
+* Steven Kell (NumFOCUS)
+* Aleksander Jankowski (University of Warsaw)
+* Agata Wijata (Centre for Credible AI)
+* Maciej Szymkowski (Centre for Credible AI)
+
+#### Program Committee
+
+* Bettina Grün (Vienna University of Economics and Business)
+* Gergely Daróczi (Spare Cores)
+* Katarzyna Kopczewska (University of Warsaw)
+* Katarzyna Woźnica (Warsaw University of Technology, Systems Research Institute PAS)
+* Maciej Beręsewicz (Poznań University of Economics and Business, Statistical Office in Poznan)
+* Sebastian Meyer (Friedrich-Alexander-Universität Erlangen-Nürnberg)
+* Yanina Bellini Saibene (rOpenSci, R-Ladies, Universidad Austral)
+* William Okech
+
+#### DEIA Committee
+
+* Onyedikachi Amaechi-Okorie
+* Ernest Guevarra
+* Cynthia Huang
+* Ella Kaye
+* Tina Rozsos
+* Nick Spyrison
+
+---

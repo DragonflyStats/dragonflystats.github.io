@@ -1,0 +1,161 @@
+---
+title: "Buenos Aires: Culture, Nightlife & Conference Guide"
+output: html_document
+---
+
+<style type="text/css">
+.main-container {
+  max-width: 95% !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+</style>
+
+```{r ba_setup, include=FALSE}
+library(leaflet)
+library(leaflet.extras)
+library(tidyverse)
+
+```
+
+### Buenos Aires — Combined Cultural & Social Program Map
+
+This interactive map brings together historic theatres, *bares notables*, literary cafés, jazz clubs, traditional *milongas*, karaoke bars, and 5-star hotel bars across Buenos Aires. Venues are consolidated into eight toggleable themes while preserving each spot's original description and category tag inside the popup.
+
+```{r ba_combined, echo=FALSE, warning=FALSE, message=FALSE}
+ba_df <- read.csv(
+  "https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Buenos_Aires/Buenos_Aires_Locations.csv",
+  encoding = "UTF-8"
+)
+
+# Ordered layers for the legend / layer control
+ba_levels <- c(
+  "Conference Hubs",
+  "Bares Notables & Literary Cafés",
+  "Historic 5-Star Hotel Bars",
+  "Theatres, Opera & Cinemas",
+  "Jazz & Live Music",
+  "Tango Halls & Milongas",
+  "Karaoke Bars",
+  "Nightlife, Speakeasies & Rooftops"
+)
+
+all_places <- ba_df %>%
+  mutate(
+    Category_Clean = Category %>%
+      str_squish() %>%
+      str_replace_all("Theater", "Theatre"),
+
+    Map_Category = case_when(
+      str_detect(Category_Clean, regex("University|Conference Hub", ignore_case = TRUE)) ~ "Conference Hubs",
+      str_detect(Category_Clean, regex("Karaoke", ignore_case = TRUE)) ~ "Karaoke Bars",
+      str_detect(Category_Clean, regex("Tango|Milonga", ignore_case = TRUE)) ~ "Tango Halls & Milongas",
+      str_detect(Category_Clean, regex("Jazz|Blues|Live Music|Indie|Rock", ignore_case = TRUE)) ~ "Jazz & Live Music",
+      str_detect(Category_Clean, regex("Hotel|Boutique", ignore_case = TRUE)) ~ "Historic 5-Star Hotel Bars",
+      str_detect(Category_Clean, regex("Theatre|Opera|Cinema|Film|Cultural Center", ignore_case = TRUE)) ~ "Theatres, Opera & Cinemas",
+      str_detect(Category_Clean, regex("Bar Notable|Literary|Cafe|Café|Bodegón|Confitería", ignore_case = TRUE)) ~ "Bares Notables & Literary Cafés",
+      str_detect(Category_Clean, regex("Speakeasy|Nightlife|Cocktail|Rooftop|Vermouth|Dance Club|Electronic", ignore_case = TRUE)) ~ "Nightlife, Speakeasies & Rooftops",
+      TRUE ~ "Other"
+    ),
+    Map_Category = factor(Map_Category, levels = c(ba_levels, "Other")),
+
+    marker_color = case_when(
+      Map_Category == "Conference Hubs"                   ~ "darkblue",
+      Map_Category == "Bares Notables & Literary Cafés"   ~ "green",
+      Map_Category == "Historic 5-Star Hotel Bars"        ~ "orange",
+      Map_Category == "Theatres, Opera & Cinemas"         ~ "purple",
+      Map_Category == "Jazz & Live Music"                 ~ "cadetblue",
+      Map_Category == "Tango Halls & Milongas"            ~ "darkred",
+      Map_Category == "Karaoke Bars"                      ~ "pink",
+      Map_Category == "Nightlife, Speakeasies & Rooftops" ~ "red",
+      TRUE ~ "gray"
+    ),
+    icon_name = case_when(
+      Map_Category == "Conference Hubs"                   ~ "university",
+      Map_Category == "Bares Notables & Literary Cafés"   ~ "coffee",
+      Map_Category == "Historic 5-Star Hotel Bars"        ~ "building",
+      Map_Category == "Theatres, Opera & Cinemas"         ~ "film",
+      Map_Category == "Jazz & Live Music"                 ~ "music",
+      Map_Category == "Tango Halls & Milongas"            ~ "star",
+      Map_Category == "Karaoke Bars"                      ~ "microphone",
+      Map_Category == "Nightlife, Speakeasies & Rooftops" ~ "glass",
+      TRUE ~ "map-marker"
+    )
+  )
+
+ba_icons <- awesomeIcons(
+  icon = all_places$icon_name,
+  iconColor = "white",
+  library = "fa",
+  markerColor = all_places$marker_color
+)
+
+all_places %>%
+  leaflet(width = "100%", height = "650px") %>%
+  addTiles() %>%
+  setView(lng = -58.3922, lat = -34.5830, zoom = 13) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = ba_icons,
+    group = ~as.character(Map_Category),
+    popup = ~paste0(
+      "<b>", Location.Name, "</b><br>",
+      "<i>", Category_Clean, "</i><br>",
+      Description
+    )
+  ) %>%
+  addLayersControl(
+    overlayGroups = intersect(ba_levels, unique(as.character(all_places$Map_Category))),
+    options = layersControlOptions(collapsed = FALSE)
+  )
+
+```
+
+---
+
+### Buenos Aires — Evening Social Program & Nightlife Only
+
+This focused view isolates the evening social program—highlighting the conference anchor hub alongside tango halls, jazz clubs, karaoke bars, historic 5-star hotel bars, and late-night hangouts.
+
+```{r ba_social, echo=FALSE, warning=FALSE, message=FALSE}
+social_levels <- c(
+  "Conference Hubs",
+  "Historic 5-Star Hotel Bars",
+  "Jazz & Live Music",
+  "Tango Halls & Milongas",
+  "Karaoke Bars",
+  "Nightlife, Speakeasies & Rooftops"
+)
+
+social_only <- all_places %>%
+  filter(as.character(Map_Category) %in% social_levels)
+
+social_icons <- awesomeIcons(
+  icon = social_only$icon_name,
+  iconColor = "white",
+  library = "fa",
+  markerColor = social_only$marker_color
+)
+
+social_only %>%
+  leaflet(width = "100%", height = "600px") %>%
+  addTiles() %>%
+  setView(lng = -58.3922, lat = -34.5980, zoom = 13) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = social_icons,
+    group = ~as.character(Map_Category),
+    popup = ~paste0(
+      "<b>", Location.Name, "</b><br>",
+      "<i>", Category_Clean, "</i><br>",
+      Description
+    )
+  ) %>%
+  addLayersControl(
+    overlayGroups = intersect(social_levels, unique(as.character(social_only$Map_Category))),
+    options = layersControlOptions(collapsed = FALSE)
+  )
+
+```

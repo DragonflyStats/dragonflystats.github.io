@@ -302,6 +302,14 @@ Column {.tabset}
 ```{r child="maps/Salzburg/Salzburg.Rmd"}
 ```
 
+Buenos Aires {data-navmenu="Maps"}
+===========================================
+
+Column {.tabset}
+--------------------
+```{r child="maps/Buenos_Aires/Buenos_Aires.Rmd"}
+```
+
 
 Santiago de Chile {data-navmenu="Maps"}
 ===========================================
