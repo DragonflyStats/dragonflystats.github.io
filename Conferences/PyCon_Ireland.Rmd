@@ -9,6 +9,8 @@ Column {.tabset}
 
 **PyCon Ireland** is an annual conference organized by Python Ireland, the Irish organization representing Python users. The event brings together Python enthusiasts, developers, and professionals to share knowledge, network, and discuss the latest advancements in Python programming.
 
+<img src="./Conferences/Resources/PyCon_Ireland.jpg" alt="PyCon Ireland" style="width:30%;" />
+
 #### Links
 
 1. PyCon - Python Ireland. https://pycon.ie/.

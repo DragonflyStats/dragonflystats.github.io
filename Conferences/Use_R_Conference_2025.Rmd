@@ -6,10 +6,11 @@ Column {.tabset}
 
 ### useR! Conference
 
-<h3>useR! Conference - Durham (NC) 2025/h3>
+<h3>useR! Conference - Durham (NC) 2025</h3>
 
-![useR! Conference - Durham (NC) 2025](./Conferences/Resources/useR_2025_header.png)
-
+<center>
+<img src="./Conferences/Resources/useR_2025_header.png" alt="useR! Conference - Durham (NC) 2025" style="width:50%;" />
+</center>
 
 #### Overview
 
@@ -28,6 +29,8 @@ useR! 2025 was anchored on Duke University's campus and nearby cultural spaces:
 * **Virtual Day (August 1, 2025):** Online via YouTube Premier
 
 ---
+
+### Program
 
 #### Program Highlights & Schedule Structure
 
@@ -49,10 +52,37 @@ The conference program spanned five broad themes:
 
 ### Leadership & Sponsors
 
+
 #### Conference Chairs
 
-* **Matthew Hirschey** (Duke University)
-* **Mine Çetinkaya-Rundel** (Duke University)
+* **Mine Çetinkaya-Rundel** (Duke University + Posit PBC) — *Chair, Organizing & Program Committees*
+* **Matthew Hirschey** (Duke University) — *Chair, Organizing & Program Committees*
+
+#### Organizing Committee
+
+* Natalia Andriychuk (Pfizer)
+* Iain Carmichael (University of North Carolina)
+* Terry Christiani (R Consortium) — *R Consortium Liaison*
+* Steven Kell — *Social Media*
+* Kevin Patrick O'Brien — *Social Media*
+* Justin Post (North Carolina State University)
+* Sheila Saia (Tetra Tech + North Carolina State University)
+* Heidi Seibold and the Digital Research Academy team
+* Dillon Sparks (Bridge to Enter Advanced Mathematics (BEAM))
+* Isabel Valls (Duke University)
+
+#### Program Committee
+
+* Akshay Bareja (Duke University)
+* Andrew Bray (Berkeley University)
+* Lucy D'Agostino McGowan (Wake Forest University)
+* Kieran Healy (Duke University)
+* Maëlle Salmon (rOpenSci + Cynkra)
+* Maria Tackett (Duke University)
+* Davis Vaughan (Posit PBC)
+* Stephanie Zimmer (RTI International)
+
+---
 
 #### Key Sponsors & Host Institutions
 
