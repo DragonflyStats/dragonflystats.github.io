@@ -8,19 +8,65 @@ Column {.tabset}
 
 <h3>useR! Conference - Warsaw 2026</h3>
 
-![useR! Conference - Warsaw 2026](./Conferences/Resources/UseR-24-Event-LaunchAssets-v2_cfp-632x84.png)
+![useR! Conference - Warsaw 2026](./Conferences/Resources/user_2026_header.png)
 
-<p>
-The **useR! conference** is an annual event organized by volunteers from the R community and supported by the R Foundation. It showcases the latest applications and developments in R, a popular programming language for statistical computing and graphics. The conference features a variety of activities, including keynote speeches, technical talks, workshops, and poster sessions¹.
-<p>
-The next useR! conference will be held from **July 8th to 11th, 2026**, in **Warsaw, Austria**, with virtual participation options available¹. It's a great opportunity for R users, developers, data scientists, and statisticians from academia and industry to network, share knowledge, and learn about the latest advancements in R.
 
-#### References
+---
 
-(1) useR! | LF Events. https://events.linuxfoundation.org/user/.
-(2) 2026 Esri User Conference. https://uc2026.esri.com/flow/esri/24uc/eventportal/page/detailed-agenda.
-(3) useR! 2022. https://user2022.r-project.org/.
-(4) About - user2022.r-project.org. https://user2022.r-project.org/about/user/.
+
+#### Overview
+
+The **useR! conference** is an annual event organized by volunteers from the R community and supported by the R Foundation. It showcases the latest applications and developments in R, a popular programming language for statistical computing and graphics. The conference features keynote speeches, technical talks, hands-on tutorials, workshops, and poster sessions.
+
+useR! 2026 took place from **July 6 to July 9, 2026**, in **Warsaw, Poland** (with July 6 dedicated to tutorials and July 7–9 to the main conference program), alongside virtual participation options. It brought together R users, developers, data scientists, and statisticians from academia and industry to network, share knowledge, and explore the latest advancements in the R ecosystem.
+
+---
+
+#### Venues & Logistics
+
+useR! 2026 was hosted across three central Warsaw academic campuses, all linked by the city's M1 metro line and tram network:
+
+* **Main Conference:** SGH Warsaw School of Economics (*Szkoła Główna Handlowa*, Aleja Niepodległości 162)
+* **Tutorials & Opening Reception:** Faculty of Mathematics and Information Science, Warsaw University of Technology (WUT)
+* **Lunches & Evening Gala Dinner:** University of Warsaw (UoW)
+
+---
+
+#### Keynote Speakers
+
+Five keynote sessions anchored the three main conference days at SGH's Aula Główna:
+
+* **Dianne Cook** — *Interactive Graphics for Understanding and Interpreting Nonlinear Model Behaviour in High Dimensions, using R*
+* **Dariia Mykhailyshyna** (Kyiv School of Economics) — *R Under Sirens: Research, Students, and Community in Wartime Ukraine*, highlighting empirical research, teaching, and the *Workshops for Ukraine* series amid ongoing disruption
+* **Jakub Nowosad** — *A world still to be mapped: reflections on geocomputation in R*, examining R's spatial data science ecosystem
+* **Peter Dalgaard** (R Core Team / Copenhagen Business School) — *Release management and governance structure of the R project*, covering R Core, CRAN, the R Foundation, and the R Consortium
+* **Kari L. Jordan** (The Carpentries) — *The Work Behind the Work: Sustaining R Through Community*, focusing on maintenance, translation, mentoring, and inclusive education
+
+---
+
+#### Program Highlights & Schedule Structure
+
+| Day | Date | Core Focus |
+| :--- | :--- | :--- |
+| **Day 1** | July 6 | Full-day hands-on tutorials at WUT, followed by the Opening & Welcome Reception |
+| **Day 2** | July 7 | Keynotes (Cook, Mykhailyshyna), regular and lightning talks, and poster session |
+| **Day 3** | July 8 | Keynotes (Nowosad, Dalgaard), talks, poster session, and the Evening Social Gala Dinner at UoW |
+| **Day 4** | July 9 | Closing keynote (Jordan), morning talks, farewell wrap-up, and an afternoon guided tour of Warsaw |
+
+Across the parallel tracks and virtual presentation room, notable technical themes included:
+
+* **AI, LLMs, and Reproducibility:** Sessions exploring agentic AI code workflows, LLM integration via open-source front ends such as `mcp-repl`, and reproducible end-to-end pipelines using Quarto and `webR`.
+* **Core Ecosystem & Package Development:** Updates on the `S7` object-oriented system, `Matrix` 2.0-0, Conflict-Free Replicated Data Types (CRDTs) for collaborative editing, and rOpenSci analyses of CRAN's package history.
+* **Domain Applications:** Dedicated tracks spanning bioinformatics, biostatistics, topological data analysis, geocomputation (`sf`), and teaching data visualization with `ggplot2`.
+
+---
+
+# References
+
+1. useR! | LF Events. <https://events.linuxfoundation.org/user/>
+2. useR! 2026 Official Website. <https://user2026.r-project.org/>
+3. useR! 2022. <https://user2022.r-project.org/>
+4. About useR! — useR! 2022. <https://user2022.r-project.org/about/user/>
 
 ### Organizing Committee
 

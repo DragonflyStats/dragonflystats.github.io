@@ -1,0 +1,163 @@
+---
+title: "Santiago de Chile: Culture, Nightlife & Conference Guide"
+output: html_document
+---
+
+<style type="text/css">
+.main-container {
+  max-width: 95% !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+</style>
+
+```{r santiago_setup, include=FALSE}
+library(leaflet)
+library(leaflet.extras)
+library(tidyverse)
+
+```
+
+### Santiago de Chile — Combined Cultural & Social Program Map
+
+This interactive map brings together cultural landmarks, literary cafés, historic theatres, museums, and conference social venues across Santiago de Chile. Rather than displaying dozens of overlapping sub-labels, venues are consolidated into eight toggleable themes while preserving each spot's original description and category tag inside the popup.
+
+```{r santiago_combined, echo=FALSE, warning=FALSE, message=FALSE}
+# Replace these paths with your local CSVs or raw GitHub URLs
+santiago_df <- read.csv(
+  "https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Santiago_de_Chile/Santiago_de_Chile.csv",
+  encoding = "UTF-8"
+)
+
+social_df <- read.csv(
+  "https://raw.githubusercontent.com/DragonflyStats/dragonflystats.github.io/refs/heads/main/Maps/Santiago_de_Chile/santiago_social_program_map.csv",
+  encoding = "UTF-8"
+)
+
+# Ordered layers for the legend / layer control
+santiago_levels <- c(
+  "Conference Hubs",
+  "Music, Theatre & Film",
+  "Karaoke & Nightlife",
+  "Cafés & Literary",
+  "Gastronomy & Wine",
+  "Art & Museums",
+  "Historic & Architecture",
+  "Nature & Pop Culture"
+)
+
+all_places <- bind_rows(
+  santiago_df %>% mutate(Source = "Main Map"),
+  social_df   %>% mutate(Source = "Social Program")
+) %>%
+  mutate(
+    Category_Clean = Category %>%
+      str_squish() %>%
+      str_replace_all("Theater", "Theatre"),
+    
+    Map_Category = case_when(
+      str_detect(Category_Clean, regex("University|Conference Hub", ignore_case = TRUE)) ~ "Conference Hubs",
+      str_detect(Category_Clean, regex("Karaoke", ignore_case = TRUE)) ~ "Karaoke & Nightlife",
+      str_detect(Category_Clean, regex("Jazz|Cabaret|Music|Theatre|Cinema|Film", ignore_case = TRUE)) ~ "Music, Theatre & Film",
+      str_detect(Category_Clean, regex("Nightlife|Cocktail|Speakeasy|Pub|Pool Bar|Restobar|Late-Night", ignore_case = TRUE)) ~ "Karaoke & Nightlife",
+      str_detect(Category_Clean, regex("Café|Cafe|Literary|Bohemian", ignore_case = TRUE)) ~ "Cafés & Literary",
+      str_detect(Category_Clean, regex("Wine|Gastronomy|Dining", ignore_case = TRUE)) ~ "Gastronomy & Wine",
+      str_detect(Category_Clean, regex("Museum|Art", ignore_case = TRUE)) ~ "Art & Museums",
+      str_detect(Category_Clean, regex("Nature|Pop Culture", ignore_case = TRUE)) ~ "Nature & Pop Culture",
+      str_detect(Category_Clean, regex("Historic|Architecture|Landmark|Science", ignore_case = TRUE)) ~ "Historic & Architecture",
+      TRUE ~ "Other"
+    ),
+    Map_Category = factor(Map_Category, levels = c(santiago_levels, "Other")),
+    
+    marker_color = case_when(
+      Map_Category == "Conference Hubs"         ~ "darkblue",
+      Map_Category == "Music, Theatre & Film"   ~ "purple",
+      Map_Category == "Karaoke & Nightlife"     ~ "red",
+      Map_Category == "Cafés & Literary"        ~ "green",
+      Map_Category == "Gastronomy & Wine"       ~ "orange",
+      Map_Category == "Art & Museums"           ~ "pink",
+      Map_Category == "Historic & Architecture" ~ "cadetblue",
+      Map_Category == "Nature & Pop Culture"    ~ "lightgreen",
+      TRUE ~ "gray"
+    ),
+    icon_name = case_when(
+      Map_Category == "Conference Hubs"         ~ "university",
+      Map_Category == "Music, Theatre & Film"   ~ "music",
+      Map_Category == "Karaoke & Nightlife"     ~ "glass",
+      Map_Category == "Cafés & Literary"        ~ "book",
+      Map_Category == "Gastronomy & Wine"       ~ "cutlery",
+      Map_Category == "Art & Museums"           ~ "paint-brush",
+      Map_Category == "Historic & Architecture" ~ "landmark",
+      Map_Category == "Nature & Pop Culture"    ~ "tree",
+      TRUE ~ "map-marker"
+    )
+  )
+
+santiago_icons <- awesomeIcons(
+  icon = all_places$icon_name,
+  iconColor = "white",
+  library = "fa",
+  markerColor = all_places$marker_color
+)
+
+# If your CSVs use Longitude/Latitude instead of X/Y, swap lng = ~Longitude, lat = ~Latitude
+all_places %>%
+  leaflet(width = "100%", height = "650px") %>%
+  addTiles() %>%
+  setView(lng = -70.6483, lat = -33.4372, zoom = 13) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = santiago_icons,
+    group = ~as.character(Map_Category),
+    popup = ~paste0(
+      "<b>", Location, "</b><br>",
+      "<i>", Category_Clean, " (", Source, ")</i><br>",
+      Description
+    )
+  ) %>%
+  addLayersControl(
+    overlayGroups = intersect(santiago_levels, unique(as.character(all_places$Map_Category))),
+    options = layersControlOptions(collapsed = FALSE)
+  )
+
+```
+
+---
+
+### Santiago — Social Program Venues Only
+
+This focused view isolates the evening social program—highlighting the conference anchor hubs alongside nightlife, karaoke, dining, and late-night hangouts.
+
+```{r santiago_social, echo=FALSE, warning=FALSE, message=FALSE}
+social_only <- all_places %>%
+  filter(Source == "Social Program")
+
+social_icons <- awesomeIcons(
+  icon = social_only$icon_name,
+  iconColor = "white",
+  library = "fa",
+  markerColor = social_only$marker_color
+)
+
+social_only %>%
+  leaflet(width = "100%", height = "600px") %>%
+  addTiles() %>%
+  setView(lng = -70.6410, lat = -33.4370, zoom = 13) %>%
+  addAwesomeMarkers(
+    lng = ~X,
+    lat = ~Y,
+    icon = social_icons,
+    group = ~as.character(Map_Category),
+    popup = ~paste0(
+      "<b>", Location, "</b><br>",
+      "<i>", Category_Clean, "</i><br>",
+      Description
+    )
+  ) %>%
+  addLayersControl(
+    overlayGroups = intersect(santiago_levels, unique(as.character(social_only$Map_Category))),
+    options = layersControlOptions(collapsed = FALSE)
+  )
+
+```

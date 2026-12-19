@@ -303,6 +303,15 @@ Column {.tabset}
 ```
 
 
+Santiago de Chile {data-navmenu="Maps"}
+===========================================
+
+Column {.tabset}
+--------------------
+```{r child="maps/Santiago_de_Chile/Santiago.Rmd"}
+```
+
+
 
 
 PyCon Limerick {data-navmenu="Conferences"}
