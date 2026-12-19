@@ -6,39 +6,66 @@ Column {.tabset}
 
 ### useR! Conference
 
-<h3>useR! Conference - Durham (NC) 2024</h3>
+<h3>useR! Conference - Durham (NC) 2025/h3>
 
-![useR! Conference - Salzburg 2024](./Conferences/Resources/UseR-24-Event-LaunchAssets-v2_cfp-632x84.png)
+![useR! Conference - Durham (NC) 2025](./Conferences/Resources/useR_2025_header.png)
 
-<p>
-The **useR! conference** is an annual event organized by volunteers from the R community and supported by the R Foundation. It showcases the latest applications and developments in R, a popular programming language for statistical computing and graphics. The conference features a variety of activities, including keynote speeches, technical talks, workshops, and poster sessions¹.
-<p>
-The next useR! conference will be held from **July 8th to 11th, 2024**, in **Salzburg, Austria**, with virtual participation options available¹. It's a great opportunity for R users, developers, data scientists, and statisticians from academia and industry to network, share knowledge, and learn about the latest advancements in R.
+
+#### Overview
+
+The **useR! conference** is an annual nonprofit gathering organized by volunteers from the R community and supported by the R Foundation, serving as the premier global venue for R users and developers since 2004. It showcases the latest applications and developments in R, featuring keynote presentations, technical talks, interactive tutorials, lightning talks, and poster sessions.
+
+**useR! 2025** took place from **August 8 to August 10, 2025**, at **Duke University in Durham, North Carolina, USA**, preceded by a free **virtual conference on August 1, 2025**, streamed via YouTube Premier across global time zones. Hosted within Durham's Research Triangle region, the event welcomed data scientists, academic researchers, statisticians, package developers, educators, and students from around the world.
+
+---
+
+#### Venues & Logistics
+
+useR! 2025 was anchored on Duke University's campus and nearby cultural spaces:
+
+* **Main Conference & Tutorials:** Penn Pavilion and nearby campus venues, Duke University, Durham, North Carolina
+* **Evening Social Event:** The Nasher Museum of Art
+* **Virtual Day (August 1, 2025):** Online via YouTube Premier
+
+---
+
+#### Program Highlights & Schedule Structure
+
+| Day | Date | Core Focus |
+| :--- | :--- | :--- |
+| **Virtual Day** | August 1 | Free global online conference featuring talks and lightning talks via YouTube Premier |
+| **Day 1** | August 8 | Morning and afternoon hands-on tutorials (multiple tracks), opening remarks, Keynote #1, and Networking Reception with Poster Session & R-Ladies event |
+| **Day 2** | August 9 | Keynotes #2 and #3, parallel technical sessions, sponsor showcase/session, and Evening Social Event at The Nasher Museum of Art |
+| **Day 3** | August 10 | Keynotes #4 and #5, parallel technical sessions, sponsor showcase, wrap-up, and farewell |
+
+The conference program spanned five broad themes:
+
+* **Analytics & Modeling:** Statistical models, machine learning, deep learning, AI, spatial analysis, bioinformatics, biostatistics, and econometrics.
+* **Development & Implementation:** Efficient programming, package development, web applications (Shiny, dashboards), databases, cross-language tooling, and R in production.
+* **Domains & Applications:** Data visualization, health informatics, environmental and social sciences, finance, and reproducible research workflows.
+* **Community & Education:** Teaching R, outreach, mentorship, and building and sustaining open-source communities.
+
+---
+
+### Leadership & Sponsors
+
+#### Conference Chairs
+
+* **Matthew Hirschey** (Duke University)
+* **Mine Çetinkaya-Rundel** (Duke University)
+
+#### Key Sponsors & Host Institutions
+
+* R Foundation (Host organization)
+* Duke University & Center for Computational Thinking
+* R Consortium
+* Posit
+
+---
 
 #### References
 
-(1) useR! | LF Events. https://events.linuxfoundation.org/user/.
-(2) 2024 Esri User Conference. https://uc2024.esri.com/flow/esri/24uc/eventportal/page/detailed-agenda.
-(3) useR! 2022. https://user2022.r-project.org/.
-(4) About - user2022.r-project.org. https://user2022.r-project.org/about/user/.
-
-### Organizing Committee
-
-
-
-<h2 data-anchor-id="organising-committee">Organising Committee</h2>
-<ul>
-<li>James Black</li>
-<li>Emily Ruff</li>
-<li>Linux Foundation Events Team</li>
-</ul>
-
-<h2 data-anchor-id="additional-support">Additional Support</h2>
-<p>We’d like to thank the R Consortium for their fiduciary oversight and support of the core compoments of useR! (e.g.&nbsp;this website theme, R User Groups globally, and R-ladies)</p>
-
-<h2 data-anchor-id="working-groups">Working groups</h2>
-<p><strong>Website</strong>: James Black (Quarto theme by Ben Ubah working under an R Consortium Grant)</p>
-<p><strong>Diversity &amp; Inclusion</strong>: Binod J. Bogati, Ozan Evkaya, Lydia Gibson</p>
-<p><strong>Online experience</strong>: Mayank Agrawal</p>
-<p><strong>Social experience</strong>: Robert Mueller, Moritz Lang</p>
-<p><strong>Marketing</strong>: Steven Kell, Kevin O’Brien</p>
+1. useR! 2025 Official Website. <https://user2025.r-project.org/>
+2. About useR! 2025. <https://user2025.r-project.org/about/about>
+3. useR! 2025 Program Overview. <https://user2025.r-project.org/program/overview/>
+4. Looking forward to seeing you at useR! 2025 — R Consortium. <https://r-consortium.org/posts/looking-forward-to-seeing-you-at-useR2025-this-year/>
