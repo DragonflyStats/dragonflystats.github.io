@@ -8,7 +8,44 @@
 
 ---
 
-#### 1. Major Global Broadcast Event: 2027 FIFA Women’s World Cup (Brazil)
+
+
+#### 1. Weather, Air Quality & Seasonal Hazards
+
+* **Peak Austral Winter:** Late July is mid-winter in central Chile. Expect daytime highs around 14°C–16°C (57°F–61°F) and overnight lows dropping to 2°C–4°C (36°F–39°F).
+* **Rain & Localized Flooding:** Winter frontal systems bring heavy, concentrated rainfall. Santiago’s drainage infrastructure can struggle during strong downpours, causing rapid surface flooding in underpasses and major arteries (such as Alameda and Costanera Norte).
+* **Thermal Inversion & Air Quality (*Preemergencia / Emergencia Ambiental*):** Cold winter air frequently traps particulate matter inside the Santiago basin. Authorities routinely declare Environmental Pre-emergencies or Emergencies in July, triggering:
+* *Restricción Vehicular* (mandatory driving bans based on license plate digits, affecting private shuttles, taxis, and delegate rental cars).
+* Temporary suspension of heavy industrial activity and outdoor physical events.
+
+
+* **Andean Pass Closures:** Heavy July snowfall regularly closes mountain routes east of the city (e.g., *Farellones*, *Valle Nevado*, or cross-border travel via *Paso Los Libertadores*) with little advance notice.
+
+---
+
+#### 2. Calendar & City Capacity Factors
+
+* **National Holidays:** There are **no national public holidays** during July 20–24, 2027. The nearest holiday, *Our Lady of Mount Carmel* (*Día de la Virgen del Carmen*), falls the preceding week on **Friday, July 16, 2027**. Banks, businesses, and government offices will operate on normal schedules.
+* **Winter School Holidays (*Vacaciones de Invierno*):** Chilean schools take a two-week winter break that typically wraps up in mid-to-late July. If any portion of the 2027 break overlaps with this week, expect slightly lighter commuter traffic in business districts (*Las Condes*, *Providencia*) alongside heavier family crowds in shopping malls, museums, and ski-resort transit corridors.
+
+---
+
+#### 3. Transport, Infrastructure & Industrial Action
+
+* **Aviation & Airport Transfers (SCL):** Arturo Merino Benítez International Airport (SCL) experiences occasional winter morning fog delays (06:00–09:00). Monitor announcements from *DGAC* (civil aviation) 30–60 days out for any mid-year baggage-handler or air traffic controller labor actions.
+* **Metro & Surface Transit:** Santiago’s Metro (particularly Lines 1, 4, and 6 connecting downtown, Providencia, and Las Condes) is the most reliable way to bypass winter rain gridlock. Surface buses (*Red Metropolitana*) are prone to delays during rainstorms and street demonstrations.
+* **Ongoing Urban Works:** Major infrastructure projects—most notably **Metro Line 7** construction (cutting across Renca, Santiago Centro, Providencia, Las Condes, and Vitacura)—create shifting lane closures, detours, and pedestrian bottlenecks around construction shafts.
+
+---
+
+#### 4. Civic, Political & Security Environment
+
+* **Demonstrations & Friday Marches:** Santiago has an established pattern of civic protests, student marches, and labor rallies—frequently concentrated on **Friday afternoons** around *Plaza Baquedano / Plaza Italia* and along the *Alameda* (Avenida Libertador Bernardo O'Higgins). Even peaceful demonstrations result in rapid Metro station closures (typically Baquedano, Universidad de Chile, or Santa Lucía) and police detours.
+* **Street Crime & Pickpocketing:** Standard urban precautions apply around transport hubs, downtown plazas, and outdoor dining areas in *Lastarria*, *Bellavista*, and *Providencia*, especially after dark (sunset in late July is around **18:00 / 6:00 PM**).
+
+---
+
+#### .5 Major Global Broadcast Event: 2027 FIFA Women’s World Cup (Brazil)
 
 The 2027 FIFA Women’s World Cup runs in neighboring Brazil from **June 24 to July 25, 2027**. Your conference week coincides directly with the **final knockout stages**—both Semi-finals and the Third-Place Match.
 
@@ -23,41 +60,6 @@ The 2027 FIFA Women’s World Cup runs in neighboring Brazil from **June 24 to J
 * **Afternoon Session Attrition:** Because Brazil sits only one hour ahead of Santiago (UTC-3 vs. UTC-4), those mid-afternoon kickoffs in Santiago (**15:00 CLT**) fall straight across prime afternoon conference tracks and breakouts. Expect noticeable delegate drop-off if major contending nations (such as Brazil, Argentina, Colombia, Spain, England, the USA, or the Republic of Ireland) reach the final four.
 * **Venue Wi-Fi & Bandwidth Strain:** Attendees staying inside auditoriums will likely stream live matches on laptops and phones during Tuesday and Wednesday afternoon sessions, creating sudden spikes in bandwidth demand.
 * **Evening Hospitality Crowds:** Sports bars, pubs, and casual dining venues in *Providencia*, *Las Condes*, and *Bellavista* will see heavier footfall during and immediately after the matches—particularly if a South American team is involved.
-
----
-
-#### 2. Weather, Air Quality & Seasonal Hazards
-
-* **Peak Austral Winter:** Late July is mid-winter in central Chile. Expect daytime highs around 14°C–16°C (57°F–61°F) and overnight lows dropping to 2°C–4°C (36°F–39°F).
-* **Rain & Localized Flooding:** Winter frontal systems bring heavy, concentrated rainfall. Santiago’s drainage infrastructure can struggle during strong downpours, causing rapid surface flooding in underpasses and major arteries (such as Alameda and Costanera Norte).
-* **Thermal Inversion & Air Quality (*Preemergencia / Emergencia Ambiental*):** Cold winter air frequently traps particulate matter inside the Santiago basin. Authorities routinely declare Environmental Pre-emergencies or Emergencies in July, triggering:
-* *Restricción Vehicular* (mandatory driving bans based on license plate digits, affecting private shuttles, taxis, and delegate rental cars).
-* Temporary suspension of heavy industrial activity and outdoor physical events.
-
-
-* **Andean Pass Closures:** Heavy July snowfall regularly closes mountain routes east of the city (e.g., *Farellones*, *Valle Nevado*, or cross-border travel via *Paso Los Libertadores*) with little advance notice.
-
----
-
-#### 3. Calendar & City Capacity Factors
-
-* **National Holidays:** There are **no national public holidays** during July 20–24, 2027. The nearest holiday, *Our Lady of Mount Carmel* (*Día de la Virgen del Carmen*), falls the preceding week on **Friday, July 16, 2027**. Banks, businesses, and government offices will operate on normal schedules.
-* **Winter School Holidays (*Vacaciones de Invierno*):** Chilean schools take a two-week winter break that typically wraps up in mid-to-late July. If any portion of the 2027 break overlaps with this week, expect slightly lighter commuter traffic in business districts (*Las Condes*, *Providencia*) alongside heavier family crowds in shopping malls, museums, and ski-resort transit corridors.
-
----
-
-#### 4. Transport, Infrastructure & Industrial Action
-
-* **Aviation & Airport Transfers (SCL):** Arturo Merino Benítez International Airport (SCL) experiences occasional winter morning fog delays (06:00–09:00). Monitor announcements from *DGAC* (civil aviation) 30–60 days out for any mid-year baggage-handler or air traffic controller labor actions.
-* **Metro & Surface Transit:** Santiago’s Metro (particularly Lines 1, 4, and 6 connecting downtown, Providencia, and Las Condes) is the most reliable way to bypass winter rain gridlock. Surface buses (*Red Metropolitana*) are prone to delays during rainstorms and street demonstrations.
-* **Ongoing Urban Works:** Major infrastructure projects—most notably **Metro Line 7** construction (cutting across Renca, Santiago Centro, Providencia, Las Condes, and Vitacura)—create shifting lane closures, detours, and pedestrian bottlenecks around construction shafts.
-
----
-
-#### 5. Civic, Political & Security Environment
-
-* **Demonstrations & Friday Marches:** Santiago has an established pattern of civic protests, student marches, and labor rallies—frequently concentrated on **Friday afternoons** around *Plaza Baquedano / Plaza Italia* and along the *Alameda* (Avenida Libertador Bernardo O'Higgins). Even peaceful demonstrations result in rapid Metro station closures (typically Baquedano, Universidad de Chile, or Santa Lucía) and police detours.
-* **Street Crime & Pickpocketing:** Standard urban precautions apply around transport hubs, downtown plazas, and outdoor dining areas in *Lastarria*, *Bellavista*, and *Providencia*, especially after dark (sunset in late July is around **18:00 / 6:00 PM**).
 
 ---
 

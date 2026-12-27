@@ -9,11 +9,12 @@ Column {.tabset}
 
 <h3> useR! 2027 — Santiago, Chile </h3>
 
-**useR! 2027** is the annual flagship conference of the R community, bringing together data scientists, statisticians, package developers, educators, students, and researchers from industry and academia. 
-<br>
-Since 2004, it has been a nonprofit, volunteer-run event supported by the R Foundation.
-<br>
-In 2027, useR! comes to **South America for the first time**, hosted jointly with the **10th edition of LatinR** (the Latin American conference on the use of R).
+
+* **useR! 2027** is the annual flagship conference of the R community, bringing together data scientists, statisticians, package developers, educators, students, and researchers from industry and academia. 
+* Since 2004, it has been a nonprofit, volunteer-run event supported by the R Foundation.
+* In 2027, useR! comes to **South America for the first time**, hosted jointly with the **10th edition of LatinR** (the Latin American conference on the use of R).
+
+----------------------------------------------------------------------------------------------------
 
 #### Event Details
 - **Dates:** 20–23 July 2027
@@ -22,6 +23,8 @@ In 2027, useR! comes to **South America for the first time**, hosted jointly wit
 - **Getting There:** Located on Santiago's main avenue (the Alameda), less than 200 metres from the **Universidad Católica** Metro station (Line 1)
 - **Website:** `user2027.r-project.org`
 - **Instagram:** `@user.conference`
+
+----------------------------------------------------------------------------------------------------
 
 #### Key Dates & Milestones
 | Milestone | Date |
@@ -33,6 +36,8 @@ In 2027, useR! comes to **South America for the first time**, hosted jointly wit
 | Registration Closes | 15 June 2027 |
 | **Conference Dates** | **20–23 July 2027** |
 
+----------------------------------------------------------------------------------------------------
+
 #### Call for Proposals (CFP)
 The Call for Proposals is **currently open** through **30 January 2027**. Based on recent useR! programs, expected formats include:
 
@@ -41,6 +46,8 @@ The Call for Proposals is **currently open** through **30 January 2027**. Based 
 * **Posters:** Visual presentations of research, methods, or applications
 * **Tutorials (3 hours):** Interactive, hands-on sessions teaching practical R skills
 * **Panels:** Discussions among specialists on topics of broad community interest
+
+----------------------------------------------------------------------------------------------------
 
 #### Core Themes
 - **Data Analytics & Modeling:** Statistical methods, AI/ML, bioinformatics, econometrics
