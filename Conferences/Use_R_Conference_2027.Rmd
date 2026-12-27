@@ -1,0 +1,50 @@
+useR! 2027 — Santiago, Chile {data-navmenu="Conferences"}
+===========================================
+
+Column {.tabset}
+--------------------
+
+
+### useR! 2027 — Santiago, Chile
+
+<h3> useR! 2027 — Santiago, Chile </h3>
+
+**useR! 2027** is the annual flagship conference of the R community, bringing together data scientists, statisticians, package developers, educators, students, and researchers from industry and academia. 
+<br>
+Since 2004, it has been a nonprofit, volunteer-run event supported by the R Foundation.
+<br>
+In 2027, useR! comes to **South America for the first time**, hosted jointly with the **10th edition of LatinR** (the Latin American conference on the use of R).
+
+#### Event Details
+- **Dates:** 20–23 July 2027
+- **Venue:** Centro de Extensión UC, Pontificia Universidad Católica de Chile
+- **Address:** Av. Libertador Bernardo O’Higgins 390, Santiago, Chile
+- **Getting There:** Located on Santiago's main avenue (the Alameda), less than 200 metres from the **Universidad Católica** Metro station (Line 1)
+- **Website:** `user2027.r-project.org`
+- **Instagram:** `@user.conference`
+
+#### Key Dates & Milestones
+| Milestone | Date |
+| :--- | :--- |
+| Call for Proposals Opens | 15 December 2026 |
+| Call for Proposals Closes | 30 January 2027 |
+| Notification of Acceptance | Early March 2027 |
+| Registration Opens | 15 March 2027 |
+| Registration Closes | 15 June 2027 |
+| **Conference Dates** | **20–23 July 2027** |
+
+#### Call for Proposals (CFP)
+The Call for Proposals is **currently open** through **30 January 2027**. Based on recent useR! programs, expected formats include:
+
+* **Talks (15–20 minutes):** Traditional technical presentations with Q&A
+* **Lightning Talks (5 minutes):** Brief, focused presentations on specific R topics
+* **Posters:** Visual presentations of research, methods, or applications
+* **Tutorials (3 hours):** Interactive, hands-on sessions teaching practical R skills
+* **Panels:** Discussions among specialists on topics of broad community interest
+
+#### Core Themes
+- **Data Analytics & Modeling:** Statistical methods, AI/ML, bioinformatics, econometrics
+- **R for Development & Production:** Packages, web apps, databases, Positron IDE, reproducible workflows
+- **Domain-Specific Applications:** Visualization, environmental & social sciences, epidemiology, education, finance
+- **R for Communities:** Outreach, mentorship, and open-source community building
+- **Emerging Trends & Teaching:** Case studies, best practices, and teaching with R

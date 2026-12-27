@@ -38,6 +38,9 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ----------------------------------------------------------------------------------------------------
 
+```{r child = "Conferences/Use_R_Conference_2027.Rmd"}
+```
+
 ```{r child = "Conferences/Use_R_Conference_2026.Rmd"}
 ```
 
